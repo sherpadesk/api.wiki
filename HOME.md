@@ -127,3 +127,6 @@ Examples below are the same date and time.
 **500** Internal Server Error.  Something is broken. Please post to the forum for investigation.
 
 **502**	Bad Gateway.  Service is in a known down state or being upgraded.
+
+## App Key
+App Keys are free and easy to obtain.  Currently email support@bigwebapps.com to obtain an app key, include: developer name, email, company name, company website, phone, company email.   The App Key uses the same 6 character system we use for Pseudo Unique values.   e.g.  hsy2sd2
