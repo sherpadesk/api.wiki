@@ -27,6 +27,26 @@ Pass your email address and password to retrieve an api token.
 ## User Foreign Key References
 Have the suffix “-userid”.  e.g. user-userid, tech-userid, created-userid, created-userid.
 
+## Request Limits
+API requests are limited to 300 requests per hour.
+
+## Pseudo Unique Values
+Keys used on some resources in place of ID int or guid.  Pseudo Unique values are 6 character strings consisting of random alpha numeric values 0-9 and lower case letters a-z (excluding “o”).  e.g. jkl2dz, 23jrea. There are 35 character combinations.
+
+## Pages
+API requests which return multiple objects are limited to 25 records per page.  Page numbers start at 1.   If your results contain 25 objects you should inspect the next page for additional objects.  Use the query string “pg=2″.
+
+    /ticket/list?pg=2
+
+## Error Messages
+Details of error or missing data can be found in the Json data payload.
+
+    HTTP/1.1 400 Bad Request
+    Content-Type: application/json
+    Content-Length: xxxx
+ 
+    {"error":"Missing the user or class to transfer the ticket."}
+
 ## HTTP Verbs
 ### GET
 Safe, Idempotent implied.
@@ -87,5 +107,4 @@ Examples below are the same date and time.
 **500** Internal Server Error.  Something is broken. Please post to the forum for investigation.
 
 **502**	Bad Gateway.  Service is in a known down state or being upgraded.
-
 
