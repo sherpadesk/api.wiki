@@ -7,16 +7,16 @@
 **Instances** - 99% of SherpaDesk clients should only have 1 Org and 1 Instance.  If for some reason you are a larger organization you might have multiple instances like: HR, Account,IT, ....
 
 ## Authenticate
-POST a Json Payload
-    https://api.sherpadesk.com/login/
-    
+Pass your email address and password to retrieve an api token.
+    https://api.sherpadesk.com/
+    Header:
+    Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
     {
         "email" : "jon@acme.com",
         "password" : "XXXXXXXXXXX"
     }
     
    
-
 
 
 
