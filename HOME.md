@@ -40,7 +40,21 @@ Example Request
 
 
 
-    
+## JSONP CallBacks
+Callbacks are needed for users implementing JSONP.  Using the “jsonp” callback parameter you are instructing our web service end point to wrap the json output in a javascript function.  Remember JSONP only supports HTTP GET requests.
+
+    ?jsonp=FUNC_NAME
+     
+    e.g. 
+    https://api.helpdesk.bigwebapps.com/ticket/1?jsonp=HelloWorld
+
+a standard JSON Response
+
+    {"symbol" : "IBM", "price" : 91.42}
+
+a JSONP Response with CallBack
+
+    HelloWorld({"symbol" : "IBM", "price" : 91.42})
    
 
 
