@@ -7,7 +7,7 @@
 **Instances** - 99% of SherpaDesk clients should only have 1 Org and 1 Instance. By default this instance is named "Main".  If for some reason you are a larger organization you might have multiple instances like: HR, Account,IT, ....
 
 ## Authenticate
-Pass your email address and password to retrieve an api token.
+Pass your email address and password to retrieve your api token.  This is the same api token you can view in the web app by navigating to "Your Profile."
 
     https://api.sherpadesk.com/
     Request Method:GET
