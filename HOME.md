@@ -40,3 +40,13 @@ Idempotent, multiple identical requests should have the same effect.  The ID (in
 ### DELETE
 Idempotent, multiple identical requests should have the same effect.
 
+## Time
+Format is YYYY-MM-DDThh:mm:ss.sTZD  (refer to  W3C ISO 8601)
+
+Time fields are in the past tense and have the suffix “-time”.  e.g created-time, updated-time, sent-time
+
+Examples below are the same date and time.
+
+    1994-11-05T08:15:30-05:00
+    
+    1994-11-05T13:15:30Z
