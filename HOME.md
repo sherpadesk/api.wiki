@@ -26,9 +26,9 @@ Response
 Use HTTP Basic Authentication in the format = x:ApiToken
 Request
 
-    GET /instance/list/
+    GET /organization/list/
     
-    e.g. https://x:{apiKey}@api.sherpadesk.com/instance/list/
+    e.g. https://x:{apiKey}@api.sherpadesk.com/organization/list/
 
 
 ### All Other Follow-Up Requests
