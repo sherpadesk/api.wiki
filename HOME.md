@@ -16,9 +16,10 @@ Pass your email address and password to retrieve an api token.
     header :
     Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
     
+Response
     {
-        "email" : "jon@acme.com",
-        "password" : "XXXXXXXXXXX"
+        "api_token" : "teo957f8gmae0snzzzce5ma0i1cgax6j",
+
     }
     
    
@@ -107,4 +108,3 @@ Examples below are the same date and time.
 **500** Internal Server Error.  Something is broken. Please post to the forum for investigation.
 
 **502**	Bad Gateway.  Service is in a known down state or being upgraded.
-
