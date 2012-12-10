@@ -31,6 +31,7 @@ Request
 User HTTP Basic Authentication in the format = InstanceKey:ApiToken
 
 Example Request
+
     https://{instanceKey}:{apiToken}@api.sherpadesk.com/ticket/list?status=open
 
 
