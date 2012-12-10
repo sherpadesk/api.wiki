@@ -31,7 +31,7 @@ Request
     e.g. https://x:{apiKey}@api.sherpadesk.com/instance/list/
 
 
-### Follow-Up Requests
+### All Other Follow-Up Requests
 Use HTTP Basic Authentication in the format = InstanceKey:ApiToken
 
 Example Request
