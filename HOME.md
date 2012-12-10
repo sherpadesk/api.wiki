@@ -51,7 +51,7 @@ Have the suffix “_userid”.  e.g. user_userid, tech_userid, created_userid.
 API requests are limited to 300 requests per hour.
 
 ## Pseudo Unique Values
-Keys used on some resources in place of ID int or guid.  Pseudo Unique values are 6 character strings consisting of random alpha numeric values 0-9 and lower case letters a-z (excluding “o”).  e.g. jkl2dz, 23jrea. There are 35 character combinations.
+Pseudo Unique Keys are used on some objects and resources in place of integer or guid values.  Pseudo Unique values are 6 character strings consisting of random alpha numeric values 0-9 and lower case letters a-z (excluding “o”).  e.g. **jkl2dz** , **23jrea**. There are 35 character combinations.
 
 ## Pages
 API requests which return multiple objects are limited to 25 records per page.  Page numbers start at 1.   If your results contain 25 objects you should inspect the next page for additional objects.  Use the query string “pg=2″.
