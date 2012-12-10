@@ -8,6 +8,7 @@
 
 ## Authenticate
 Pass your email address and password to retrieve an api token.
+
     https://api.sherpadesk.com/
     Header:
     Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
