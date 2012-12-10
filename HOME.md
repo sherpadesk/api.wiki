@@ -38,6 +38,20 @@ Example Request
 
     https://{instanceKey}:{apiToken}@api.sherpadesk.com/ticket/list?status=open
 
+## Retrieve a List of Records
+Example of how to retrieve a list of Tickets.
+
+    /ticket/list   {returns a default list of tickets}
+    
+    /ticket/list?page=2    {returns page 2 of list of tickets, 25 records per page}
+    
+    /ticket/list?status=closed   {filters the list for the property "status" is closed}
+
+    /ticket/status/list   {returns a list of statuses}
+
+## Retrieve a Single Record
+Example of how to retrieve a single Ticket.
+
 
 
 ## JSONP CallBacks
