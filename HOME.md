@@ -24,8 +24,10 @@ Response
 
 ### Retrieve Orgs and Instances
 Request
-    1
-    1
+
+    GET /instance/list/
+
+
     
    
 
