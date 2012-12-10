@@ -52,6 +52,7 @@ Example of how to retrieve a list of Tickets.
 ## Retrieve a Single Record
 Example of how to retrieve a single Ticket.
 
+    /ticket/2323/   {returns a single ticket}
 
 
 ## JSONP CallBacks
