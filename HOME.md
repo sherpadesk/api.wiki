@@ -45,7 +45,7 @@ Example Request
 
 
 ## User Foreign Key References
-Have the suffix “-userid”.  e.g. user-userid, tech-userid, created-userid, created-userid.
+Have the suffix “_userid”.  e.g. user_userid, tech_userid, created_userid.
 
 ## Request Limits
 API requests are limited to 300 requests per hour.
