@@ -11,8 +11,9 @@ Pass your email address and password to retrieve an api token.
 
     https://api.sherpadesk.com/
     Request Method:GET
-    Base64Encode: Email:Password
-    Header:
+    Base64Encode: email:password
+    
+    Header eg.:
     Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
     
     {
