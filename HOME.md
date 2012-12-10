@@ -131,3 +131,30 @@ Idempotent, multiple identical requests should have the same effect.  The ID (in
 
 ### DELETE
 Idempotent, multiple identical requests should have the same effect.
+
+
+## Field Naming
+
+###Bit – Boolean
+Field names can have present or past tense and have the prefix “is-“.  e.g. is-active, is-enabled, is-created
+
+Values are 1 (true), 0 (false), “null” (null)
+
+###Dates | no time
+Format is YYYY-MM-DD
+
+Date fields are in past tense and have the suffix “-date”.  e.g. created-date, updated-date, sent-date.
+
+###Time
+Format is YYYY-MM-DDThh:mm:ss.sTZD  (refer to  W3C ISO 8601)
+
+Time fields are in the past tense and have the suffix “-time”.  e.g created-time, updated-time, sent-time
+
+Examples below are the same date and time.
+
+1994-11-05T08:15:30-05:00
+
+1994-11-05T13:15:30Z
+
+###User Foreign Key References
+Have the suffix “-userid”.  e.g. user-userid, tech-userid, created-userid, created-userid.
