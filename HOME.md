@@ -20,8 +20,12 @@ Response
 
     {
         "api_token" : "teo957f8gmae0snzzzce5ma0i1cgax6j",
-
     }
+
+### Retrieve Orgs and Instances
+Request
+    1
+    1
     
    
 
