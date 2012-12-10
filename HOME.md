@@ -13,7 +13,7 @@ Pass your email address and password to retrieve an api token.
     Request Method:GET
     Base64Encode: email:password
     
-    Header eg.:
+    header :
     Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
     
     {
@@ -50,3 +50,16 @@ Examples below are the same date and time.
     1994-11-05T08:15:30-05:00
     
     1994-11-05T13:15:30Z
+
+
+## HTML Return Codes
+### General Codes
+**1xx** – Informational: Request received, continuing process.
+
+**2xx** – Success: Action successfully received, understood, and accepted.
+
+**3xx** – Redirection: Client must take additional action to complete the request.
+
+**4xx** – Client Error: Request contains bad syntax or cannot be fulfilled
+
+**5xx** – Server Error: Server failed to fulfill an apparently valid request.
