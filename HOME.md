@@ -17,6 +17,7 @@ Pass your email address and password to retrieve an api token.
     Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
     
 Response
+
     {
         "api_token" : "teo957f8gmae0snzzzce5ma0i1cgax6j",
 
