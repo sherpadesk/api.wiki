@@ -1,1 +1,2 @@
-Welcome to the api wiki!
+## Service URL Endpoint
+`https://api.sherpadesk.com/`
