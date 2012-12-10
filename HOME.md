@@ -23,12 +23,16 @@ Response
     }
 
 ### Retrieve Orgs and Instances
+Use HTTP Basic Authentication in the format = x:ApiToken
 Request
 
     GET /instance/list/
+    
+    e.g. https://x:{apiKey}@api.sherpadesk.com/instance/list/
+
 
 ### Follow-Up Requests
-User HTTP Basic Authentication in the format = InstanceKey:ApiToken
+Use HTTP Basic Authentication in the format = InstanceKey:ApiToken
 
 Example Request
 
