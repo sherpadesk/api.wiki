@@ -71,11 +71,21 @@ Examples below are the same date and time.
 **201** Created & Location.  Used during POST operation to represent a successful transaction and return the absolute URI of the new resource in the HTTP Location header.
 
 **204** No Content.  Request was valid, no content is returned.  Empty search results.
-400	Bad Request	The request was invalid.  An accompanying error message will explain the reason.
-401	Unauthorized	Authentication were missing or incorrect.
-403	Forbidden	The request was understood, but it has been refused.  An accompanying error message will explain the reason.
-404	Not Found	The URI requested is invalid or the resource requested does not exist
-405	Method Not Allowed	The HTTP Method is not allowed on the resource.  For example, if you attempt to post to URL which does not support POST.
-420	Rate Limit	Your api key is being rate limited.
-500	Internal Server Error	Something is broken. Please post to the forum for investigation.
-502	Bad Gateway	Service is in a known down state or being upgraded.
+
+**400**	Bad Request.  The request was invalid.  An accompanying error message will explain the reason.
+
+**401** Unauthorized.  Authentication were missing or incorrect.
+
+**403** Forbidden.  The request was understood, but it has been refused.  An accompanying error message will explain the reason.
+
+**404** Not Found.  The URI requested is invalid or the resource requested does not exist
+
+**405** Method Not Allowed.  The HTTP Method is not allowed on the resource.  For example, if you attempt to post to URL which does not support POST.
+
+**420** Rate Limit.  Your api key is being rate limited.
+
+**500** Internal Server Error.  Something is broken. Please post to the forum for investigation.
+
+**502**	Bad Gateway.  Service is in a known down state or being upgraded.
+
+
