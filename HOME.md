@@ -26,7 +26,7 @@ Status: 200 OK
 Use HTTP Basic Authentication in the format = x:ApiToken
 Request
 
-    GET /organizations/
+    GET /v1/organizations/
     
     e.g. https://x:{apiKey}@api.sherpadesk.com/organization/
 
