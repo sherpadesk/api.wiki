@@ -52,6 +52,13 @@ Example Request
     https://{instanceKey}:{apiToken}@api.sherpadesk.com/tickets/?status=closed&priority=3
 
 
+## Versioning
+All requests the first url segment is /vX, such as "/v1/accounts/"
+
+    /v1/.... (default)
+    /v1/tickets/
+
+
 ## JSONP CallBacks
 Callbacks are needed for users implementing JSONP.  Using the “jsonp” callback parameter you are instructing our web service end point to wrap the json output in a javascript function.  Remember JSONP only supports HTTP GET requests.
 
@@ -185,7 +192,18 @@ or, if using a Pseudo Key, will have the suffix "_userkey"
 e.g. user_userkey, tech_userkey, created_userkey
 
 
-#Examples
+## Objects
+
+    /accounts
+    /payments    (aka staff payments or bills)
+    /articles    (kb articles)
+    /assets    (future)
+    /organizations
+    /projects
+    /tickets
+    /timelogs
+
+
 
 ## Tickets
 **Status List:** open | closed | onHold
@@ -221,4 +239,3 @@ PUT /tickets/h8s2f2/
 ### Get a Ticket
 
     GET /tickets/h8s2f2   {returns a single ticket}
-
