@@ -199,6 +199,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /payments    (aka staff payments or bills)
     /articles    (kb articles)
     /assets    (future)
+    /invoices
     /organizations
     /projects
     /tickets
