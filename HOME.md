@@ -33,10 +33,13 @@ Response
 
     [
         {
-            "id" : "f2f2f2f2f2f2f2f2",
             "key" : "fr2fop",
             "name" : "bigWebApps",
             "instances" : [
+                {
+                    "key" : "f2fs33",
+                    "name" : "Main Default Instance 1"
+                }
             ]
          }
      ]
