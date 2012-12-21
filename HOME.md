@@ -49,23 +49,7 @@ Use HTTP Basic Authentication in the format = InstanceKey:ApiToken
 
 Example Request
 
-    https://{instanceKey}:{apiToken}@api.sherpadesk.com/ticket/list?status=open
-
-## Retrieve a List of Records
-Example of how to retrieve a list of Tickets.
-
-    /ticket/list   {returns a default list of tickets}
-    
-    /ticket/list?page=2    {returns page 2 of list of tickets, 25 records per page}
-    
-    /ticket/list?status=closed   {filters the list for the property "status" is closed}
-
-    /ticket/status/list   {returns a list of statuses}
-
-## Retrieve a Single Record
-Example of how to retrieve a single Ticket.
-
-    /ticket/2323/   {returns a single ticket}
+    https://{instanceKey}:{apiToken}@api.sherpadesk.com/tickets/?status=closed&priority=3
 
 
 ## JSONP CallBacks
@@ -197,3 +181,22 @@ Examples below are the same date and time.
 
 ###User Foreign Key References
 Have the suffix “-userid”.  e.g. user-userid, tech-userid, created-userid, created-userid.
+
+#Examples
+
+## Tickets
+**Statuses.** Open, Closed, OnHold
+
+    /tickets   {returns a default list of tickets}
+    
+    /tickets?page=2    {returns page 2 of list of tickets, 25 records per page}
+    
+    /tickets?status=closed   {filters the list for the property "status" is closed}
+
+    
+
+## Retrieve a Single Record
+Example of how to retrieve a single Ticket.
+
+    /ticket/2323/   {returns a single ticket}
+
