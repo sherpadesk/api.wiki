@@ -16,7 +16,8 @@ Pass your email address and password to retrieve your api token.  This is the sa
     Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
     
 Response 
-Status: 200 OK    
+Status: 200 OK  
+  
     {
         "api_token" : "teo957f8gmae0snzzzce5ma0i1cgax6j",
     }
