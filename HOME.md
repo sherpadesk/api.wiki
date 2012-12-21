@@ -9,15 +9,14 @@
 ## Authenticate
 Pass your email address and password to retrieve your api token.  This is the same api token you can view in the web app by navigating to "Your Profile."
 
-    https://api.sherpadesk.com/
-    Request Method:GET
+    GET https://api.sherpadesk.com/ 
     Base64Encode: email:password
     
-    header :
+    headers :
     Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
     
-Response
-
+Response 
+Status: 200 OK    
     {
         "api_token" : "teo957f8gmae0snzzzce5ma0i1cgax6j",
     }
@@ -26,10 +25,20 @@ Response
 Use HTTP Basic Authentication in the format = x:ApiToken
 Request
 
-    GET /organization/list/
+    GET /organizations/
     
-    e.g. https://x:{apiKey}@api.sherpadesk.com/organization/list/
+    e.g. https://x:{apiKey}@api.sherpadesk.com/organization/
 
+Response
+    [
+        {
+            "id" : "f2f2f2f2f2f2f2f2",
+            "key" : "fr2fop",
+            "name" : "bigWebApps",
+            "instances" : [
+            ]
+         }
+     ]
 
 ### All Other Follow-Up Requests
 Use HTTP Basic Authentication in the format = InstanceKey:ApiToken
