@@ -204,7 +204,7 @@ Have the suffix “-userid”.  e.g. user-userid, tech-userid, created-userid, c
     /tickets?status=closed   {filters the list for the property "status" is closed}
 
 ### Create a Ticket
-POST
+POST /tickets
 
     {
         "status" : "open",
@@ -217,15 +217,13 @@ POST
     }
         
 ### Update a Ticket
-PUT
+PUT /tickets/h8s2f2/
 
     {
-        "key" : "f23sf2",
         "status" : "closed"
     }
     
 ### Get a Ticket
-Example of how to retrieve a single Ticket.
 
-    /ticket/2323/   {returns a single ticket}
+    /tickets/h8s2f2/   {returns a single ticket}
 
