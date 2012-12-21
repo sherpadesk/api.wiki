@@ -193,7 +193,9 @@ Have the suffix “-userid”.  e.g. user-userid, tech-userid, created-userid, c
 #Examples
 
 ## Tickets
-**Statuses.** open | closed | onHold
+**Status List:** open | closed | onHold
+
+### Get a List of Tickets
 
     /tickets   {returns a default list of tickets}
     
@@ -214,9 +216,15 @@ POST
         "tech_userId" : "2k3hj234lj2lkj2l34j324"
     }
         
-    
+### Update a Ticket
+PUT
 
-## Retrieve a Single Record
+    {
+        "key" : "f23sf2",
+        "status" : "closed"
+    }
+    
+### Get a Ticket
 Example of how to retrieve a single Ticket.
 
     /ticket/2323/   {returns a single ticket}
