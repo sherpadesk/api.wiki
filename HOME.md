@@ -202,6 +202,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /projects
     /tickets
     /timelogs
+    /users/
 
 
 
