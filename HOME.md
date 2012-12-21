@@ -68,19 +68,6 @@ a JSONP Response with CallBack
 
     HelloWorld({"symbol" : "IBM", "price" : 91.42})
    
-
-
-## User Foreign Key References
-Have the suffix “_userid”.  
-
-e.g. user_userid, tech_userid, created_userid.
-
-or, if using a Pseudo Key, will have the suffix "_userkey"
-
-e.g. user_userkey, tech_userkey, created_userkey
-
-
-
 ## Request Limits
 API requests are limited to 300 requests per hour.
 
@@ -187,8 +174,16 @@ Examples below are the same date and time.
 1994-11-05T13:15:30Z
 
 
-###User Foreign Key References
-Have the suffix “-userid”.  e.g. user-userid, tech-userid, created-userid, created-userid.
+
+## User Foreign Key References
+Have the suffix “_userid” or "_userkey" to let developer know this is a USER foreign key
+
+e.g. user_userid, tech_userid, created_userid.
+
+or, if using a Pseudo Key, will have the suffix "_userkey"
+
+e.g. user_userkey, tech_userkey, created_userkey
+
 
 #Examples
 
