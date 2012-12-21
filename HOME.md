@@ -203,19 +203,17 @@ Have the suffix “-userid”.  e.g. user-userid, tech-userid, created-userid, c
 
 ### Create a Ticket
 POST
+
     {
         "status" : "open",
         "subject" : "My Printer is Not Working",
         "message" : "user long message here",  (html)
-        "class" : "Printer Issue",
-
+        "classId" : "292f2f2f2kmflkmll2k23lk",
+        "accountId" : "flj29fjl2jf092jf92jf",
+        "user_userId" : "2fj2lifj2lio2j2cc2lk",
+        "tech_userId" : "2k3hj234lj2lkj2l34j324"
     }
         
-
-        
-
-    }
-
     
 
 ## Retrieve a Single Record
