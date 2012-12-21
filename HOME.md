@@ -97,16 +97,6 @@ Details of error or missing data can be found in the Json data payload.
     {"error":"Missing the user or class to transfer the ticket."}
 
 
-## Time
-Format is YYYY-MM-DDThh:mm:ss.sTZD  (refer to  W3C ISO 8601)
-
-Time fields are in the past tense and have the suffix “-time”.  e.g created-time, updated-time, sent-time
-
-Examples below are the same date and time.
-
-    1994-11-05T08:15:30-05:00
-    
-    1994-11-05T13:15:30Z
 
 
 ## HTML Return Codes
@@ -162,7 +152,7 @@ Idempotent, multiple identical requests should have the same effect.  The ID (in
 Idempotent, multiple identical requests should have the same effect.
 
 
-## Field Naming
+## Field Naming & Formats
 
 ###Bit – Boolean
 Field names can have present or past tense and have the prefix “is-“.  e.g. is-active, is-enabled, is-created
@@ -184,6 +174,7 @@ Examples below are the same date and time.
 1994-11-05T08:15:30-05:00
 
 1994-11-05T13:15:30Z
+
 
 ###User Foreign Key References
 Have the suffix “-userid”.  e.g. user-userid, tech-userid, created-userid, created-userid.
