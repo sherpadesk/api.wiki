@@ -30,6 +30,7 @@ Request
     e.g. https://x:{apiKey}@api.sherpadesk.com/organization/
 
 Response
+
     [
         {
             "id" : "f2f2f2f2f2f2f2f2",
