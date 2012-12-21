@@ -71,7 +71,15 @@ a JSONP Response with CallBack
 
 
 ## User Foreign Key References
-Have the suffix “_userid”.  e.g. user_userid, tech_userid, created_userid.
+Have the suffix “_userid”.  
+
+e.g. user_userid, tech_userid, created_userid.
+
+or, if using a Pseudo Key, will have the suffix "_userkey"
+
+e.g. user_userkey, tech_userkey, created_userkey
+
+
 
 ## Request Limits
 API requests are limited to 300 requests per hour.
@@ -185,13 +193,28 @@ Have the suffix “-userid”.  e.g. user-userid, tech-userid, created-userid, c
 #Examples
 
 ## Tickets
-**Statuses.** Open, Closed, OnHold
+**Statuses.** open | closed | onHold
 
     /tickets   {returns a default list of tickets}
     
     /tickets?page=2    {returns page 2 of list of tickets, 25 records per page}
     
     /tickets?status=closed   {filters the list for the property "status" is closed}
+
+### Create a Ticket
+POST
+    {
+        "status" : "open",
+        "subject" : "My Printer is Not Working",
+        "message" : "user long message here",  (html)
+        "class" : "Printer Issue",
+
+    }
+        
+
+        
+
+    }
 
     
 
