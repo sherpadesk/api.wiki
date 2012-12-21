@@ -225,5 +225,5 @@ PUT /tickets/h8s2f2/
     
 ### Get a Ticket
 
-    /tickets/h8s2f2/   {returns a single ticket}
+    GET /tickets/h8s2f2   {returns a single ticket}
 
