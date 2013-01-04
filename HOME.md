@@ -46,11 +46,11 @@ Response
      ]
 
 ### All Other Follow-Up Requests
-Use HTTP Basic Authentication in the format = InstanceKey:ApiToken
+Use HTTP Basic Authentication in the format = OrgKey-InstanceKey:ApiToken
 
 Example Request
 
-    https://{instanceKey}:{apiToken}@api.sherpadesk.com/tickets/?status=closed&priority=3
+    https://{orgKey}-{instanceKey}:{apiToken}@api.sherpadesk.com/tickets/?status=closed&priority=3
 
 
 ## Versioning
