@@ -260,3 +260,9 @@ PUT /tickets/h8s2f2/
 ### Get a Ticket
 
     GET /tickets/h8s2f2   {returns a single ticket}
+
+### Links
+
+RESTful API Server – Doing it the right way (Part 1) (http://blog.mugunthkumar.com/articles/restful-api-server-doing-it-the-right-way-part-1/)
+Nobody Understands REST or HTTP (http://blog.steveklabnik.com/posts/2011-07-03-nobody-understands-rest-or-http)
+    
