@@ -66,7 +66,7 @@ Callbacks are needed for users implementing JSONP.  Using the “jsonp” callba
     ?jsonp=FUNC_NAME
      
     e.g. 
-    https://api.sherpadesk.com/ticket/1?jsonp=HelloWorld
+    https://api.sherpadesk.com/tickets/1?jsonp=HelloWorld
 
 a standard JSON Response
 
@@ -204,11 +204,27 @@ e.g. user_userkey, tech_userkey, created_userkey
     /projects
     /tickets
     /timelogs
-    /todoLists
+    /todo-lists
     /todos
-    /users
+    /users  (search by email or name)
+    /technicians
+    /classes
+    /ticket-posts
+    /tasktypes
+    /queues
+    /config  (need to retrieve current instance TimeZoneOffset, is-locationTracking etc)
 
+## Methods (check https://github.com/37signals/bcx-api/blob/master/sections/accesses.md)
+ 
+    /tickets/h8s2f2/posts - add post
+    /tickets/h8s2f2/posts/123 - POST edit post 123
+    /tickets/h8s2f2/technicians - assigned technicians
+    /tickets/h8s2f2/technicians/eugene@micajah.com?primary=false - add alternate technician
+    OR /tickets/h8s2f2/?action=add_alt_tech&tech_id=eugene@micajah.com&primary=false - add alternate tech
+    /tickets/h8s2f2/?action=transfer
+    /tickets/h8s2f2/?action=close
 
+    /ping  - a simple method you can call that will return a "All OK!" as long as everything is good. 
 
 ## Tickets
 **Status List:** open | closed | onHold
