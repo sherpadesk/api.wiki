@@ -219,10 +219,8 @@ e.g. user_userkey, tech_userkey, created_userkey
     /tickets/h8s2f2/posts - add post
     /tickets/h8s2f2/posts/123 - POST edit post 123
     /tickets/h8s2f2/technicians - assigned technicians
-    /tickets/h8s2f2/technicians/eugene@micajah.com?primary=false - add alternate technician
-    OR /tickets/h8s2f2/?action=add_alt_tech&tech_id=eugene@micajah.com&primary=false - add alternate tech
-    /tickets/h8s2f2/?action=transfer
-    /tickets/h8s2f2/?action=close
+    /tickets/h8s2f2/technicians - add alternate technician (via JSON payload)
+    /tickets/h8s2f2 - transfer, close (via JSON payload)
 
     /ping  - a simple method you can call that will return a "All OK!" as long as everything is good. 
 
