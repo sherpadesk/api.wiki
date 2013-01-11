@@ -28,7 +28,7 @@ Request
 
     GET /v1/organizations/
     
-    e.g. https://x:{apiKey}@api.sherpadesk.com/organization/
+    e.g. https://x:{apiKey}@api.sherpadesk.com/organizations/
 
 Response
 
