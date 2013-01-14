@@ -209,8 +209,8 @@ e.g. user_userkey, tech_userkey, created_userkey
     /users  (search by email or name)
     /technicians
     /classes
-    /ticket-posts
-    /tasktypes
+    tickets/{ticketkey}/posts
+    tickets/{ticketkey}/tasktypes
     /queues
     /config  (need to retrieve current instance TimeZoneOffset, is-locationTracking etc)
 
