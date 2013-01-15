@@ -197,25 +197,25 @@ e.g. user_userkey, tech_userkey, created_userkey
 ## Objects
 
     /accounts
-    /payments    (aka staff payments or bills)
     /articles    (kb articles)
     /assets    (future)
+    /classes    
+    /config  (need to retrieve current instance TimeZoneOffset, is-locationTracking etc)        
     /invoices
     /organizations
+    /payments    (aka staff payments or bills)
     /projects
+    /technicians
+    /tasktypes - all available tasktypes 
     /tickets
+        /tickets/{ticketkey}/posts
+        /tickets/{ticketkey}/tasktypes - allowed in ticket tasktypes     
     /timelogs
     /todo-lists
     /todos
     /users  (search by email or name)
-    /technicians
-    /classes
-    /tasktypes - all available tasktypes 
-    tickets/{ticketkey}/posts
-    tickets/{ticketkey}/tasktypes - allowed in ticket tasktypes 
     /queues
-    /config  (need to retrieve current instance TimeZoneOffset, is-locationTracking etc)
-
+    
 ## Methods (check https://github.com/37signals/bcx-api/blob/master/sections/accesses.md)
  
     /tickets/h8s2f2/posts - add post
