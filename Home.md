@@ -208,8 +208,8 @@ e.g. user_userkey, tech_userkey, created_userkey
     /technicians
     /tasktypes - all available tasktypes 
     /tickets
-        /tickets/{ticketkey}/posts
-        /tickets/{ticketkey}/tasktypes - allowed in ticket tasktypes     
+        /tickets/{key}/posts
+        /tickets/{key}/taskTypes - allowed in ticket tasktypes     
     /timelogs
     /todo-lists
     /todos
