@@ -196,7 +196,8 @@ e.g. user_userkey, tech_userkey, created_userkey
 
 ## Objects
 
-    /accounts (search by email or name)
+    /accounts
+    /users  (search by email or name)
     /articles    (kb articles)
     /assets    (future)
     /classes    
