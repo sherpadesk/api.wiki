@@ -196,7 +196,7 @@ e.g. user_userkey, tech_userkey, created_userkey
 
 ## Objects
 
-    /accounts
+    /accounts (search by email or name)
     /articles    (kb articles)
     /assets    (future)
     /classes    
@@ -213,7 +213,6 @@ e.g. user_userkey, tech_userkey, created_userkey
     /timelogs
     /todo-lists
     /todos
-    /users  (search by email or name)
     /queues
     
 ## Methods (check https://github.com/37signals/bcx-api/blob/master/sections/accesses.md)
