@@ -67,7 +67,7 @@ Callbacks are needed for users implementing JSONP.  Using the “jsonp” callba
     ?jsonp=FUNC_NAME
      
     e.g. 
-    https://api.sherpadesk.com/tickets/1?jsonp=HelloWorld
+    https://api.sherpadesk.com/v1/tickets/1?jsonp=HelloWorld
 
 a standard JSON Response
 
