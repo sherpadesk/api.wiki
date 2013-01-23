@@ -95,15 +95,12 @@ API requests which return multiple objects are limited to 25 records per page.  
     /tickets/?page=1&perPage=50
 
 ## Error Messages
-Details of error or missing data can be found in the Json data payload.
+Details of error or missing data can be found in Status Description.
 
-    HTTP/1.1 400 Bad Request
+    HTTP/1.1 400 Missing the user or class to transfer the ticket.
     Content-Type: application/json
     Content-Length: xxxx
  
-    {"error":"Missing the user or class to transfer the ticket."}
-
-
 
 
 ## HTML Return Codes
