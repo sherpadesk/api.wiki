@@ -62,12 +62,12 @@ All requests the first url segment is /vX, such as "/v1/accounts/"
 
 
 ## JSONP CallBacks
-Callbacks are needed for users implementing JSONP.  Using the “jsonp” callback parameter you are instructing our web service end point to wrap the json output in a javascript function.  Remember JSONP only supports HTTP GET requests.
+Callbacks are needed for users implementing JSONP.  Using the “callback” parameter you are instructing our web service end point to wrap the json output in a javascript function.  Remember JSONP only supports HTTP GET requests.
 
-    ?jsonp=FUNC_NAME
+    ?callback=FUNC_NAME
      
     e.g. 
-    https://api.sherpadesk.com/v1/tickets/1?jsonp=HelloWorld
+    https://api.sherpadesk.com/v1/tickets/1?callback=HelloWorld
 
 a standard JSON Response
 
