@@ -179,7 +179,10 @@ Examples below are the same date and time.
 
 1994-11-05T13:15:30Z
 
-
+## Local Time
+Important to know, that api return dates in UTC
+So if you need to know instance local time you should get also _timezoneoffset_
+from /config
 
 ## User Foreign Key References
 Have the suffix “_userid” or "_userkey" to let developer know this is a USER foreign key
