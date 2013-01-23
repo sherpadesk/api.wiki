@@ -181,6 +181,7 @@ Examples below are the same date and time.
 
 ## Local Time
 Important to know, that api return dates in UTC
+
 So if you need to know instance local time you should get also _timezoneoffset_
 from /config
 
