@@ -216,11 +216,11 @@ e.g. user_userkey, tech_userkey, created_userkey
     /ticket_actions
     /technicians
     /users  (search by email or name)
-
+    /projects/{id}/ticket_time_logs
+    /projects/{id}/time_logs
 
     /payments    (aka staff payments or bills)
     /assets    (future)
-    /timelogs
 
     
 ## Tickets
