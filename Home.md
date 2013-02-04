@@ -159,19 +159,19 @@ Idempotent, multiple identical requests should have the same effect.
 ## Field Naming & Formats
 
 ###Bit – Boolean
-Field names can have present or past tense and have the prefix “is-“.  e.g. is-active, is-enabled, is-created
+Field names can have present or past tense and have the prefix “is_“.  e.g. is_active, is_enabled, is_created
 
 Values are 1 (true), 0 (false), “null” (null)
 
 ###Dates | no time
 Format is YYYY-MM-DD
 
-Date fields are in past tense and have the suffix “-date”.  e.g. created-date, updated-date, sent-date.
+Date fields are in past tense and have the suffix “_date”.  e.g. created_date, updated_date, sent_date.
 
 ###Time
 Format is YYYY-MM-DDThh:mm:ss.sTZD  (refer to  W3C ISO 8601)
 
-Time fields are in the past tense and have the suffix “-time”.  e.g created-time, updated-time, sent-time
+Time fields are in the past tense and have the suffix “_time”.  e.g created_time, updated_time, sent_time
 
 Examples below are the same date and time.
 
@@ -198,37 +198,33 @@ e.g. user_userkey, tech_userkey, created_userkey
 ## Objects
 
     /accounts
-    /users  (search by email or name)
-    /articles    (kb articles)
-    /assets    (future)
     /classes    
-    /config  (need to retrieve current instance TimeZoneOffset, is-locationTracking etc)        
-    /invoices
-    /organizations
-    /payments    (aka staff payments or bills)
+    /config  (need to retrieve current instance time_zone_offset, is_location_tracking etc)        
+    /articles    (kb articles)
     /projects
-    /technicians
-    /tasktypes - all available tasktypes 
-    /tickets
-        /tickets/{key}/posts
-        /tickets/{key}/taskTypes - allowed in ticket tasktypes     
-    /timelogs
-    /todo-lists
     /todos
-    /queues
-    
-## Methods (check https://github.com/37signals/bcx-api/blob/master/sections/accesses.md)
- 
-    /tickets/h8s2f2/posts - add post
-    /tickets/h8s2f2/posts/123 - POST edit post 123
-    /tickets/h8s2f2/technicians - assigned technicians
-    /tickets/h8s2f2/technicians - add alternate technician (via JSON payload)
-    /tickets/h8s2f2 - transfer, close (via JSON payload)
-
+    /invoices
+    /posts
+    /levels
+    /organizations
+    /login
     /ping  - a simple method you can call that will return a "All OK!" as long as everything is good. 
+    /priorities
+    /queues
+    /task_types - all available tasktypes 
+    /tickets
+    /ticket_actions
+    /technicians
+    /users  (search by email or name)
 
+
+    /payments    (aka staff payments or bills)
+    /assets    (future)
+    /timelogs
+
+    
 ## Tickets
-**Status List:** open | closed | onHold
+**Status List:** open | closed | on_hold
 
 ### Get a List of Tickets
 
@@ -245,10 +241,10 @@ POST /tickets
         "status" : "open",
         "subject" : "My Printer is Not Working",
         "message" : "user long message here",  (html)
-        "classId" : "292f2f2f2kmflkmll2k23lk",
-        "accountId" : "flj29fjl2jf092jf92jf",
-        "user_userId" : "2fj2lifj2lio2j2cc2lk",
-        "tech_userId" : "2k3hj234lj2lkj2l34j324"
+        "class_id" : "292f2f2f2kmflkmll2k23lk",
+        "account_id" : "flj29fjl2jf092jf92jf",
+        "user_user_id" : "2fj2lifj2lio2j2cc2lk",
+        "tech_user_id" : "2k3hj234lj2lkj2l34j324"
     }
         
 ### Update a Ticket
