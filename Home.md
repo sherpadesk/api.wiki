@@ -232,7 +232,32 @@ e.g. user_userkey, tech_userkey, created_userkey
     
     /tickets?page=2    {returns page 2 of list of tickets, 25 records per page}
     
-    /tickets?status=closed   {filters the list for the property "status" is closed}
+    /tickets?status=closed&sort=my_tickets   {filters the list for the property "status" is closed}
+
+#### List of Statuses
+
+	all
+	all_open
+	open
+	closed
+	on_hold
+	parts_on_order
+	open_closed
+
+
+#### List of Sort Modes
+
+	not_set
+	my_tickets
+	my_tickets_as_user
+	my_tickets_as_user_and_tech
+	tech_tickets
+	tickets_as_user_not_tech
+	tickets_as_super_user_not_tech
+	super_user_tickets
+	support_group_tickets
+	my_tickets_as_alternate_tech
+
 
 ### Create a Ticket
 POST /tickets
