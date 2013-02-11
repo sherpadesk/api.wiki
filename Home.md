@@ -236,14 +236,14 @@ e.g. user_userkey, tech_userkey, created_userkey
 
 #### List of Statuses
 
-	all
-	all_open
-	open
+	open  
 	closed
 	on_hold
 	parts_on_order
-	open_closed
 
+    i.e. 
+    for open -> /tickets?status=open (returns all open tickets)
+    for open OR closed -> /tickets?status=open&status=closed (returns all open OR closed tickets)
 
 #### List of Roles Modes
 
