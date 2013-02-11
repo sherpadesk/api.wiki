@@ -249,9 +249,12 @@ e.g. user_userkey, tech_userkey, created_userkey
 
 	user
 	tech
-	(user)or(tech)
-	(user)and(tech)
+        alt_tech
 
+    i.e. 
+    for user -> /tickets?status=open&user={key}&role=user (returns all open tickets where I am the user)
+    for user OR tech -> /tickets?status=open&user={key}&role=user&role=tech (returns all open tickets where I am the user OR tech)
+    for user OR tech or Alt Tech -> /tickets?status=open&user={key} (returns all open tickets where I am the user OR tech)
 
 ### Create a Ticket
 POST /tickets
