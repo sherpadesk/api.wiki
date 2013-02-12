@@ -242,8 +242,13 @@ e.g. user_userkey, tech_userkey, created_userkey
 	parts_on_order
 
     i.e. 
-    for open -> /tickets?status=open (returns all open tickets)
+    for open -> /tickets?status=open (returns all open tickets related to user -> from api_key)
     for open OR closed -> /tickets?status=open&status=closed (returns all open OR closed tickets)
+
+#### All Open Tickets
+
+    List all OPEN tickets within your Organization and Instance
+    /tickets/allopen/
 
 #### List of Roles Modes
 
