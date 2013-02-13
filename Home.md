@@ -232,7 +232,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     
     /tickets?page=2    {returns page 2 of list of tickets, 25 records per page}
     
-    /tickets?status=closed&role=user&name=Pat   {filters the list for the property "status" is closed}
+    /tickets?status=closed&role=user   {filters the list for the property "status" is closed}
 
 #### List of Statuses
 
