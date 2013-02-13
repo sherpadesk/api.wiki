@@ -224,7 +224,6 @@ e.g. user_userkey, tech_userkey, created_userkey
 
     
 ## Tickets
-**Status List:** open | closed | on_hold
 
 ### Get a List of Tickets
 
@@ -239,16 +238,14 @@ e.g. user_userkey, tech_userkey, created_userkey
 	open  
 	closed
 	on_hold
-	parts_on_order
 
     i.e. 
-    for open -> /tickets?status=open (returns all open tickets related to user -> from api_key)
-    for open OR closed -> /tickets?status=open&status=closed (returns all open OR closed tickets)
+    /tickets?status=open (returns all open tickets related to user -> from api_key)
+    /tickets?status=open,closed (returns all open OR closed tickets)
 
 #### All Open Tickets
 
-    List all OPEN tickets within your Organization and Instance
-    /tickets/allopen/
+    /tickets/allopen/    (magic query, shows all open, all users, all techs, everyone)
 
 #### List of Roles Modes
 
