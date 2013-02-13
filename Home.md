@@ -240,12 +240,12 @@ e.g. user_userkey, tech_userkey, created_userkey
 	on_hold
 
     i.e. 
-    /tickets?status=open (returns all open tickets related to user -> from api_key)
-    /tickets?status=open,closed (returns all open OR closed tickets)
+    /tickets?status=open     {returns all open tickets related to user -> from api_key}
+    /tickets?status=open,closed    {returns all open OR closed tickets}
 
 #### All Open Tickets
 
-    /tickets/allopen/    (magic query, shows all open, all users, all techs, everyone)
+    /tickets/allopen/         {magic query, shows all open, all users, all techs, everyone}
 
 #### List of Roles Modes
 
@@ -254,9 +254,9 @@ e.g. user_userkey, tech_userkey, created_userkey
     alt_tech
 
     i.e. 
-    for user -> /tickets?status=open&user={key}&role=user (returns all open tickets where I am the user)
-    for user OR tech -> /tickets?status=open&user={key}&role=user&role=tech (returns all open tickets where I am the user OR tech)
-    for user OR tech OR alt_tech -> /tickets?status=open&user={key} (returns all open tickets where I am the user OR tech OR alt_tech)
+    /tickets?status=open&user={key}&role=user        {returns all open tickets where I am the user}
+    /tickets?status=open&user={key}&role=user,tech      {returns all open tickets where I am the user OR tech}
+    /tickets?status=open&user={key}     {all roles, returns all open tickets where I am the user OR tech OR alt_tech}
 
 ### Create a Ticket
 POST /tickets
