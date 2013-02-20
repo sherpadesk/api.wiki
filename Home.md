@@ -278,6 +278,100 @@ PUT /tickets/h8s2f2/
         "status" : "closed"
     }
     
+### Response a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "action" : "response",
+        "note_text": "example"
+    }
+  
+	  
+### PickUp a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "action" : "pickup",
+        "note_text": "example"
+    }
+    
+
+### OnHold a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "action" : "onhold",
+        "note_text": "example"
+    }
+    
+
+### Close a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "action" : "close",
+        "note_text": "example",
+        "is_send_notifications": true
+    }
+    
+
+### ReOpen a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "action" : "reopen",
+        "note_text": "example"
+    }
+    
+
+### Confirm a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "action" : "confirm",
+        "note_text": "example"
+    }
+    
+
+### Input Time a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "action" : "input_time",
+        "note_text": "example",
+        "task_type_id": 2,
+        "hours": 2
+    }
+    
+
+### Transfer To Tech a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "action" : "transfer_to_tech",
+        "note_text": "example",
+        "transfer_to_tech_id": 12345,
+        "keep_attached": false
+    }
+    
+    
+### Attach Alt_User a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "action" : "attach_alt_user",
+        "transfer_to_tech_id": 12345
+    }
+    
+
+### Attach Alt_User a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "action" : "attach_alt_user",
+        "transfer_to_tech_id": 12345
+    }
+    
 ### Get a Ticket
 
     GET /tickets/h8s2f2   {returns a single ticket}
