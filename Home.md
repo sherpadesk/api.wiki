@@ -264,43 +264,34 @@ POST /tickets
     {
         "status" : "open",
         "subject" : "My Printer is Not Working",
-        "message" : "user long message here",  (html)
-        "class_id" : "292f2f2f2kmflkmll2k23lk",
-        "account_id" : "flj29fjl2jf092jf92jf",
-        "user_user_id" : "2fj2lifj2lio2j2cc2lk",
-        "tech_user_id" : "2k3hj234lj2lkj2l34j324"
+        "initial_post" : "user long message here", 
+        "class_id" : 3,
+        "account_id" : 654321,
+        "user_id" : 67890,
+        "tech_id" : 12345
     }
         
 ### Update a Ticket
 PUT /tickets/h8s2f2/
 
     {
-        "status" : "closed"
+        "status" : "closed",
+        "note_text" : "some note"
     }
     
 ### Response a Ticket
-PUT /tickets/h8s2f2/
+POST /tickets/h8s2f2/posts
 
     {
-        "action" : "response",
         "note_text": "example"
     }
   
 	  
-### PickUp a Ticket
-PUT /tickets/h8s2f2/
-
-    {
-        "action" : "pickup",
-        "note_text": "example"
-    }
-    
-
 ### OnHold a Ticket
 PUT /tickets/h8s2f2/
 
     {
-        "action" : "onhold",
+        "status" : "onhold",
         "note_text": "example"
     }
     
@@ -309,7 +300,7 @@ PUT /tickets/h8s2f2/
 PUT /tickets/h8s2f2/
 
     {
-        "action" : "close",
+        "status" : "closed",
         "note_text": "example",
         "is_send_notifications": true
     }
@@ -319,10 +310,20 @@ PUT /tickets/h8s2f2/
 PUT /tickets/h8s2f2/
 
     {
-        "action" : "reopen",
+        "status" : "open",
         "note_text": "example"
     }
     
+
+### PickUp a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "action" : "pickup",
+        "note_text": "example"
+    }
+    
+
 
 ### Confirm a Ticket
 PUT /tickets/h8s2f2/
@@ -334,10 +335,9 @@ PUT /tickets/h8s2f2/
     
 
 ### Input Time a Ticket
-PUT /tickets/h8s2f2/
+POST /tickets/h8s2f2/time_logs
 
     {
-        "action" : "input_time",
         "note_text": "example",
         "task_type_id": 2,
         "hours": 2
@@ -345,31 +345,25 @@ PUT /tickets/h8s2f2/
     
 
 ### Transfer To Tech a Ticket
-PUT /tickets/h8s2f2/
+PUT /tickets/h8s2f2/tech/{tech_id}
 
     {
-        "action" : "transfer_to_tech",
         "note_text": "example",
-        "transfer_to_tech_id": 12345,
         "keep_attached": false
     }
     
     
 ### Attach Alt_User a Ticket
-PUT /tickets/h8s2f2/
+POST /tickets/h8s2f2/user/{user_id}
 
     {
-        "action" : "attach_alt_user",
-        "transfer_to_tech_id": 12345
     }
     
 
-### Attach Alt_User a Ticket
-PUT /tickets/h8s2f2/
+### Attach Alt_Tech a Ticket
+POST /tickets/h8s2f2/tech/{tech_id}
 
     {
-        "action" : "attach_alt_user",
-        "transfer_to_tech_id": 12345
     }
     
 ### Get a Ticket
