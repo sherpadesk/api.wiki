@@ -345,7 +345,7 @@ POST /tickets/h8s2f2/time_logs
     
 
 ### Transfer To Tech a Ticket
-PUT /tickets/h8s2f2/tech/{tech_id}
+PUT /tickets/h8s2f2/technicians/{tech_id}
 
     {
         "note_text": "example",
@@ -354,17 +354,15 @@ PUT /tickets/h8s2f2/tech/{tech_id}
     
     
 ### Attach Alt_User a Ticket
-POST /tickets/h8s2f2/user/{user_id}
+POST /tickets/h8s2f2/users/{user_id}
 
-    {
-    }
+    {}
     
 
 ### Attach Alt_Tech a Ticket
-POST /tickets/h8s2f2/tech/{tech_id}
+POST /tickets/h8s2f2/technicians/{tech_id}
 
-    {
-    }
+    {}
     
 ### Get a Ticket
 
