@@ -247,7 +247,7 @@ e.g. user_userkey, tech_userkey, created_userkey
 
     /tickets/allopen/         {magic query, shows all open, all users, all techs, everyone}
 
-### Get a Time Logs of Tickets
+### Get Time Logs of Tickets
 
     /tickets/gfher5/time_logs
 
