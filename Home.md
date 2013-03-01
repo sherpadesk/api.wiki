@@ -335,16 +335,6 @@ PUT /tickets/h8s2f2/
     }
     
 
-### Input Time a Ticket
-POST /tickets/h8s2f2/time_logs
-
-    {
-        "note_text": "example",
-        "task_type_id": 2,
-        "hours": 2
-    }
-    
-
 ### Transfer To Tech a Ticket
 PUT /tickets/h8s2f2/technicians/{tech_id}
 
@@ -372,9 +362,26 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
 ## Time
 
-### Get Time Logs of Tickets
+### Get Time Logs of Ticket
 
-    /time?ticket=gfher5
+    GET /time?ticket=gfher5
+
+### Get Time Logs of Project
+
+    GET /time?project=123
+
+### Get Time Logs of Project Tickets
+
+    GET /time?project=123&type=tickets
+
+### Input Time a Ticket
+POST /time?ticket=h8s2f2
+
+    {
+        "note_text": "example",
+        "task_type_id": 2,
+        "hours": 2
+    }
 
 ## Links
 
