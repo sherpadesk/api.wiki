@@ -248,10 +248,6 @@ e.g. user_userkey, tech_userkey, created_userkey
 
     /tickets/allopen/         {magic query, shows all open, all users, all techs, everyone}
 
-### Get Time Logs of Tickets
-
-    /tickets/gfher5/time_logs
-
 #### List of Roles Modes
 
     user
@@ -374,7 +370,13 @@ POST /tickets/h8s2f2/technicians/{tech_id}
     GET /tickets/h8s2f2   {returns a single ticket}
     GET /tickets/12345   {returns a single ticket}
 
-### Links
+## Time
+
+### Get Time Logs of Tickets
+
+    /time?ticket=gfher5
+
+## Links
 
 RESTful API Server – Doing it the right way (Part 1) (http://blog.mugunthkumar.com/articles/restful-api-server-doing-it-the-right-way-part-1/)
 Nobody Understands REST or HTTP (http://blog.steveklabnik.com/posts/2011-07-03-nobody-understands-rest-or-http)
