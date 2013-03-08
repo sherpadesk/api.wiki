@@ -303,7 +303,10 @@ PUT /tickets/h8s2f2/
     {
         "status" : "closed",
         "note_text": "example",
-        "is_send_notifications": true
+        "is_send_notifications": true,
+        "resolved": true,
+        "confirmed": true,
+        "confirm_note": "confirmed by me"
     }
     
 
