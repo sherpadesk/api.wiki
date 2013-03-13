@@ -24,12 +24,12 @@ Status: 200 OK
     }
 
 ### Retrieve Orgs and Instances
-Use HTTP Basic Authentication in the format = x:ApiToken
+Use HTTP Basic Authentication in the format = x:api_token
 Request
 
     GET /v1/organizations/
     
-    e.g. https://x:{apiKey}@api.sherpadesk.com/organizations/
+    e.g. https://x:{api_token}@api.sherpadesk.com/organizations/
 
 Response
 
@@ -47,11 +47,11 @@ Response
      ]
 
 ### All Other Follow-Up Requests
-Use HTTP Basic Authentication in the format = OrgKey-InstanceKey:ApiToken
+Use HTTP Basic Authentication in the format = org_key-instance_key:api_token
 
 Example Request
 
-    https://{orgKey}-{instanceKey}:{apiToken}@api.sherpadesk.com/tickets/?status=closed&priority=3
+    https://{org_key}-{instance_key}:{api_token}@api.sherpadesk.com/tickets/?status=closed&priority=3
 
 
 ## Versioning
