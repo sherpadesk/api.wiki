@@ -89,11 +89,11 @@ Pseudo Unique Keys are used on some objects and resources in place of integer or
 
 
 ## Pages
-API requests which return multiple objects are limited to 25 records per page.  Page numbers start at 1.   If your results contain 25 objects you should inspect the next page for additional objects.  Use the query string “page=2″.
+API requests which return multiple objects are limited to 25 records per page.  Page numbers start at 0.   If your results contain 25 objects you should inspect the next page for additional objects.  Use the query string “page=1″.
 
-    /tickets/?page=2     {default returns up to 25 records}
+    /tickets/?page=1     {default returns up to 25 records}
     
-    /tickets/?page=1&perPage=50
+    /tickets/?page=1&limit=50
 
 ## Error Messages
 Details of error or missing data can be found in Status Description.
