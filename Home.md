@@ -8,6 +8,8 @@
 **Instances** - 99% of SherpaDesk clients should only have 1 Org and 1 Instance. By default this instance is named "Main".  If for some reason you are a larger organization you might have multiple instances like: HR, Accounting,IT, ....
 
 ## Authenticate
+
+### Basic  Authentification
 Pass your email address and password to retrieve your api token.  This is the same api token you can view in the web app by navigating to "Your Profile."
 
     GET https://api.sherpadesk.com/ 
@@ -53,6 +55,28 @@ Example Request
 
     https://{org_key}-{instance_key}:{api_token}@api.sherpadesk.com/tickets/?status=closed&priority=3
 
+### Authentification via JSON payload
+
+For client which cannot use Basic Auth, i.e. IE8-10. There is a way to pass token, organization and instance via JSON payload or querystring parameters.
+
+Example requests
+
+    GET /v1/organizations/
+    
+    { 
+       "api_token" : "dfdfre3m3mjqxm8ej2cscfajmxpsew33m"
+    }
+
+    GET https://api.sherpadesk.com/tickets/?status=closed&priority=3&api_token=dfdfre3m3mjqxm8ej2cscfajmxpsew33m&org_key=zwoja4&instance_key=ms2asm
+
+    POST https://api.sherpadesk.com/tickets/gfhf/posts 
+
+    { 
+     "note_text" : "my post",
+     "api_token" : "dfdfre3m3mjqxm8ej2cscfajmxpsew33m",
+     "org_key" : "4woja4",
+     "instance_key" : "5s2asm"
+    }
 
 ## Versioning
 All requests the first url segment is /vX, such as "/v1/accounts/"
