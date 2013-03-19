@@ -67,9 +67,9 @@ Example requests
        "api_token" : "dfdfre3m3mjqxm8ej2cscfajmxpsew33m"
     }
 
-    GET https://api.sherpadesk.com/tickets/?status=closed&priority=3&api_token=dfdfre3m3mjqxm8ej2cscfajmxpsew33m&org_key=zwoja4&instance_key=ms2asm
+    GET /v1/tickets/?status=closed&priority=3&api_token=dfdfre3m3mjqxm8ej2cscfajmxpsew33m&org_key=zwoja4&instance_key=ms2asm
 
-    POST https://api.sherpadesk.com/tickets/gfhf/posts 
+    POST /v1/tickets/gfhf/posts 
 
     { 
      "note_text" : "my post",
