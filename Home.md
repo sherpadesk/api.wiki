@@ -78,6 +78,28 @@ Example requests
      "instance_key" : "5s2asm"
     }
 
+### JQUERY Example
+
+    $.ajax({
+            type: 'POST',
+            beforeSend: function (xhr) {
+                xhr.withCredentials = true;
+                xhr.setRequestHeader('Authorization', 
+                                     'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
+                },
+            crossDomain: true,
+            url: 'http://api.sherpadesk.com' + '/method',
+            async: false,
+            cache: false,
+            data: {"note_text": "example",
+                   "task_type_id": 0,
+                   "hours": 2}, 
+            dataType: 'json'  
+		}); 
+Note:
+1) need to include local jquery  library. Remote library not works with CORS
+2) need to define HTTPS://api.sherpadesk.com with protocol 
+
 ## Versioning
 All requests the first url segment is /vX, such as "/v1/accounts/"
 
