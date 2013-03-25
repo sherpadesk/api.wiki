@@ -98,6 +98,7 @@ Example requests
 		}); 
 Note:
 1) need to include local jquery  library. Remote library not works with CORS
+
 2) need to define HTTPS://api.sherpadesk.com with protocol 
 
 ## Versioning
