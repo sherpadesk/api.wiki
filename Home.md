@@ -57,26 +57,15 @@ Example Request
 
 ### Authentification via JSON payload
 
-For client which cannot use Basic Auth, i.e. IE8-10. There is a way to pass token, organization and instance via JSON payload or querystring parameters.
+We support IE10 only, because it has CORS support.
+all requests works (also PUT and POST)
+Need to use latest JQuery and
+$.support.cors = true;
 
-Example requests
-
-    GET /v1/organizations/
-    
-    { 
-       "api_token" : "dfdfre3m3mjqxm8ej2cscfajmxpsew33m"
-    }
-
-    GET /v1/tickets/?status=closed&priority=3&api_token=dfdfre3m3mjqxm8ej2cscfajmxpsew33m&org_key=zwoja4&instance_key=ms2asm
-
-    POST /v1/tickets/gfhf/posts 
-
-    { 
-     "note_text" : "my post",
-     "api_token" : "dfdfre3m3mjqxm8ej2cscfajmxpsew33m",
-     "org_key" : "4woja4",
-     "instance_key" : "5s2asm"
-    }
+Why we still need $.support.cors?
+Answer:
+Internet Explorer 10 now has native support for CORS. However, as of this writing, IE 10 only supports credentialed requests between domains that have a matching second-level domain name, e.g., a.mydomain.com requesting to b.mydomain.com. It is not yet possible to send credentials between mydomain.com and otherdomain.com.
+(http://techblog.constantcontact.com/software-development/using-cors-for-cross-domain-ajax-requests/)
 
 ### JQUERY Example
 
