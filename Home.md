@@ -55,34 +55,16 @@ Example Request
 
     https://{org_key}-{instance_key}:{api_token}@api.sherpadesk.com/tickets/?status=closed&priority=3
 
-### IE 10 Support
-
-We support IE10 only, because it has CORS support.
-all requests works (also PUT and POST)
-Need to use latest JQuery and
-$.support.cors = true;
-
-Why we still need $.support.cors?
-Answer:
-Internet Explorer 10 now has native support for CORS. However, as of this writing, IE 10 only supports credentialed requests between domains that have a matching second-level domain name, e.g., a.mydomain.com requesting to b.mydomain.com. It is not yet possible to send credentials between mydomain.com and otherdomain.com.
-(http://techblog.constantcontact.com/software-development/using-cors-for-cross-domain-ajax-requests/)
-
 ### JQUERY Example
 
     $.ajax({
             type: 'POST',
             beforeSend: function (xhr) {
-                xhr.withCredentials = true;
                 xhr.setRequestHeader('Authorization', 
                                      'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
                 },
-            crossDomain: true,
             url: 'http://api.sherpadesk.com' + '/method',
-            async: false,
-            cache: false,
-            data: {"note_text": "example",
-                   "task_type_id": 0,
-                   "hours": 2}, 
+            data: {"note_text": "example"}, 
             dataType: 'json'  
 		}); 
 Note:
