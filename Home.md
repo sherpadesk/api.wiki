@@ -55,7 +55,7 @@ Example Request
 
     https://{org_key}-{instance_key}:{api_token}@api.sherpadesk.com/tickets/?status=closed&priority=3
 
-### Authentification via JSON payload
+### IE 10 Support
 
 We support IE10 only, because it has CORS support.
 all requests works (also PUT and POST)
