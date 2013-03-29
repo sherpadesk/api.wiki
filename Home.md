@@ -396,6 +396,10 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
     GET /time?project=123&type=tickets
 
+### Get Recent Time Logs
+
+    GET /time?type=recent
+
 ### Input Time a Ticket
 POST /time?ticket=h8s2f2
 
