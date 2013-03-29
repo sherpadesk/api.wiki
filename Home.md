@@ -398,7 +398,7 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
 ### Get Recent Time Logs
 
-    **type:** 
+    _type:_
     * recent - {returns all recent time logs}
     * unlinked_fb - {returns all recent unlinked FreshBooks time logs}
     * linked_fb - {returns all recent linked FreshBooks time logs}
