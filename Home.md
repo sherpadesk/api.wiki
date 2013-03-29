@@ -399,11 +399,11 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 ### Get Recent Time Logs
 
 **type:** 
-* recent         {returns all recent time logs}
-* unlinked_fb         {returns all recent unlinked FreshBooks time logs}
-* linked_fb         {returns all recent linked FreshBooks time logs}
-* invoiced         {returns all recent invoiced time Logs}
-* not_invoiced         {returns all recent nor invoiced time Logs}
+* recent - {returns all recent time logs}
+* unlinked_fb - {returns all recent unlinked FreshBooks time logs}
+* linked_fb - {returns all recent linked FreshBooks time logs}
+* invoiced - {returns all recent invoiced time Logs}
+* not_invoiced - {returns all recent nor invoiced time Logs}
 
 **project**        {project id}
 **account**        {account id}
