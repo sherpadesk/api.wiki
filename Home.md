@@ -382,6 +382,16 @@ POST /tickets/h8s2f2/technicians/{tech_id}
     GET /tickets/h8s2f2   {returns a single ticket}
     GET /tickets/12345   {returns a single ticket}
 
+## Users
+
+### Get a List of Users
+
+    GET /users       {return users list}
+
+    GET /users?firstname=Jon&lastname=Vickers&email=jon.vickers@micajah.com  {returns user with Firstname=Jon and Lastname=Vickers and Email=jon.vickers@micajah.com }
+    
+    GET /users?id=1225  {return user with ID=1225}
+
 ## Time
 
 ### Get Time Logs of Ticket
