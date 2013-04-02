@@ -430,9 +430,10 @@ POST /tickets/h8s2f2/technicians/{tech_id}
     GET /time/123?type=project   {return a project time log}
 
 ### Input Time a Ticket
-POST /time?ticket=h8s2f2
+POST /time
 
     {
+        "ticket_key": "h8s2f2",
         "note_text": "example",
         "task_type_id": 2,
         "hours": 2
