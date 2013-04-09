@@ -57,16 +57,79 @@ Example Request
 
 ### JQUERY Example
 
+#### GET
+    $.ajax({
+            type: 'GET',
+            beforeSend: function (xhr) {
+                xhr.setRequestHeader('Authorization', 
+                                     'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
+                },
+            url: 'http://api.sherpadesk.com' + '/tickets',
+            data: {}, 
+            dataType: 'json',
+            success: function (d) {
+                     alert('success');  
+            },
+            error: function (e, textStatus, errorThrown) {
+                     alert(textStatus);
+            }
+	}); 
+#### POST
+
     $.ajax({
             type: 'POST',
             beforeSend: function (xhr) {
                 xhr.setRequestHeader('Authorization', 
                                      'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
                 },
-            url: 'http://api.sherpadesk.com' + '/method',
+            url: 'http://api.sherpadesk.com' + '/ticket/{key}/posts',
             data: {"note_text": "example"}, 
-            dataType: 'json'  
+            dataType: 'json',
+            success: function (d) {
+                     alert('success');  
+            },
+            error: function (e, textStatus, errorThrown) {
+                     alert(textStatus);
+            }
 		}); 
+#### PUT
+
+    $.ajax({
+            type: 'PUT',
+            beforeSend: function (xhr) {
+                xhr.setRequestHeader('Authorization', 
+                                     'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
+                },
+            url: 'http://api.sherpadesk.com' + '/ticket/{key}',
+            data: {"status": "open"}, 
+            dataType: 'json',
+            success: function (d) {
+                     alert('success');  
+            },
+            error: function (e, textStatus, errorThrown) {
+                     alert(textStatus);
+            }
+		}); 
+
+#### DELETE
+
+    $.ajax({
+            type: 'DELETE',
+            beforeSend: function (xhr) {
+                xhr.setRequestHeader('Authorization', 
+                                     'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
+                },
+            url: 'http://api.sherpadesk.com' + '/tickets/{key}',
+            data: {}, 
+            dataType: 'json',
+            success: function (d) {
+                     alert('success');  
+            },
+            error: function (e, textStatus, errorThrown) {
+                     alert(textStatus);
+            }
+	}); 
+
 Note:
 
 1) need to include local jquery  library. Remote library not works with CORS
