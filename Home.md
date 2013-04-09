@@ -82,7 +82,7 @@ Example Request
                 xhr.setRequestHeader('Authorization', 
                                      'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
                 },
-            url: 'http://api.sherpadesk.com' + '/ticket/{key}/posts',
+            url: 'http://api.sherpadesk.com' + '/tickets/{key}/posts',
             data: {"note_text": "example"}, 
             dataType: 'json',
             success: function (d) {
@@ -100,7 +100,7 @@ Example Request
                 xhr.setRequestHeader('Authorization', 
                                      'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
                 },
-            url: 'http://api.sherpadesk.com' + '/ticket/{key}',
+            url: 'http://api.sherpadesk.com' + '/tickets/{key}',
             data: {"status": "open"}, 
             dataType: 'json',
             success: function (d) {
