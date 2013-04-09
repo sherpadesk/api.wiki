@@ -55,7 +55,7 @@ Example Request
 
     https://{org_key}-{instance_key}:{api_token}@api.sherpadesk.com/tickets/?status=closed&priority=3
 
-### JQUERY Example
+### JQUERY Examples
 
 #### GET
     $.ajax({
