@@ -61,10 +61,10 @@ We use real test user data. So those scripts really works on production.
 
 #### GET
 
-  // Get ticket info in browser to check
-  // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
+     // Get ticket info in browser to check
+     //  http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
 
-  $.ajax({
+     $.ajax({
         type: 'GET',
         beforeSend: function (xhr) {
             xhr.setRequestHeader('Authorization', 
@@ -79,14 +79,14 @@ We use real test user data. So those scripts really works on production.
         error: function (e, textStatus, errorThrown) {
                  alert(textStatus);
         }
-  });
+     });
 
 #### POST
 
-  // Get ticket info in browser to check
-  // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
+     // Get ticket info in browser to check
+     // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
 
-  $.ajax({
+     $.ajax({
         type: 'POST',
         beforeSend: function (xhr) {
             xhr.setRequestHeader('Authorization', 
@@ -101,14 +101,14 @@ We use real test user data. So those scripts really works on production.
         error: function (e, textStatus, errorThrown) {
                  alert(textStatus);
         }
-  });      
+     });      
  
 #### PUT
 
-  // Get ticket info in browser to check
-  // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
+     // Get ticket info in browser to check
+     // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
 
-  $.ajax({
+     $.ajax({
         type: 'PUT',
         beforeSend: function (xhr) {
             xhr.setRequestHeader('Authorization', 
@@ -124,14 +124,14 @@ We use real test user data. So those scripts really works on production.
         error: function (e, textStatus, errorThrown) {
                  alert(textStatus);
         }
-  });         
+     });         
 
 #### DELETE
 
-  // Get List of Todos
-  // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t/todos
+     // Get List of Todos
+     // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t/todos
 
-  $.ajax({
+     $.ajax({
         type: 'DELETE',
         beforeSend: function (xhr) {
             xhr.setRequestHeader('Authorization', 
@@ -146,7 +146,7 @@ We use real test user data. So those scripts really works on production.
         error: function (e, textStatus, errorThrown) {
                  alert(textStatus);
         }
-  });  
+     });  
 
 Note:
 
