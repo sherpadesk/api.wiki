@@ -57,78 +57,96 @@ Example Request
 
 ### JQUERY Examples
 
+We use real test user data. So those scripts really works on production. 
+
 #### GET
-    $.ajax({
-            type: 'GET',
-            beforeSend: function (xhr) {
-                xhr.setRequestHeader('Authorization', 
-                                     'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
-                },
-            url: 'http://api.sherpadesk.com' + '/tickets',
-            data: {}, 
-            dataType: 'json',
-            success: function (d) {
-                     alert('success');  
+
+  // Get ticket info in browser to check
+  // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
+
+  $.ajax({
+        type: 'GET',
+        beforeSend: function (xhr) {
+            xhr.setRequestHeader('Authorization', 
+                                 'Basic ' + btoa('441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu'));
             },
-            error: function (e, textStatus, errorThrown) {
-                     alert(textStatus);
-            }
-	}); 
+        url: 'http://api.sherpadesk.com' + '/tickets/bjna5t',
+        data: {}, 
+        dataType: 'json',
+        success: function (d) {
+                 alert('Success! Got ticket ' + d.subject);  
+        },
+        error: function (e, textStatus, errorThrown) {
+                 alert(textStatus);
+        }
+  });
+
 #### POST
 
-    $.ajax({
-            type: 'POST',
-            beforeSend: function (xhr) {
-                xhr.setRequestHeader('Authorization', 
-                                     'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
-                },
-            url: 'http://api.sherpadesk.com' + '/tickets/{key}/posts',
-            data: {"note_text": "example"}, 
-            dataType: 'json',
-            success: function (d) {
-                     alert('success');  
+  // Get ticket info in browser to check
+  // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
+
+  $.ajax({
+        type: 'POST',
+        beforeSend: function (xhr) {
+            xhr.setRequestHeader('Authorization', 
+                                 'Basic ' + btoa('441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu'));
             },
-            error: function (e, textStatus, errorThrown) {
-                     alert(textStatus);
-            }
-		}); 
+        url: 'http://api.sherpadesk.com' + '/tickets/bjna5t/posts',
+        data: {"note_text" : "test post at " + new Date().toString() }, 
+        dataType: 'json',
+        success: function (d) {
+                 alert('Success! Posted response to ticket with key bjna5t');  
+        },
+        error: function (e, textStatus, errorThrown) {
+                 alert(textStatus);
+        }
+  });      
+ 
 #### PUT
 
-    $.ajax({
-            type: 'PUT',
-            beforeSend: function (xhr) {
-                xhr.setRequestHeader('Authorization', 
-                                     'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
-                },
-            url: 'http://api.sherpadesk.com' + '/tickets/{key}',
-            data: {"status": "open"}, 
-            dataType: 'json',
-            success: function (d) {
-                     alert('success');  
+  // Get ticket info in browser to check
+  // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
+
+  $.ajax({
+        type: 'PUT',
+        beforeSend: function (xhr) {
+            xhr.setRequestHeader('Authorization', 
+                                 'Basic ' + btoa('441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu'));
             },
-            error: function (e, textStatus, errorThrown) {
-                     alert(textStatus);
-            }
-		}); 
+        url: 'http://api.sherpadesk.com' + '/tickets/bjna5t',
+        data: {"note_text" : "status changed to CLOSED at " + new Date().toString(),
+				        "status" : "closed" }, 
+        dataType: 'json',
+        success: function (d) {
+                 alert('Success! Reopened ticket with key bjna5t');  
+        },
+        error: function (e, textStatus, errorThrown) {
+                 alert(textStatus);
+        }
+  });         
 
 #### DELETE
 
-    $.ajax({
-            type: 'DELETE',
-            beforeSend: function (xhr) {
-                xhr.setRequestHeader('Authorization', 
-                                     'Basic ' + btoa('{org_key}-{instance_key}:{api_token}'));
-                },
-            url: 'http://api.sherpadesk.com' + '/tickets/{key}',
-            data: {}, 
-            dataType: 'json',
-            success: function (d) {
-                     alert('success');  
+  // Get List of Todos
+  // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t/todos
+
+  $.ajax({
+        type: 'DELETE',
+        beforeSend: function (xhr) {
+            xhr.setRequestHeader('Authorization', 
+                                 'Basic ' + btoa('441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu'));
             },
-            error: function (e, textStatus, errorThrown) {
-                     alert(textStatus);
-            }
-	}); 
+        url: 'http://api.sherpadesk.com' + '/todos/baae8841c60f4b3dbffa33053c90aced',
+        data: {}, 
+        dataType: 'json',
+        success: function (d) {
+                 alert('Success! Todo 302ffc45b112410a8c4c21ec0f3e920b deleted');  
+        },
+        error: function (e, textStatus, errorThrown) {
+                 alert(textStatus);
+        }
+  });  
 
 Note:
 
