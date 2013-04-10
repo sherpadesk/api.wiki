@@ -119,7 +119,7 @@ We use real test user data. So those scripts really works on production.
 				        "status" : "closed" }, 
         dataType: 'json',
         success: function (d) {
-                 alert('Success! Reopened ticket with key bjna5t');  
+                 alert('Success! Closed ticket with key bjna5t');  
         },
         error: function (e, textStatus, errorThrown) {
                  alert(textStatus);
