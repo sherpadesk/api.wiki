@@ -141,7 +141,7 @@ We use real test user data. So those scripts really works on production.
         data: {}, 
         dataType: 'json',
         success: function (d) {
-                 alert('Success! Todo 302ffc45b112410a8c4c21ec0f3e920b deleted');  
+                 alert('Success! Todo baae8841c60f4b3dbffa33053c90aced deleted');  
         },
         error: function (e, textStatus, errorThrown) {
                  alert(textStatus);
