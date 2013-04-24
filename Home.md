@@ -534,6 +534,10 @@ POST /time
 
     GET /freshbooks/projects/?client=123&staff=321
 
+### Get FreshBooks Tasks
+
+    GET /freshbooks/tasks/?project=123
+
 ## Links
 
 RESTful API Server – Doing it the right way (Part 1) (http://blog.mugunthkumar.com/articles/restful-api-server-doing-it-the-right-way-part-1/)
