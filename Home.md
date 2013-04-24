@@ -538,6 +538,20 @@ POST /time
 
     GET /freshbooks/tasks/?project=123
 
+### Input FreshBooks Time Entry
+POST /freshbooks/time
+
+    {
+        "fb_staff_id": 123,
+        "fb_project_id": 321,
+        "fb_task_type_id": 2,
+        "hours": 2,
+        "notes": "example",
+        "date": 01/01/2013,
+        "time_id": 123,
+        "is_project_log": true
+    }
+
 ## Links
 
 RESTful API Server – Doing it the right way (Part 1) (http://blog.mugunthkumar.com/articles/restful-api-server-doing-it-the-right-way-part-1/)
