@@ -522,6 +522,10 @@ POST /time
 
 ## FreshBooks
 
+### Get FreshBooks Clients
+
+    GET /freshbooks/clients
+
 ## Links
 
 RESTful API Server – Doing it the right way (Part 1) (http://blog.mugunthkumar.com/articles/restful-api-server-doing-it-the-right-way-part-1/)
