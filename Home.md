@@ -552,6 +552,20 @@ POST /freshbooks/time
         "is_project_log": true
     }
 
+### Link FreshBooks Stuff
+POST /freshbooks
+
+    {
+        "user_id": 123,
+        "fb_staff_id": 321,
+        "account_id": 25,
+        "fb_client_id": 12,
+        "project_id": 123,
+        "fb_project_id": 3,
+        "task_type_id": 2,
+        "fb_task_type_id": 4
+    }
+
 ## Links
 
 RESTful API Server – Doing it the right way (Part 1) (http://blog.mugunthkumar.com/articles/restful-api-server-doing-it-the-right-way-part-1/)
