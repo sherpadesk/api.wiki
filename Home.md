@@ -552,6 +552,18 @@ POST /freshbooks/time
         "is_project_log": true
     }
 
+### Update FreshBooks Time Entry
+PUT /freshbooks/time/{key}
+
+    {
+        "fb_staff_id": 123,
+        "fb_project_id": 321,
+        "fb_task_type_id": 2,
+        "hours": 2,
+        "notes": "example",
+        "date": 01/01/2013
+    }
+
 ### Link FreshBooks Stuff
 POST /freshbooks
 
