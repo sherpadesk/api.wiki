@@ -302,6 +302,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /classes    
     /config  (need to retrieve current instance time_zone_offset, is_location_tracking etc)        
     /articles    (kb articles)
+    /activity (last 25 activities in department)
     /projects
     /todos
     /invoices
@@ -316,6 +317,8 @@ e.g. user_userkey, tech_userkey, created_userkey
     /tickets
     /ticket_actions
     /technicians
+    /invoices
+    /time
     /users  (search by email or name)
     /projects/{id}/ticket_time_logs
     /projects/{id}/time_logs
@@ -472,6 +475,16 @@ POST /tickets/h8s2f2/technicians/{tech_id}
     GET /users?firstname=Jon&lastname=Vickers&email=jon.vickers@micajah.com  {returns user with Firstname=Jon and Lastname=Vickers and Email=jon.vickers@micajah.com }
     
     GET /users?id=1225  {return user with ID=1225}
+
+## Activity
+
+### Get activity of department
+
+    GET /activity
+
+### Get activity of user
+
+    GET /activity/{user_id}
 
 ## Time
 
