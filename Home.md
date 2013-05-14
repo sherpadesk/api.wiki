@@ -564,13 +564,6 @@ PUT /freshbooks/time/{key}
         "date": 01/01/2013
     }
 
-### Unlink FreshBooks Time Entry
-PUT /freshbooks/time/unlink/{key}
-
-    {
-        "is_project_log": true
-    }
-
 ### Link FreshBooks Stuff
 POST /freshbooks
 
@@ -583,6 +576,13 @@ POST /freshbooks
         "fb_project_id": 3,
         "task_type_id": 2,
         "fb_task_type_id": 4
+    }
+
+### Unlink FreshBooks Time Entry
+PUT /freshbooks/time/unlink/{key}
+
+    {
+        "is_project_log": true
     }
 
 ## Links
