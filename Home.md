@@ -564,6 +564,13 @@ PUT /freshbooks/time/{key}
         "date": 01/01/2013
     }
 
+### Unlink FreshBooks Time Entry
+PUT /freshbooks/time/unlink/{key}
+
+    {
+        "is_project_log": true
+    }
+
 ### Link FreshBooks Stuff
 POST /freshbooks
 
