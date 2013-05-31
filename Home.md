@@ -554,6 +554,16 @@ POST /freshbooks/clients
 
     GET /freshbooks/projects/?client=123&staff=321
 
+### Create FreshBooks Project
+POST /freshbooks/projects
+
+    {
+        "project_id": 123,
+        "fb_client_id": 12,
+        "fb_staff_id": 2,
+        "account_id": 123
+    }
+
 ### Get FreshBooks Tasks
 
     GET /freshbooks/tasks/?project=123
