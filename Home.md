@@ -539,7 +539,7 @@ POST /time
 
     GET /freshbooks/clients
 
-### Create FreshBooks Client
+### Create FreshBooks Client from SherpaDesk Account
 POST /freshbooks/clients
 
     {
@@ -554,7 +554,7 @@ POST /freshbooks/clients
 
     GET /freshbooks/projects/?client=123&staff=321
 
-### Create FreshBooks Project
+### Create FreshBooks Project from SherpaDesk Project
 POST /freshbooks/projects
 
     {
@@ -567,6 +567,14 @@ POST /freshbooks/projects
 ### Get FreshBooks Tasks
 
     GET /freshbooks/tasks/?project=123
+
+### Create FreshBooks Task from SherpaDesk Task Type
+POST /freshbooks/tasks
+
+    {
+        "task_type_id": 123,
+        "fb_project_id": 12
+    }
 
 ### Input FreshBooks Time Entry
 POST /freshbooks/time
