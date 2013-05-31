@@ -539,6 +539,13 @@ POST /time
 
     GET /freshbooks/clients
 
+### Create FreshBooks Client
+POST /freshbooks/clients
+
+    {
+        "account_id": 123
+    }
+
 ### Get FreshBooks Staff
 
     GET /freshbooks/staff
