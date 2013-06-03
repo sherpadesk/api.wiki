@@ -154,12 +154,6 @@ Note:
 
 2) need to define HTTPS://api.sherpadesk.com with protocol 
 
-## Versioning
-All requests the first url segment is /vX, such as "/v1/accounts/"
-
-    /v1/.... (default)
-    /v1/tickets/
-
 
 ## JSONP CallBacks
 Callbacks are needed for users implementing JSONP.  Using the “callback” parameter you are instructing our web service end point to wrap the json output in a javascript function.  Remember JSONP only supports HTTP GET requests.
@@ -167,7 +161,7 @@ Callbacks are needed for users implementing JSONP.  Using the “callback” par
     ?callback=FUNC_NAME
      
     e.g. 
-    https://api.sherpadesk.com/v1/tickets/1?callback=HelloWorld
+    https://api.sherpadesk.com/tickets/1?callback=HelloWorld
 
 a standard JSON Response
 
