@@ -570,6 +570,10 @@ POST /freshbooks/tasks
         "fb_project_id": 12
     }
 
+### Find FreshBooks Task
+
+    GET /freshbooks/tasks/find/?name=general
+
 ### Input FreshBooks Time Entry
 POST /freshbooks/time
 
