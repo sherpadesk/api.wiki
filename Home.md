@@ -603,6 +603,13 @@ PUT /freshbooks/time/unlink/{key}
         "is_project_log": true
     }
 
+### Delete FreshBooks Time Entry
+PUT /freshbooks/time/delete/{key}
+
+    {
+        "is_project_log": true
+    }
+
 ### Link FreshBooks Stuff
 POST /freshbooks
 
