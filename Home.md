@@ -494,6 +494,8 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
     GET /projects/123/task_types - get project 123 task types
 
+    GET /technicians/123/task_types - get tech 123 task types
+
 ## Activity
 
 ### Get activity of department
