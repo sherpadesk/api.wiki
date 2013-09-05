@@ -470,6 +470,20 @@ POST /tickets/h8s2f2/technicians/{tech_id}
     
     GET /users?id=1225  {return user with ID=1225}
 
+## Projects
+
+### Get Projects
+
+    GET /projects?account=123
+
+    GET /projects?tech=123
+
+    Parameters:
+
+    account - {account id}
+
+    tech - {technician id}
+
 ## Activity
 
 ### Get activity of department
