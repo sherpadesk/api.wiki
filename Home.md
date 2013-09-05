@@ -474,15 +474,25 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
 ### Get Projects
 
-    GET /projects?account=123
+    GET /projects
 
     GET /projects?tech=123
 
     Parameters:
 
-    account - {account id}
-
     tech - {technician id}
+
+    GET /accounts/123/projects
+
+    get projects of account 123
+
+## Task Types
+
+### Get Task Types
+
+    GET /task_types - get all task types
+
+    GET /projects/123/task_types - get project 123 task types
 
 ## Activity
 
