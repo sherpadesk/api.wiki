@@ -314,9 +314,6 @@ e.g. user_userkey, tech_userkey, created_userkey
     /invoices
     /time
     /users  (search by email or name)
-    /projects/{id}/ticket_time_logs
-    /projects/{id}/time_logs
-
     /payments    (aka staff payments or bills)
     /assets    (future)
 
@@ -476,9 +473,9 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
     GET /projects
 
-    GET /accounts/123/projects -  get projects of account 123
+    GET /projects?account=123 -  get projects of account 123
     
-    GET /technicians/123/projects - get tech 123 task types
+    GET /projects?tech=123 - get tech 123 task types
 
 ## Task Types
 
@@ -486,7 +483,7 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
     GET /task_types - get all task types
 
-    GET /projects/123/task_types - get project 123 task types
+    GET /task_types?project=123 - get project 123 task types
 
 ## Activity
 
@@ -540,6 +537,26 @@ POST /time
 
     {
         "ticket_key": "h8s2f2",
+        "note_text": "example",
+        "task_type_id": 2,
+        "hours": 2
+    }
+
+### Input Time a Project
+POST /time
+
+    {
+        "project_id": "3421",
+        "note_text": "example",
+        "task_type_id": 2,
+        "hours": 2
+    }
+
+### Input Time a Account
+POST /time
+
+    {
+        "project_id": "-1",
         "note_text": "example",
         "task_type_id": 2,
         "hours": 2
