@@ -542,24 +542,15 @@ POST /time
         "hours": 2
     }
 
-### Input Time a Project
-POST /time
-
+### Input Time to Project or Account
+POST /project_time
     {
+        "tech_id" : 543,
         "project_id": "3421",
+        "account_id" :"-1",
         "note_text": "example",
         "task_type_id": 2,
-        "hours": 2
-    }
-
-### Input Time a Account
-POST /time
-
-    {
-        "project_id": "-1",
-        "note_text": "example",
-        "task_type_id": 2,
-        "hours": 2
+        "hours": 2.5
     }
 
 ## FreshBooks
