@@ -48,13 +48,38 @@ Response
          }
      ]
 
-### Example GET PUT POST DELETE Operations
+## Example GET PUT POST DELETE Operations
 
-##GET 1 Object
+###GET 1 Object
 
-    GET /ticket/26f23g 
-    GET /ticket/1001   
-    GET /account/j738d3
+    GET /tickets/26f23g 
+    GET /tickets/1001   
+    GET /accounts/j738d3
+
+###GET Many Objects
+
+    GET /tickets?status=open
+    GET /tickets?status=open&status=closed     {status open or closed}
+    GET /accounts?name=Acme&status=active      {name is Acme AND status is active}
+    GET /tickets?magic=xxxxx                   {magic command xxxxx, more in the docs on this}
+
+###POST Create New Object
+
+   POST /tickets
+   POST /accounts
+
+###PUT Update Existing Object
+
+   PUT /tickets/1001
+   PUT /tickets/27fh2d
+
+###DELETE Delete ONE Object
+
+   DELETE /tickets/1001
+   DELETE /accounts/fhwfe2
+
+
+
 
 ### All Other Follow-Up Requests
 Use HTTP Basic Authentication in the format = org_key-instance_key:api_token
