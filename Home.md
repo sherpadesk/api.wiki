@@ -65,18 +65,18 @@ Response
 
 ###POST Create New Object
 
-   POST /tickets
-   POST /accounts
+    POST /tickets
+    POST /accounts
 
 ###PUT Update Existing Object
 
-   PUT /tickets/1001
-   PUT /tickets/27fh2d
+    PUT /tickets/1001
+    PUT /tickets/27fh2d
 
 ###DELETE Delete ONE Object
 
-   DELETE /tickets/1001
-   DELETE /accounts/fhwfe2
+    DELETE /tickets/1001
+    DELETE /accounts/fhwfe2
 
 
 
