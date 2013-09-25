@@ -72,6 +72,13 @@ Response
 
     PUT /tickets/1001
     PUT /tickets/27fh2d
+    PUT /invoices/h263f2
+
+###PUT Special Action
+Special Actions like Merging a Ticket or Sending an Invoice to a customer.
+
+    PUT /invoices/h263f2   { "action" : "sendEmail" }
+    PUT /ticket/23f2s3     { "action" : "merge" , "TicketInto" : "72f23f" }
 
 ###DELETE Delete ONE Object
 
