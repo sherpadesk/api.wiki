@@ -48,6 +48,14 @@ Response
          }
      ]
 
+### Example GET PUT POST DELETE Operations
+
+##GET 1 Object
+
+    GET /ticket/26f23g 
+    GET /ticket/1001   
+    GET /account/j738d3
+
 ### All Other Follow-Up Requests
 Use HTTP Basic Authentication in the format = org_key-instance_key:api_token
 
