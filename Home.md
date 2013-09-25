@@ -29,7 +29,7 @@ Status: 200 OK
 Use HTTP Basic Authentication in the format = x:api_token
 Request
 
-    GET /v1/organizations/
+    GET /organizations/
     
     e.g. https://x:{api_token}@api.sherpadesk.com/organizations/
 
@@ -53,11 +53,13 @@ Use HTTP Basic Authentication in the format = org_key-instance_key:api_token
 
 Example Request
 
-    https://{org_key}-{instance_key}:{api_token}@api.sherpadesk.com/tickets/?status=closed&priority=3
+    https://{org_key}-{instance_key}:{api_token}@api.sherpadesk.com/tickets?status=closed&priority=3
+
+    https://2f2h32-2fhwe3:237fh2ifh2i37fh2i3hi2i3rhi273h@api.sherpadesk.com/tickets?status=closed
 
 ### JQUERY Examples
 
-We use real test user data. So those scripts really works on production. 
+We use real test user data. So those scripts really work on production. 
 
 #### GET
 
@@ -128,7 +130,7 @@ We use real test user data. So those scripts really works on production.
 
 #### DELETE
 
-     // Get List of Todos
+     // First - Get List of Todos
      // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t/todos
 
      $.ajax({
@@ -178,7 +180,7 @@ API requests are limited to 300 requests per hour.
 Pseudo Unique Keys are used on some objects and resources in place of integer or guid values.  Pseudo Unique values are 6 character strings consisting of random alpha numeric values 0-9 and lower case letters a-z (excluding “o”).  e.g. **jkl2dz** , **23jrea** or ticket number There are 35 character combinations.
 
     {
-        "key" : "2f234"
+        "key" : "2f234h"
     }
 
 
