@@ -355,6 +355,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /technicians
     /invoices
     /time
+    /files
     /users  (search by email or name)
     /payments    (aka staff payments or bills)
     /assets    (future)
@@ -498,6 +499,30 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
     GET /tickets/h8s2f2   {returns a single ticket}
     GET /tickets/12345   {returns a single ticket}
+
+## Files
+
+### Get a List of Files
+
+    GET /files/{ticket_key}  {return ticket files list}
+
+### Post file to ticket
+
+    POST /files/{ticket_key}
+
+NOTE: 
+
+You can use most common and reliable multipart/form-data on posting files
+
+SAMPLE PAGE 
+
+    <html>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <form action="https://api.sherpadesk.com/files/m4hqne" method="POST" enctype="multipart/form-data">
+    <label><b>Upload Image</b></label>
+    <div><input type="file" name="img" id="img" /> <button type="submit">Upload</button></div>
+    </form>
+    </html>
 
 ## Users
 
