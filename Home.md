@@ -385,6 +385,10 @@ e.g. user_userkey, tech_userkey, created_userkey
 
     /tickets?query=allopen         {magic query, shows all open, all users, all techs, everyone}
 
+#### Classes of Tickets
+
+    /tickets?class=xxx         {magic query, shows tickets with class containing name or id of class}
+
 #### List of Roles Modes
 
     user
