@@ -559,7 +559,7 @@ SAMPLE PAGE
 
     GET /invoices?start_date=2013-10-07&end_date=2013-11-07 - get invoices with date range from 2013-10-07 to 2013-11-07 (by default 30 days ago)
 
-### Get a Invoice
+### Get an Invoice
 
     GET /invoices/{id} where {id} can be a number(3) or key (t6i0p3)
 
