@@ -353,7 +353,6 @@ e.g. user_userkey, tech_userkey, created_userkey
     /tickets
     /ticket_actions
     /technicians
-    /invoices
     /time
     /files
     /users  (search by email or name)
@@ -546,7 +545,23 @@ SAMPLE PAGE
 
     GET /projects?account=123 -  get projects of account 123
     
-    GET /projects?tech=123 - get tech 123 task types
+    GET /projects?tech=123 - get tech 123 projects
+
+## Invoices
+
+### Get Invoices
+
+    GET /invoices
+
+    GET /invoices?account=123 - get invoices of account_id =  123 
+    
+    GET /invoices?project=123 - get invoices of project_id =  123
+
+    GET /invoices?start_date=2013-10-07&end_date=2013-11-07 - get invoices with date range from 2013-10-07 to 2013-11-07 (by default 30 days ago)
+
+### Get a Invoice
+
+    GET /invoices/{id} where {id} can be a number(3) or key (t6i0p3)
 
 ## Task Types
 
