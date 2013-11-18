@@ -1,4 +1,3 @@
-
 # Preparing your App 
 
 In this TechNote, we'll cover what you need to do to submit your app to Apple's iOS App Store.
@@ -10,6 +9,14 @@ The method used will be to take an AppStudio app, use PhoneGap Build to produce 
 You can use this procedure for any AppStudio project. It will also work if your project uses the [http://docs.phonegap.com/en/2.9.0/index.html PhoneGap API].  It will not work if you are using third party PhoneGap plug ins: for those, you will need to use the PhoneGap SDK method.
 
 Start by testing your app as much as possible while it is still a web app. It will be much easier to make changes, fixes and improvements at this stage.
+
+**Beginning May 1st 2013, apps submitted to the Apple App Store…**
+
+**1. must be built for iOS devices with Retina display and iPhone apps must also support the 4-inch display on iPhone 5**
+
+**2. will no longer accept new apps or app updates that access UDIDs**
+
+**Cordova/PhoneGap fulfills requirement (1) since version 2.5.0 and fulfills requirement (2) since version 1.7.0.**
 
 # Get Signing Certificates 
 
@@ -215,13 +222,13 @@ If you do not supply a splash screen, the default PhoneGap splash screen will be
 
 To properly build for the App Store, PhoneGap Build needs the Certificate and Provisioning file. To set them up, sign into PhoneGap Build using your ID, then go into [https://build.phonegap.com/people/edit Edit Settings]. Choose the Signing Keys tab.
 
-[[File:Signingkey.png]]
+![Signingkey](http://m.bigwebapps.com/img/Signingkey.png)
 
 For '''Title''', enter the name of your app.
 
 For '''Certificate''', select your .p12 file. To get the .p12 file, go into Keychain Access on your Mac and do the following:
 
-[[File:Keychain-export.png|371x255px]]
+![Keychain-export](http://m.bigwebapps.com/img/Keychain-export.png)
 
 Before it exports the .p12 file, it will ask you to provide a password. Remember this: PhoneGap will need the password to unlock the certificate.
 
