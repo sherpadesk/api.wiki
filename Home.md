@@ -4,7 +4,7 @@
 
 **API Calls Meta Data**
 
-    http://api.sherpadesk.com/metadata
+    [http://api.sherpadesk.com/metadata](http://api.sherpadesk.com/metadata)
 
 ## Definitions
 **Organization** - SherpaDesk accounts are organized by Organization/Instance. 99% of the time you only have one organization and one instance. 
