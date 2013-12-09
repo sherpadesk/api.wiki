@@ -4,7 +4,7 @@
 
 **API URL Structure**
 
-    https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}?filterParameter=x
+    GET https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}?filterParameter=x
 
 **API Calls Meta Data**
 
