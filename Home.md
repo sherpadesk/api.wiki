@@ -8,7 +8,7 @@
 
 **API URL Structure**
 
-   https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}?filterParameter=x
+    https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}?filterParameter=x
 
 
 
