@@ -2,13 +2,13 @@
 
     https://api.sherpadesk.com/
 
-**API Calls Meta Data**
-
-[http://api.sherpadesk.com/metadata](http://api.sherpadesk.com/metadata)
-
 **API URL Structure**
 
     https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}?filterParameter=x
+
+**API Calls Meta Data**
+
+[http://api.sherpadesk.com/metadata](http://api.sherpadesk.com/metadata)
 
 
 
