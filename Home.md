@@ -6,6 +6,12 @@
 
 [http://api.sherpadesk.com/metadata](http://api.sherpadesk.com/metadata)
 
+**API URL Structure**
+
+   https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}?filterParameter=x
+
+
+
 ## Definitions
 **Organization** - SherpaDesk accounts are organized by Organization/Instance. 99% of the time you only have one organization and one instance. 
 
