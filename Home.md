@@ -380,6 +380,28 @@ e.g. user_userkey, tech_userkey, created_userkey
     
     /tickets?status=closed&role=user   {filters the list for the property "status" is closed}
 
+#### Filtering of Tickets
+
+You allowed to filter by:
+
+* status 
+ 
+    /tickets?status=open     {returns all open tickets related to user -> from api_key}
+
+
+* role
+  
+    /tickets?role=user        {returns all open tickets where I am the user}
+
+
+* account
+   
+    /tickets?account=xxx         {magic query, shows tickets with account containing name or id of account}
+
+* class
+
+    /tickets?class=xxx         {magic query, shows tickets with class containing name or id of class}
+
 #### List of Statuses
 
 	open  
@@ -393,10 +415,6 @@ e.g. user_userkey, tech_userkey, created_userkey
 #### All Open Tickets
 
     /tickets?query=allopen         {magic query, shows all open, all users, all techs, everyone}
-
-#### Classes of Tickets
-
-    /tickets?class=xxx         {magic query, shows tickets with class containing name or id of class}
 
 #### List of Roles Modes
 
