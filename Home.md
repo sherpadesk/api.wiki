@@ -207,6 +207,17 @@ Note:
 2) need to define HTTPS://api.sherpadesk.com with protocol 
 
 
+## Response formats
+You can get data in those formats:
+* json (default)
+* xml
+* csv
+* jsv
+
+Example call:
+
+     https://api.sherpadesk.com/tickets?format=xml
+
 ## JSONP CallBacks
 Callbacks are needed for users implementing JSONP.  Using the “callback” parameter you are instructing our web service end point to wrap the json output in a javascript function.  Remember JSONP only supports HTTP GET requests.
 
