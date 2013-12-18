@@ -391,6 +391,8 @@ e.g. user_userkey, tech_userkey, created_userkey
     
     /tickets?status=closed&role=user   {filters the list for the property "status" is closed}
 
+    /tickets?start_date=2013-12-23&end_date=2013-12-24
+
 #### Filtering of Tickets
 
 You allowed to filter by:
