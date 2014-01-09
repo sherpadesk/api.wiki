@@ -605,7 +605,7 @@ SAMPLE PAGE
     
 ### Get a Location
 
-    GET /location/{location_id}
+    GET /locations/{location_id}
     
 ## Invoices
 
