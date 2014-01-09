@@ -603,7 +603,7 @@ SAMPLE PAGE
     
     GET /Locations?is_active=false - get inactive Locations
     
-### Get Location
+### Get a Location
 
     GET /Location/{location_id}
     
