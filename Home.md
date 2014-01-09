@@ -593,19 +593,19 @@ SAMPLE PAGE
 
 ### Get Locations
 
-    GET /Locations
+    GET /locations
 
-    GET /Locations?account=123 -  get Locations of account 123
+    GET /locations?account=123 -  get Locations of account 123
     
-    GET /Locations?parent_id=1024 - get child Locations for Location with id=1024
+    GET /locations?parent_id=1024 - get child Locations for Location with id=1024
     
-    GET /Locations?name=Atlanta - get Locations with name Atlanta
+    GET /locations?name=Atlanta - get Locations with name Atlanta
     
-    GET /Locations?is_active=false - get inactive Locations
+    GET /locations?is_active=false - get inactive Locations
     
 ### Get a Location
 
-    GET /Location/{location_id}
+    GET /location/{location_id}
     
 ## Invoices
 
