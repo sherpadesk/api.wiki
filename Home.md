@@ -376,6 +376,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /technicians
     /time
     /files
+    /locations
     /users  (search by email or name)
     /payments    (aka staff payments or bills)
     /assets    (future)
@@ -588,6 +589,24 @@ SAMPLE PAGE
     
     GET /projects?tech=123 - get tech 123 projects
 
+## Locations
+
+### Get Locations
+
+    GET /Locations
+
+    GET /Locations?account=123 -  get Locations of account 123
+    
+    GET /Locations?parent_id=1024 - get child Locations for Location with id=1024
+    
+    GET /Locations?name=Atlanta - get Locations with name Atlanta
+    
+    GET /Locations?is_active=false - get inactive Locations
+    
+### Get Location
+
+    GET /Location/{location_id}
+    
 ## Invoices
 
 ### Get Invoices
