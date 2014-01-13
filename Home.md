@@ -484,7 +484,7 @@ PUT /tickets/h8s2f2/
 PUT /tickets/h8s2f2/
 
     {
-        "class_id" : 3,
+        "class_id" : 3
     }
 
 ### Response a Ticket
