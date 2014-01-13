@@ -398,23 +398,27 @@ e.g. user_userkey, tech_userkey, created_userkey
 
 You allowed to filter by:
 
-* status 
+* **status **
  
     /tickets?status=open     {returns all open tickets related to user -> from api_key}
 
 
-* role
+* **role**
   
     /tickets?role=user        {returns all open tickets where I am the user}
 
 
-* account
+* **account**
    
     /tickets?account=xxx         {magic query, shows tickets with account containing name or id of account}
 
-* class
+* **class**
 
     /tickets?class=xxx         {magic query, shows tickets with class containing name or id of class}
+
+* **location**
+
+    /tickets?location=xxx         {magic query, shows tickets with location containing name or id of location}
 
 #### List of Statuses
 
@@ -453,8 +457,13 @@ POST /tickets
         "user_id" : 67890,
         "tech_id" : 12345
     }
+
+### Get a Ticket
+
+    GET /tickets/h8s2f2   {returns a single ticket}
+    GET /tickets/12345   {returns a single ticket}
         
-### Update a Ticket
+### Update Status of a Ticket
 PUT /tickets/h8s2f2/
 
     {
@@ -462,6 +471,22 @@ PUT /tickets/h8s2f2/
         "note_text" : "some note"
     }
     
+### Update Level of a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "level_id" : 3,
+        "note_text" : "some note"
+    }
+
+
+### Update Class of a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "class_id" : 3,
+    }
+
 ### Response a Ticket
 POST /tickets/h8s2f2/posts
 
@@ -539,11 +564,6 @@ POST /tickets/h8s2f2/users/{user_id}
 POST /tickets/h8s2f2/technicians/{tech_id}
 
     {}
-    
-### Get a Ticket
-
-    GET /tickets/h8s2f2   {returns a single ticket}
-    GET /tickets/12345   {returns a single ticket}
 
 ## Files
 
