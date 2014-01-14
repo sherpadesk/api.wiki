@@ -487,6 +487,22 @@ PUT /tickets/h8s2f2/
         "class_id" : 3
     }
 
+### Update Priority of a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "priority_id" : 3
+    }
+
+### Update Account of a Ticket
+PUT /tickets/h8s2f2/
+
+    {
+        "account_id" : 3,
+        "account_location_id" : 0,
+        "is_transfer_user_to_account": "false"
+    }
+
 ### Response a Ticket
 POST /tickets/h8s2f2/posts
 
