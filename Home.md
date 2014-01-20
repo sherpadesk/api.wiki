@@ -587,9 +587,17 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
     GET /files/{ticket_key}  {return ticket files list}
 
+### Get a File
+
+    GET /files/{file_id}  {return files itself}
+   
+    parameter: is_link_only - return only info about file
+
 ### Post file to ticket
 
-    POST /files/{ticket_key}
+    POST /files
+
+    {"ticket" : ticket_key}
 
 NOTE: 
 
