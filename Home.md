@@ -743,6 +743,21 @@ POST /project_time
         "hours": 2.5
     }
 
+### Set Time Entry as Billable
+PUT /time/billable/{key}
+
+    {
+        "is_project_log": true
+    }
+
+### Set Time Entry as Non Billable
+PUT /time/nonbillable/{key}
+
+    {
+        "is_project_log": true
+    }
+
+
 ## FreshBooks
 
 ### Get FreshBooks Clients
