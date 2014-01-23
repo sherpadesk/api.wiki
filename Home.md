@@ -445,7 +445,26 @@ You allowed to filter by:
     /tickets?status=open&user={key}&role=user,tech      {returns all open tickets where I am the user OR tech}
     /tickets?status=open&user={key}     {all roles, returns all open tickets where I am the user OR tech OR alt_tech}
 
+#### Ticket Counts
+
+GET /tickets/counts
+
+returns total count of tickets by statuses:
+
+    {
+      "new":1,
+      "open":4,
+      "total":5,
+      "onhold":1,
+      "reminder":2,
+      "parts_on_order":0,
+      "unconfirmed":0
+    }
+
+GET /tickets/counts/{status}         {returns only count of tickets with specific status}
+
 ### Create a Ticket
+
 POST /tickets
 
     {
