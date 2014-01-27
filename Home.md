@@ -4,7 +4,11 @@
 
 **API URL Structure**
 
-    GET https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}?filterParameter=x
+    Many Objects
+    GET https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{objects}?filterParam=x
+
+    Single Object
+    GET https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}/{ID}?filterParam=x
 
 **API Calls Meta Data**
 
