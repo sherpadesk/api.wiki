@@ -6,8 +6,7 @@
 
     Many Objects
     GET https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{objects}?filterParam=x
- 
-**
+
     Single Object
     GET https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}/{ID}?filterParam=x
 
