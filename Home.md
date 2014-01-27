@@ -62,7 +62,7 @@ Response
          }
      ]
 
-## Example GET PUT POST DELETE Operations
+## GET PUT POST DELETE Operations
 
 ###GET 1 Object
 
@@ -92,7 +92,7 @@ Response
 Special Actions like Merging a Ticket or Sending an Invoice to a customer.
 
     PUT /invoices/h263f2   { "action" : "sendEmail" }
-    PUT /ticket/23f2s3     { "action" : "merge" , "TicketInto" : "72f23f" }
+    PUT /tickets/23f2s3     { "action" : "merge" , "TicketInto" : "72f23f" }
 
 ###DELETE Delete ONE Object
 
@@ -204,12 +204,6 @@ We use real test user data. So those scripts really work on production.
         }
      });  
 
-Note:
-
-1) need to include local jquery  library. Remote library not works with CORS
-
-2) need to define HTTPS://api.sherpadesk.com with protocol 
-
 
 ## Response formats
 You can get data in those formats:
@@ -239,7 +233,7 @@ a JSONP Response with CallBack
     HelloWorld({"symbol" : "IBM", "price" : 91.42})
    
 ## Request Limits
-API requests are limited to 300 requests per hour.
+API requests are limited to 600 requests per hour.   Currently this limit is not being enforced.  Be aware in the future it could be enforced.
 
 ## Pseudo Unique Values | Key
 Pseudo Unique Keys are used on some objects and resources in place of integer or guid values.  Pseudo Unique values are 6 character strings consisting of random alpha numeric values 0-9 and lower case letters a-z (excluding “o”).  e.g. **jkl2dz** , **23jrea** or ticket number There are 35 character combinations.
@@ -402,7 +396,7 @@ e.g. user_userkey, tech_userkey, created_userkey
 
 You allowed to filter by:
 
-* **status **
+* **status**
  
     /tickets?status=open     {returns all open tickets related to user -> from api_key}
 
@@ -414,15 +408,15 @@ You allowed to filter by:
 
 * **account**
    
-    /tickets?account=xxx         {magic query, shows tickets with account containing name or id of account}
+    /tickets?account=xxx         {shows tickets with account containing name or id of account}
 
 * **class**
 
-    /tickets?class=xxx         {magic query, shows tickets with class containing name or id of class}
+    /tickets?class=xxx         {shows tickets with class containing name or id of class}
 
 * **location**
 
-    /tickets?location=xxx         {magic query, shows tickets with location containing name or id of location}
+    /tickets?location=xxx         {shows tickets with location containing name or id of location}
 
 #### List of Statuses
 
@@ -486,41 +480,15 @@ POST /tickets
     GET /tickets/h8s2f2   {returns a single ticket}
     GET /tickets/12345   {returns a single ticket}
         
-### Update Status of a Ticket
+### Update a Ticket
 PUT /tickets/h8s2f2/
 
     {
         "status" : "closed",
         "note_text" : "some note"
-    }
-    
-### Update Level of a Ticket
-PUT /tickets/h8s2f2/
-
-    {
         "level_id" : 3,
-        "note_text" : "some note"
-    }
-
-
-### Update Class of a Ticket
-PUT /tickets/h8s2f2/
-
-    {
         "class_id" : 3
-    }
-
-### Update Priority of a Ticket
-PUT /tickets/h8s2f2/
-
-    {
         "priority_id" : 3
-    }
-
-### Update Account of a Ticket
-PUT /tickets/h8s2f2/
-
-    {
         "account_id" : 3,
         "account_location_id" : 0,
         "is_transfer_user_to_account": "false"
