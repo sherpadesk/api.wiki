@@ -494,7 +494,7 @@ PUT /tickets/h8s2f2/
         "is_transfer_user_to_account": "false"
     }
 
-### Response a Ticket
+### Post Response to a Ticket
 POST /tickets/h8s2f2/posts
 
     {
@@ -502,7 +502,7 @@ POST /tickets/h8s2f2/posts
     }
   
 	  
-### OnHold a Ticket
+### Place a Ticket OnHold
 PUT /tickets/h8s2f2/
 
     {
