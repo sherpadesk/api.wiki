@@ -450,16 +450,18 @@ GET /tickets/counts
 returns total count of tickets by statuses:
 
     {
-      "new":1,
-      "open":4,
-      "total":5,
+      "new_messages":1,
+      "open_all":4,
+      "open_as_user":5,
+      "open_as_tech":5,
+      "open_as_alttech":5
       "onhold":1,
       "reminder":2,
       "parts_on_order":0,
       "unconfirmed":0
     }
 
-GET /tickets/counts/{status}         {returns only count of tickets with specific status}
+GET /tickets/counts?status=new_messages         {returns only count of tickets with specific status}
 
 ### Create a Ticket
 
