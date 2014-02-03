@@ -26,7 +26,7 @@
 ### Basic  Authentification
 Pass your email address and password to retrieve your api token.  This is the same api token you can view in the web app by navigating to "Your Profile."
 
-    GET https://api.sherpadesk.com/ 
+    GET https://api.sherpadesk.com/login 
     Base64Encode: email:password
     
     headers :
