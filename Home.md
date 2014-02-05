@@ -710,7 +710,7 @@ SAMPLE PAGE
     i.e.
     GET /time?type=recent&project=123&account=354&tech=465
 
-### Get a Time Log
+### Get single Time Log Entry
 
     GET /time/123?type=ticket   {return a ticket time log}
     GET /time/123?type=project   {return a project time log}
