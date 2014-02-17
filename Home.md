@@ -574,6 +574,18 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
     {}
 
+
+## Accounts
+
+### Get a List of Accounts
+
+    GET /accounts  {return list of accounts}
+
+### Get an Account
+
+    GET /accounts/{account_id}  {return account info}
+   
+
 ## Files
 
 ### Get a List of Files
