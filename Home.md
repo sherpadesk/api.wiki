@@ -1,3 +1,7 @@
+**Google Support Group**
+
+https://groups.google.com/forum/#!forum/sherpadesk-api
+
 **Service URL Endpoint**
 
     https://api.sherpadesk.com/
