@@ -467,6 +467,16 @@ returns total count of tickets by statuses:
 
 GET /tickets/counts?status=new_messages         {returns only count of tickets with specific status}
 
+~~GET /tickets/counts/{status}~~  (deprecated, but still supported, will be removed next update)
+
+deprecated, but still supported statuses:
+
+~~"new"~~ 
+
+~~"open"~~
+
+~~"total"~~
+
 ### Create a Ticket
 
 POST /tickets
@@ -587,14 +597,16 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
 ### Get an Account
 
-    GET /accounts/{account_id}  {return account info}
+    GET /accounts/{account_id}  {return account info, including contact info, logo, list of files, locations, users, projects, assets, ticket counts, custom fields) 
    
 
 ## Files
 
 ### Get a List of Files
 
-    GET /files/{ticket_key}  {return ticket files list}
+  GET /files/ticket=5fg67g  {return ticket files list}
+
+~~GET /files/{ticket_key}~~  (deprecated, but still supported, will be removed next update)
 
 ### Get a File
 
@@ -692,7 +704,9 @@ SAMPLE PAGE
 
 ### Get activity of user
 
-    GET /activity/{user_id}
+    GET /activity?user=33
+
+~~GET /activity/{user_id}~~ (deprecated, but still supported, will be removed next update)
 
 ## Time
 
@@ -731,8 +745,12 @@ SAMPLE PAGE
 
 ### Get single Time Log Entry
 
-    GET /time/123?type=ticket   {return a ticket time log}
-    GET /time/123?type=project   {return a project time log}
+    GET /time?ticket_time_id=23 {return a ticket time log record}
+    GET /time?project_time_id=678 {return a project time log record}
+
+~~GET /time/123?type=ticket~~  (deprecated, but still supported, will be removed next update)
+
+~~GET /time/123?type=project~~  (deprecated, but still supported, will be removed next update)
 
 ### Input Time a Ticket
 POST /time
@@ -741,11 +759,13 @@ POST /time
         "ticket_key": "h8s2f2",
         "note_text": "example",
         "task_type_id": 2,
-        "hours": 2
+        "hours": 2,
+        "is_billable": true
     }
 
 ### Input Time to Project or Account
-POST /project_time
+
+POST /time
 
     {
         "tech_id" : 543,
@@ -753,23 +773,28 @@ POST /project_time
         "account_id" :"-1",
         "note_text": "example",
         "task_type_id": 2,
-        "hours": 2.5
+        "hours": 2.5,
+        "is_billable": true
     }
 
-### Set Time Entry as Billable
-PUT /time/billable/{key}
+~~POST /project_time~~ (removed)
+
+### Time Entry as Billable / Non Billable
+
+PUT /time/{key}
+
+    {
+    "is_billable" : true,
+    "is_project_log": true
+    }
+
+~~PUT /time/billable/{key}~~ (deprecated, but still supported, will be removed next update)
+
+~~PUT /time/nonbillable/{key}~~ (deprecated, but still supported, will be removed next update)
 
     {
         "is_project_log": true
     }
-
-### Set Time Entry as Non Billable
-PUT /time/nonbillable/{key}
-
-    {
-        "is_project_log": true
-    }
-
 
 ## FreshBooks
 
