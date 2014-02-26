@@ -796,6 +796,30 @@ PUT /time/{key}
         "is_project_log": true
     }
 
+## Expenses
+
+### Get Recent Expenses
+
+    type:
+    * recent - {returns all recent expenses}
+    * unlinked_fb - {returns all recent unlinked FreshBooks expenses}
+    * unlinked_fb_billable - {returns all recent unlinked FreshBooks and Billable expenses}
+    * linked_fb - {returns all recent linked FreshBooks expenses}
+    * invoiced - {returns all recent invoiced expenses}
+    * not_invoiced - {returns all recent not invoiced expenses}
+    * not_invoiced_billable - {returns all recent not invoiced and Billable expenses}
+    * not_invoiced_nonbillable - {returns all recent not invoiced and Non Billable expenses}
+
+    project - {project id}
+
+    account - {account id}
+
+    tech - {technician id}
+
+    i.e.
+    GET /expenses?type=recent&project=123&account=354&tech=465
+
+
 ## FreshBooks
 
 ### Get FreshBooks Clients
