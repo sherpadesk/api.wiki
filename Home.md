@@ -894,7 +894,9 @@ POST /freshbooks
         "project_id": 123,
         "fb_project_id": 3,
         "task_type_id": 2,
-        "fb_task_type_id": 4
+        "fb_task_type_id": 4,
+        "category_id": "17206C73-DC07-46BE-8FA9-42A0E4CDC11A",
+        "fb_category_id": 2
     }
 
 ## Links
