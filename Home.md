@@ -919,6 +919,12 @@ PUT /freshbooks/expense/unlink/{key}
 ### Delete FreshBooks Expense
 PUT /freshbooks/expense/delete/{key}
 
+### Input FreshBooks Category
+POST /freshbooks/category
+
+    {
+        "category_id ": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B"
+    }
 
 ### Link FreshBooks Stuff
 POST /freshbooks
