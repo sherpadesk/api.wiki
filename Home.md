@@ -899,6 +899,21 @@ POST /freshbooks/expense
     }
 
 
+### Update FreshBooks Expense
+PUT /freshbooks/expense/{key}
+
+    {
+        "fb_staff_id": 123,
+        "fb_category_id": 2,
+        "fb_project_id": 321,
+        "fb_client_id": 2,
+        "amount": 2,
+        "vendor": "vendor name",
+        "notes": "example",
+        "date": 01/01/2013
+    }
+
+
 ### Link FreshBooks Stuff
 POST /freshbooks
 
