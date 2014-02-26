@@ -819,6 +819,9 @@ PUT /time/{key}
     i.e.
     GET /expenses?type=recent&project=123&account=354&tech=465
 
+### Get single Expense
+
+    GET /expenses/{key} 
 
 ## FreshBooks
 
