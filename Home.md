@@ -823,6 +823,15 @@ PUT /time/{key}
 
     GET /expenses/{key} 
 
+### Expense as Billable / Non Billable
+
+PUT /expenses/{key}
+
+    {
+    "is_billable" : true
+    }
+
+
 ## FreshBooks
 
 ### Get FreshBooks Clients
