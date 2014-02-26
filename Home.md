@@ -883,6 +883,22 @@ PUT /freshbooks/time/delete/{key}
         "is_project_log": true
     }
 
+### Input FreshBooks Expense
+POST /freshbooks/expense
+
+    {
+        "fb_staff_id": 123,
+        "fb_category_id": 2,
+        "fb_project_id": 321,
+        "fb_client_id": 2,
+        "amount": 2,
+        "vendor": "vendor name",
+        "notes": "example",
+        "date": 01/01/2013,
+        "expense_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B"
+    }
+
+
 ### Link FreshBooks Stuff
 POST /freshbooks
 
