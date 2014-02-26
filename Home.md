@@ -913,6 +913,12 @@ PUT /freshbooks/expense/{key}
         "date": 01/01/2013
     }
 
+### Unlink FreshBooks Expense
+PUT /freshbooks/expense/unlink/{key}
+
+### Delete FreshBooks Expense
+PUT /freshbooks/expense/delete/{key}
+
 
 ### Link FreshBooks Stuff
 POST /freshbooks
