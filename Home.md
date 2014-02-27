@@ -598,7 +598,26 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 ### Get an Account
 
     GET /accounts/{account_id}  {return account info, including contact info, logo, list of files, locations, users, projects, assets, ticket counts, custom fields) 
-   
+
+## Todos
+
+### Get single todo
+
+    GET /todos/{id}  
+
+### Get a List of Todos
+
+  GET /todos  {return all todos}
+
+### Get a Project and Ticket todos
+
+    GET /projects/{id}/todos  {return todos of project}
+
+    GET /tickets/{key}/todos {return todos of ticket}
+
+### Delete Todo
+
+  DELETE /todos/{id}  {delete todo}
 
 ## Files
 
