@@ -436,6 +436,19 @@ You allowed to filter by:
 
     /tickets?query=allopen         {magic query, shows all open, all users, all techs, everyone}
 
+#### Waiting Tickets
+
+    /tickets?status=waiting         {shows all waiting tickets}
+
+    post waiting ticket:
+
+POST /tickets/h8s2f2/posts
+
+    {
+        "note_text": "example",
+        "is_waiting_on_post": true
+    }
+
 #### List of Roles Modes
 
     user
@@ -443,9 +456,9 @@ You allowed to filter by:
     alt_tech
 
     i.e. 
-    /tickets?status=open&user={key}&role=user        {returns all open tickets where I am the user}
-    /tickets?status=open&user={key}&role=user,tech      {returns all open tickets where I am the user OR tech}
-    /tickets?status=open&user={key}     {all roles, returns all open tickets where I am the user OR tech OR alt_tech}
+    /tickets?status=open&user={key}&role=user        {returns all open tickets for user with {key} (or logged user) where he is the user}
+    /tickets?status=open&user={key}&role=user,tech      {returns all open tickets for user with {key} (or logged user) where he is the user OR tech}
+    /tickets?status=open&user={key}     {all roles, returns all open tickets for user with {key} (or logged user) where he is the user OR tech OR alt_tech}
 
 #### Ticket Counts
 
