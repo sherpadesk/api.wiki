@@ -152,7 +152,7 @@ We use real test user data. So those scripts really work on production.
             xhr.setRequestHeader('Authorization', 
                                  'Basic ' + btoa('441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu'));
             },
-        url: 'http://api.sherpadesk.com' + '/tickets/bjna5t/posts',
+        url: 'http://api.sherpadesk.com' + '/tickets/bjna5t',
         data: {"note_text" : "test post at " + new Date().toString() }, 
         dataType: 'json',
         success: function (d) {
@@ -443,7 +443,7 @@ You allowed to filter by:
 
 post waiting ticket:
 
-POST /tickets/h8s2f2/posts
+POST /tickets/h8s2f2
 
     {
         "note_text": "example",
@@ -525,10 +525,13 @@ PUT /tickets/h8s2f2/
     }
 
 ### Post Response to a Ticket
+~~POST /tickets/h8s2f2/posts~~ (deprecated, but still supported, will be removed next update)
+
 POST /tickets/h8s2f2/posts
 
     {
-        "note_text": "example"
+        "note_text": "example",
+        "action": "response"
     }
   
 	  
