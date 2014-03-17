@@ -440,7 +440,8 @@ You allowed to filter by:
 
     /tickets?status=waiting         {shows all waiting tickets}
 
-    post waiting ticket:
+
+post waiting ticket:
 
 POST /tickets/h8s2f2/posts
 
