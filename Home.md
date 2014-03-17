@@ -527,7 +527,7 @@ PUT /tickets/h8s2f2/
 ### Post Response to a Ticket
 ~~POST /tickets/h8s2f2/posts~~ (deprecated, but still supported, will be removed next update)
 
-POST /tickets/h8s2f2/posts
+POST /tickets/h8s2f2
 
     {
         "note_text": "example",
