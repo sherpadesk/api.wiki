@@ -646,12 +646,12 @@ POST /tickets/{key}
 
 ### Get a Project and Ticket todos
 
-    ~~GET /projects/{id}/todos  {return todos of project}~~ (deprecated, but still supported, will be removed next update)
-    ~~GET /tickets/{key}/todos {return todos of ticket}~~ (deprecated, but still supported, will be removed next update)
+~~GET /projects/{id}/todos  {return todos of project}~~ (deprecated, but still supported, will be removed next update)
+~~GET /tickets/{key}/todos {return todos of ticket}~~ (deprecated, but still supported, will be removed next update)
 
-    GET /todos?ticket=456 {get ticket todos}
+GET /todos?ticket=456 {get ticket todos}
 
-    GET /todos?project=555 {get project todos}
+GET /todos?project=555 {get project todos}
 
 ### Delete Todo
 
