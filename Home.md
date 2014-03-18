@@ -534,6 +534,12 @@ POST /tickets/h8s2f2
         "action": "response"
     }
   
+POST /posts
+
+    {
+        "ticket": "h8s2f2"
+        "note_text": "example"
+    }
 	  
 ### Place a Ticket OnHold
 PUT /tickets/h8s2f2/
@@ -586,25 +592,37 @@ PUT /tickets/h8s2f2/
     
 
 ### Transfer To Tech a Ticket
-PUT /tickets/h8s2f2/technicians/{tech_id}
+~~PUT /tickets/h8s2f2/technicians/{tech_id}~~ (deprecated, but still supported, will be removed next update)
+
+PUT /tickets/{key}
 
     {
+        "action": "transfer",
         "note_text": "example",
         "keep_attached": false
     }
     
     
 ### Attach Alt_User a Ticket
-POST /tickets/h8s2f2/users/{user_id}
 
-    {}
-    
+~~POST /tickets/h8s2f2/users/{user_id}~~ (deprecated, but still supported, will be removed next update)
+
+POST /tickets/{key}
+
+    {
+        "action": "add_user",
+        "user_id": "111"
+    }
 
 ### Attach Alt_Tech a Ticket
-POST /tickets/h8s2f2/technicians/{tech_id}
+~~POST /tickets/h8s2f2/technicians/{tech_id}~~ (deprecated, but still supported, will be removed next update)
 
-    {}
+POST /tickets/{key}
 
+    {
+        "action": "add_tech",
+        "tech_id": "111"
+    }    
 
 ## Accounts
 
@@ -628,9 +646,12 @@ POST /tickets/h8s2f2/technicians/{tech_id}
 
 ### Get a Project and Ticket todos
 
-    GET /projects/{id}/todos  {return todos of project}
+    ~~GET /projects/{id}/todos  {return todos of project}~~ (deprecated, but still supported, will be removed next update)
+    ~~GET /tickets/{key}/todos {return todos of ticket}~~ (deprecated, but still supported, will be removed next update)
 
-    GET /tickets/{key}/todos {return todos of ticket}
+    GET /todos?ticket=456 {get ticket todos}
+
+    GET /todos?project=555 {get project todos}
 
 ### Delete Todo
 
@@ -731,6 +752,8 @@ SAMPLE PAGE
     GET /task_types - get all task types
 
     GET /task_types?project=123 - get project 123 task types
+
+    GET /task_types?ticket=456  - get ticket task types
 
 ## Activity
 
@@ -913,7 +936,7 @@ POST /freshbooks/tasks
 
 ### Find FreshBooks Task
 
-    GET /freshbooks/tasks/find/?name=general
+GET /freshbooks/tasks?name=general
 
 ### Input FreshBooks Time Entry
 POST /freshbooks/time
@@ -942,14 +965,15 @@ PUT /freshbooks/time/{key}
     }
 
 ### Unlink FreshBooks Time Entry
-PUT /freshbooks/time/unlink/{key}
+DELETE /freshbooks/time{key}
 
     {
+        "is_unlink": true,
         "is_project_log": true
     }
 
 ### Delete FreshBooks Time Entry
-PUT /freshbooks/time/delete/{key}
+DELETE /freshbooks/time/{key}
 
     {
         "is_project_log": true
@@ -986,10 +1010,14 @@ PUT /freshbooks/expense/{key}
     }
 
 ### Unlink FreshBooks Expense
-PUT /freshbooks/expense/unlink/{key}
+DELETE /freshbooks/expense/{key}
+
+    {
+        "is_unlink": true
+    }
 
 ### Delete FreshBooks Expense
-PUT /freshbooks/expense/delete/{key}
+PUT /freshbooks/expense/del/{key}
 
 ### Input FreshBooks Category
 POST /freshbooks/category
