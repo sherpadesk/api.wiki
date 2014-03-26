@@ -427,6 +427,7 @@ You allowed to filter by:
 	open  
 	closed
 	on_hold
+        waiting
 
     i.e. 
     /tickets?status=open     {returns all open tickets related to user -> from api_key}
