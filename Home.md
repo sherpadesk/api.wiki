@@ -43,6 +43,28 @@ Status: 200 OK
         "api_token" : "teo957f8gmae0snzzzce5ma0i1cgax6j",
     }
 
+### Login with Google ID
+
+It's possible to use Google OAuth 2.0 schema.
+To get out API token you need to supply Google Id and OAuth 2 token, like "ya29.1.AADtN_U1eXw6ZUsSmwGOcndT1b10se0SKha-rLRpLBs6lH0r7wgbyiHtdAEfPT9Thdt22w"
+
+you need to pass token as password:
+
+    GET https://api.sherpadesk.com/login 
+    Base64Encode: email@example.com:ya29.1.AADtN_U1eXw6ZUsSmwGOcndT1b10se0SKha-rLRpLBs6lH0r7wgbyiHtdAEfPT9Thdt22w
+    
+    headers :
+    Authorization: Basic 4WxhZGRpbjpvcGVuIHNlc2FtZbhQ==
+    
+Response 
+Status: 200 OK  
+  
+    {
+        "api_token" : "teo957f8gmae0snzzzce5ma0i1cgax6j",
+    }
+
+More info How to get Google OAuth token: https://developers.google.com/adsense/management/tutorials/oauth-client-side
+
 ### Retrieve Orgs and Instances
 Use HTTP Basic Authentication in the format = x:api_token
 Request
