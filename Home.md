@@ -428,6 +428,7 @@ You allowed to filter by:
 	closed
 	on_hold
         waiting
+        new_messages
 
     i.e. 
     /tickets?status=open     {returns all open tickets related to user -> from api_key}
@@ -821,7 +822,8 @@ POST /time
         "note_text": "example",
         "task_type_id": 2,
         "hours": 2,
-        "is_billable": true
+        "is_billable": true,
+        "start_date": "2014-03-31"
     }
 
 ### Input Time to Project or Account
@@ -835,7 +837,8 @@ POST /time
         "note_text": "example",
         "task_type_id": 2,
         "hours": 2.5,
-        "is_billable": true
+        "is_billable": true,
+        "start_date": "2014-03-31"
     }
 
 ~~POST /project_time~~ (removed)
@@ -949,7 +952,7 @@ POST /freshbooks/time
         "fb_task_type_id": 2,
         "hours": 2,
         "notes": "example",
-        "date": 01/01/2013,
+        "date": "2014-03-31",
         "time_id": 123,
         "is_project_log": true
     }
@@ -963,7 +966,7 @@ PUT /freshbooks/time/{key}
         "fb_task_type_id": 2,
         "hours": 2,
         "notes": "example",
-        "date": 01/01/2013
+        "date": "2014-03-31"
     }
 
 ### Unlink FreshBooks Time Entry
@@ -992,7 +995,7 @@ POST /freshbooks/expense
         "amount": 2,
         "vendor": "vendor name",
         "notes": "example",
-        "date": 01/01/2013,
+        "date": "2014-03-31",
         "expense_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B"
     }
 
@@ -1008,7 +1011,7 @@ PUT /freshbooks/expense/{key}
         "amount": 2,
         "vendor": "vendor name",
         "notes": "example",
-        "date": 01/01/2013
+        "date": "2014-03-31"
     }
 
 ### Unlink FreshBooks Expense
