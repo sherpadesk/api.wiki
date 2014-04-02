@@ -1076,7 +1076,7 @@ PUT /freshbooks/expense/{key}
     }
 
 ### Unlink FreshBooks Expense
-DELETE /freshbooks/expense/{key}
+DELETE /freshbooks/expense/del/{key}
 
     {
         "is_unlink": true
@@ -1096,6 +1096,17 @@ POST /freshbooks/category
     {
         "category_id ": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B"
     }
+
+### Unlink FreshBooks Category
+DELETE /freshbooks/category/del/{key}
+
+    {
+        "is_unlink": true
+    }
+
+### Delete FreshBooks Category
+
+    DELETE /freshbooks/category/del/{key}
 
 ### Link FreshBooks Stuff
 POST /freshbooks
