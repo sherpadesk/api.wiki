@@ -931,6 +931,16 @@ POST /freshbooks/clients
         "account_id": 123
     }
 
+### Unlink FreshBooks Client
+DELETE /freshbooks/clients/{key}
+
+    {
+        "is_unlink": true
+    }
+
+### Delete FreshBooks Client
+DELETE /freshbooks/clients/{key}
+
 ### Get FreshBooks Staff
 
     GET /freshbooks/staff
