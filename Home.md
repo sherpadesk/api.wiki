@@ -907,7 +907,12 @@ PUT /time/{key}
 
 ### Get single Expense
 
+    GET /expenses/categories/{category_id} 
+
+### Get single Expense Category
+
     GET /expenses/{key} 
+
 
 ### Expense as Billable / Non Billable
 
