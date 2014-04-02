@@ -945,6 +945,11 @@ DELETE /freshbooks/clients/{key}
 
     GET /freshbooks/staff
 
+
+### Unlink FreshBooks Staff
+
+DELETE /freshbooks/staff/{key}
+
 ### Get FreshBooks Projects
 
     GET /freshbooks/projects/?client=123&staff=321
