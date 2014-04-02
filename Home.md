@@ -919,7 +919,7 @@ PUT /expenses/{key}
 
 ### Get single Expense Category
 
-    GET /expenses/categories/{category_id} 
+    GET /expenses/categories/{key} 
 
 ## FreshBooks
 
