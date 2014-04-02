@@ -1053,7 +1053,8 @@ PUT /freshbooks/expense/{key}
     }
 
 ### Unlink FreshBooks Expense
-DELETE /freshbooks/expense/{key}
+
+    DELETE /freshbooks/expense/{key}
 
     {
         "is_unlink": true
