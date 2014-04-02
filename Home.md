@@ -907,7 +907,7 @@ PUT /time/{key}
 
 ### Get single Expense
 
-    GET /expenses/categories/{category_id} 
+    GET /expenses/{key}  
 
 ### Expense as Billable / Non Billable
 
@@ -919,7 +919,7 @@ PUT /expenses/{key}
 
 ### Get single Expense Category
 
-    GET /expenses/{key} 
+    GET /expenses/categories/{category_id} 
 
 ## FreshBooks
 
