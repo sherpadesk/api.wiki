@@ -979,7 +979,7 @@ POST /freshbooks/tasks
 
 ### Find FreshBooks Task
 
-GET /freshbooks/tasks?name=general
+    GET /freshbooks/tasks?name=general
 
 ### Input FreshBooks Time Entry
 POST /freshbooks/time
