@@ -939,7 +939,8 @@ DELETE /freshbooks/clients/{key}
     }
 
 ### Delete FreshBooks Client
-DELETE /freshbooks/clients/{key}
+
+    DELETE /freshbooks/clients/{key}
 
 ### Get FreshBooks Staff
 
