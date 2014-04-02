@@ -1086,6 +1086,10 @@ DELETE /freshbooks/expense/{key}
 
     DELETE /freshbooks/expense/del/{key}
 
+### Get FreshBooks Categories
+
+    GET /freshbooks/category/
+
 ### Input FreshBooks Category
 POST /freshbooks/category
 
