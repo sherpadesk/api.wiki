@@ -1053,15 +1053,15 @@ PUT /freshbooks/expense/{key}
     }
 
 ### Unlink FreshBooks Expense
-
-    DELETE /freshbooks/expense/{key}
+DELETE /freshbooks/expense/{key}
 
     {
         "is_unlink": true
     }
 
 ### Delete FreshBooks Expense
-PUT /freshbooks/expense/del/{key}
+
+   DELETE /freshbooks/expense/del/{key}
 
 ### Input FreshBooks Category
 POST /freshbooks/category
