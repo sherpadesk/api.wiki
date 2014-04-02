@@ -965,6 +965,18 @@ POST /freshbooks/projects
         "account_id": 123
     }
 
+### Unlink FreshBooks Project
+DELETE /freshbooks/projects/{key}
+
+    {
+        "is_unlink": true
+    }
+
+### Delete FreshBooks Project
+
+    DELETE /freshbooks/projects/{key}
+
+
 ### Get FreshBooks Tasks
 
     GET /freshbooks/tasks/?project=123
