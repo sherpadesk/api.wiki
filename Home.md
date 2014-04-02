@@ -780,6 +780,10 @@ SAMPLE PAGE
 
     GET /task_types?ticket=456  - get ticket task types
 
+### Get single Task Type
+
+    GET /task_types/{key}  
+
 ## Activity
 
 ### Get activity of department
