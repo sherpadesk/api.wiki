@@ -1061,7 +1061,7 @@ DELETE /freshbooks/expense/{key}
 
 ### Delete FreshBooks Expense
 
-   DELETE /freshbooks/expense/del/{key}
+    DELETE /freshbooks/expense/del/{key}
 
 ### Input FreshBooks Category
 POST /freshbooks/category
