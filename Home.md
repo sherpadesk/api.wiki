@@ -993,6 +993,17 @@ POST /freshbooks/tasks
 
     GET /freshbooks/tasks?name=general
 
+### Unlink FreshBooks Task
+DELETE /freshbooks/tasks/{key}
+
+    {
+        "is_unlink": true
+    }
+
+### Delete FreshBooks Task
+
+    DELETE /freshbooks/tasks/{key}
+
 ### Input FreshBooks Time Entry
 POST /freshbooks/time
 
