@@ -948,7 +948,7 @@ DELETE /freshbooks/clients/{key}
 
 ### Unlink FreshBooks Staff
 
-DELETE /freshbooks/staff/{key}
+    DELETE /freshbooks/staff/{key}
 
 ### Get FreshBooks Projects
 
