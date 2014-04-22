@@ -794,6 +794,12 @@ SAMPLE PAGE
 
 ## Time
 
+Additional parameters: 
+
+start_date - filters time logs begin from start_date 
+
+end_date - filters time logs end from end_date 
+
 ### Get Time Logs of Ticket
 
     GET /time?ticket=gfher5
