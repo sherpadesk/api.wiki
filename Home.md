@@ -451,7 +451,7 @@ You allowed to filter by:
 
 #### All Open Tickets
 
-    /tickets?query=allopen         {magic query, shows all open, all users, all techs, everyone}
+    /tickets?query=notset&status=allopen         {magic query, shows all open, all users, all techs, everyone}
 
 #### Waiting Tickets
 
