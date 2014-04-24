@@ -1044,6 +1044,10 @@ POST /expenses
         "markup": 10
     }
 
+### Delete Expense
+DELETE /expenses/{key}
+
+
 ## FreshBooks
 
 ### Get FreshBooks Clients
