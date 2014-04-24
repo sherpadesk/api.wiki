@@ -1046,7 +1046,7 @@ POST /expenses
 
 ### Delete Expense
 
-DELETE /expenses/{key}
+    DELETE /expenses/{key}
 
 
 ## FreshBooks
