@@ -931,6 +931,14 @@ PUT /time/{key}
         "is_project_log": true
     }
 
+### Delete Time
+DELETE /time/{key}
+
+    {
+        "is_project_log": true
+    }
+
+
 ## Expenses
 
 ### Get Recent Expenses
