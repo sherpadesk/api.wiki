@@ -891,7 +891,7 @@ POST /time
         "date": "2014-03-31",
         "start_date": "2014-03-31T11:14:20:0000000",
         "stop_date": "2014-03-31T13:14:20:0000000",
-        "tech_id": 27,
+        "tech_id": 27
     }
 
 ### Update Time to Project or Account
