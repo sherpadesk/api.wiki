@@ -873,7 +873,43 @@ POST /time
         "task_type_id": 2,
         "hours": 2.5,
         "is_billable": true,
-        "start_date": "2014-03-31"
+        "date": "2014-03-31",
+        "start_date": "2014-03-31T11:14:20:0000000",
+        "stop_date": "2014-03-31T13:14:20:0000000"
+    }
+
+### Update Time a Ticket
+POST /time
+
+    {
+        "ticket_time_id": 1597,
+        "ticket_key": "h8s2f2",
+        "note_text": "example",
+        "task_type_id": 2,
+        "hours": 2,
+        "is_billable": true,
+        "date": "2014-03-31",
+        "start_date": "2014-03-31T11:14:20:0000000",
+        "stop_date": "2014-03-31T13:14:20:0000000",
+        "tech_id": 27,
+    }
+
+### Update Time to Project or Account
+
+POST /time
+
+    {
+        "project_time_id": 1597,
+        "tech_id" : 543,
+        "project_id": "3421",
+        "account_id" :"-1",
+        "note_text": "example",
+        "task_type_id": 2,
+        "hours": 2.5,
+        "is_billable": true,
+        "date": "2014-03-31",
+        "start_date": "2014-03-31T11:14:20:0000000",
+        "stop_date": "2014-03-31T13:14:20:0000000"
     }
 
 ~~POST /project_time~~ (removed)
