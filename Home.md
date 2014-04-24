@@ -855,7 +855,10 @@ POST /time
         "task_type_id": 2,
         "hours": 2,
         "is_billable": true,
-        "start_date": "2014-03-31"
+        "date": "2014-03-31",
+        "start_date": "2014-03-31T11:14:20:0000000",
+        "stop_date": "2014-03-31T13:14:20:0000000",
+        "tech_id": 27,
     }
 
 ### Input Time to Project or Account
