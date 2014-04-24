@@ -978,6 +978,72 @@ PUT /expenses/{key}
 
     GET /expenses/categories/{key} 
 
+### Input Expense a Ticket
+POST /expenses
+
+    {
+        "ticket_key": "h8s2f2",
+        "tech_id": 27,
+        "note": "example",
+        "note_internal": "example",
+        "amount": 2,
+        "is_billable": true,
+        "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "vendor": "vendor name",
+        "markup": 10
+    }
+
+### Input Expense to Project or Account
+
+POST /expenses
+
+    {
+        "account_id": 125,
+        "project_id": 458,
+        "tech_id": 27,
+        "note": "example",
+        "note_internal": "example",
+        "amount": 2,
+        "is_billable": true,
+        "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "vendor": "vendor name",
+        "markup": 10
+    }
+
+### Update Expense a Ticket
+POST /expenses
+
+    {
+        "expense_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "ticket_key": "h8s2f2",
+        "tech_id": 27,
+        "note": "example",
+        "note_internal": "example",
+        "amount": 2,
+        "is_billable": true,
+        "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "vendor": "vendor name",
+        "markup": 10
+    }
+
+### Update Expense to Project or Account
+
+POST /expenses
+
+    {
+        "expense_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "account_id": 125,
+        "project_id": 458,
+        "tech_id": 27,
+        "note": "example",
+        "note_internal": "example",
+        "amount": 2,
+        "is_billable": true,
+        "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "vendor": "vendor name",
+        "markup": 10
+    }
+
 ## FreshBooks
 
 ### Get FreshBooks Clients
