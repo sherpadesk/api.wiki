@@ -776,6 +776,10 @@ SAMPLE PAGE
 
     GET /task_types?ticket=456  - get ticket task types
 
+    GET /task_types?account=123  - get account task types
+
+    GET /task_types?tech=456  - get technician task types
+
 ### Get single Task Type
 
     GET /task_types/{key}  
