@@ -269,6 +269,11 @@ API requests which return multiple objects are limited to 25 records per page.  
     
     /tickets/?page=1&limit=50
 
+## Sorting
+API requests usually return objects sorted by Date in Descending order. You can choose other options. Use the query string parameters “sort_by=key″ and "sort_order=asc" or "sort_order=desc".
+
+    /tickets?sort_by=tech&sort_order=asc        {result with ticket list sorted by tech lastname in ascending order}
+
 ## Error Messages
 Details of error or missing data can be found in Status Description.
 
@@ -436,6 +441,34 @@ You allowed to filter by:
 * **location**
 
     /tickets?location=xxx         {shows tickets with location containing name or id of location}
+
+#### Sorting of Tickets
+
+You allowed to sort by and sort order:
+
+* **number**
+ 
+    /tickets?sort_by=number&sort_order=asc     {returns all tickets sorted by key in ascending order}
+
+
+* **location**
+
+* **account**
+
+* **class**
+
+* **level**
+
+* **priority**
+
+* **level**
+
+* **date**
+
+* **end_user**
+
+* **tech**
+
 
 #### List of Statuses
 
