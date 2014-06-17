@@ -626,6 +626,9 @@ PUT /tickets/{key}
         "keep_attached": false
     }
     
+"keep_attached" means, keep the current technician attached plus add the new tech.
+
+
     
 ### Attach Alt_User a Ticket
 
