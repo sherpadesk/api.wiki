@@ -623,6 +623,7 @@ PUT /tickets/{key}
     {
         "action": "transfer",
         "note_text": "example",
+        "tech_id": "111",
         "keep_attached": false
     }
     
