@@ -417,6 +417,15 @@ e.g. user_userkey, tech_userkey, created_userkey
 
     /tickets?start_date=2013-12-23&end_date=2013-12-24
 
+### Get Multiple Tickets
+
+    /tickets/{key},{key},{key}   {returns full ticket details for chosen ticket keys}
+    
+    NOTE:
+
+    Save both of the number of calls you are making to API as well as the time it takes to build the report you need to compile.
+
+
 #### Filtering of Tickets
 
 You allowed to filter by:
@@ -704,7 +713,9 @@ GET /todos?project=555 {get project todos}
 
     POST /files
 
-    {"ticket" : ticket_key}
+    {"ticket" : ticket_key, 
+
+    "post_id" : "123" }    - (arbitrary) post id (from ticket post list) where files will be added (can be any post including initial post)
 
 NOTE: 
 
@@ -731,6 +742,24 @@ SAMPLE PAGE
     GET /users?query=Jon  {returns user with any Firstname=*Jon* or Lastname=*Jon* or Email=*jon* }
     
     GET /users?id=1225  {return user with ID=1225}
+
+### Add new (invite) User
+
+    POST /users   
+    
+    parameters:
+    
+    lastname
+
+    firstname
+
+    email
+
+    account (int) - usually current ticket account
+
+    location (int) - default location, mandatory if location tracking enabled
+    
+    all parameters mandatory.  
 
 ## Projects
 
