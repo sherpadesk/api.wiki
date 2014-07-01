@@ -403,6 +403,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /users  (search by email or name)
     /payments    (aka staff payments or bills)
     /assets    (future)
+    /travel_logs
 
     
 ## Tickets
