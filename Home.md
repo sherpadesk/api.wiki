@@ -978,6 +978,23 @@ DELETE /time/{key}
     }
 
 
+## Travel Logs
+
+### Add Travel Log
+
+POST /travel_logs
+
+    {
+        "ticket_key": "h8s2f2",
+        "start_location": "New York",
+        "end_location": "Moscow",
+        "distance": 2000,
+        "rate": "2.5",
+        "date": "2014-03-31",
+        "note": "my travel"
+    }
+
+
 ## Expenses
 
 ### Get Recent Expenses
