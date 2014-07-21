@@ -662,6 +662,18 @@ POST /tickets/{key}
         "tech_id": "111"
     }    
 
+## Classes
+
+### Get classes
+
+    GET /classes  - returns all classes.
+
+    GET /classes?user=1123 - returns all classes for user with id 1123
+
+### Get parent classes of class
+
+    GET /classes/parent/123 - return parent classes of class with id=123
+
 ## Accounts
 
 ### Get a List of Accounts
@@ -750,17 +762,17 @@ SAMPLE PAGE
     
     parameters:
     
-    lastname
+*     lastname
 
-    firstname
+*     firstname
 
-    email
+*     email
 
-    account (int) - usually current ticket account
+*     account (int) - usually current ticket account
 
-    location (int) - default location, mandatory if location tracking enabled
-    
-    all parameters mandatory.  
+*     location (int) - default location, mandatory if location tracking enabled
+*     
+*     all parameters mandatory.  
 
 ## Projects
 
@@ -805,6 +817,40 @@ SAMPLE PAGE
 ### Get an Invoice
 
     GET /invoices/{id} where {id} can be a number(3) or key (t6i0p3)
+
+### Get an Unbilled Projects and Tickets
+
+    GET /invoices?status=unbilled
+
+### Create new invoice
+
+    POST /invoices?status=unbilled&project=0&account=6&start_date=2013-10-07&end_date=2013-11-07
+
+**!Important: start_date and end_date can be correctly seen from list of call GET /invoices?status=unbilled**
+
+### Invoice adjustments
+
+You allowed to add or exclude timelogs, and other expenses from invoice.
+
+#### Add recipients
+
+    POST /invoices?status=unbilled&project=0&account=6&recipients=19,21 
+
+#### Review and exclude timelogs and other from invoice
+
+    GET /invoices/unbilled?project=0&account=-1&time_logs=1081,1053&expences=94bf0d06-547c-4024-bffb-5ec49051c925
+
+Available parameters to exclude:
+* expences 
+* time_logs 
+* adjustments_note
+* adjustments
+* retainers
+* travel_logs
+
+#### Commit excluded timelogs and other to invoice 
+
+    POST/invoices/unbilled?project=0&account=-1&time_logs=1081,1053&expences=94bf0d06-547c-4024-bffb-5ec49051c925
 
 ## Task Types
 
@@ -995,6 +1041,9 @@ POST /travel_logs
         "note": "my travel"
     }
 
+### Delete Travel Log
+
+DELETE /travel_logs/123
 
 ## Expenses
 
