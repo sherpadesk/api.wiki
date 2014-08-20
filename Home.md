@@ -913,6 +913,9 @@ end_date - filters time logs end from end_date
     * not_invoiced - {returns all recent not invoiced time Logs}
     * not_invoiced_billable - {returns all recent not invoiced and Billable time Logs}
     * not_invoiced_nonbillable - {returns all recent not invoiced and Non Billable time Logs}
+    * unlinked_qb - {returns all recent unlinked QuickBooks time logs}
+    * unlinked_qb_billable - {returns all recent unlinked QuickBooks and Billable time logs}
+    * linked_qb - {returns all recent linked QuickBooks time logs}
 
     project - {project id}
 
