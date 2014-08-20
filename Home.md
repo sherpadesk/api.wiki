@@ -1061,6 +1061,9 @@ DELETE /travel_logs/123
     * not_invoiced - {returns all recent not invoiced expenses}
     * not_invoiced_billable - {returns all recent not invoiced and Billable expenses}
     * not_invoiced_nonbillable - {returns all recent not invoiced and Non Billable expenses}
+    * unlinked_qb - {returns all recent unlinked QuickBooks expenses}
+    * unlinked_qb_billable - {returns all recent unlinked QuickBooks and Billable expenses}
+    * linked_qb - {returns all recent linked QuickBooks expenses}
 
     project - {project id}
 
