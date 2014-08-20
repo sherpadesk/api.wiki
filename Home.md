@@ -1424,6 +1424,58 @@ DELETE /quickbooks/service/{key}
 
     DELETE /quickbooks/service/{key}
 
+### Input QuickBooks Time Activity
+POST /quickbooks/time
+
+    {
+        "qb_employee_id": 123,
+        "qb_customer_id": 321,
+        "qb_service_id": 2,
+        "hours": 2,
+        "hourly_rate": 20,
+        "notes": "example",
+        "date": "2014-03-31",
+        "time_id": 123,
+        "is_project_log": true,
+        "is_billable": true,
+        "start_time": "2014-03-31T11:14:20:0000000",
+        "stop_time": "2014-03-31T13:14:20:0000000"
+    }
+
+### Update QuickBooks Time Activity
+PUT /quickbooks/time/{key}
+
+    {
+        "qb_sync_token": 3,
+        "qb_employee_id": 123,
+        "qb_customer_id": 321,
+        "qb_service_id": 2,
+        "hours": 2,
+        "hourly_rate": 20,
+        "notes": "example",
+        "date": "2014-03-31",
+        "time_id": 123,
+        "is_project_log": true,
+        "is_billable": true,
+        "start_time": "2014-03-31T11:14:20:0000000",
+        "stop_time": "2014-03-31T13:14:20:0000000",
+        "overwrite_changes": true
+    }
+
+### Unlink QuickBooks Time Activity
+DELETE /quickbooks/time{key}
+
+    {
+        "is_unlink": true,
+        "is_project_log": true
+    }
+
+### Delete QuickBooks Time Activity
+DELETE /quickbooks/time/{key}
+
+    {
+        "is_project_log": true
+    }
 
 ## Links
 
