@@ -1477,6 +1477,56 @@ DELETE /quickbooks/time/{key}
         "is_project_log": true
     }
 
+### Input QuickBooks Expense
+POST /quickbooks/expense
+
+    {
+        "qb_employee_id": 123,
+        "qb_category_id": 2,
+        "qb_account_id": 321,
+        "qb_customer_id": 2,
+        "qb_is_employee": true,
+        "amount": 2,
+        "notes": "example",
+        "note_internal": "example",
+        "date": "2014-03-31",
+        "is_billable": true,
+        "markup": 10,
+        "expense_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B"
+    }
+
+
+### Update QuickBooks Expense
+PUT /quickbooks/expense/{key}
+
+    {
+        "qb_sync_token": 3,
+        "qb_employee_id": 123,
+        "qb_category_id": 2,
+        "qb_account_id": 321,
+        "qb_customer_id": 2,
+        "qb_is_employee": true,
+        "amount": 2,
+        "notes": "example",
+        "note_internal": "example",
+        "date": "2014-03-31",
+        "is_billable": true,
+        "markup": 10,
+        "overwrite_changes": true,
+        "expense_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B"
+    }
+
+### Unlink QuickBooks Expense
+DELETE /quickbooks/expense/del/{key}
+
+    {
+        "is_unlink": true
+    }
+
+### Delete QuickBooks Expense
+
+    DELETE /quickbooks/expense/del/{key}
+
 ## Links
 
 RESTful API Server – Doing it the right way (Part 1) (http://blog.mugunthkumar.com/articles/restful-api-server-doing-it-the-right-way-part-1/)
