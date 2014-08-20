@@ -1406,6 +1406,24 @@ DELETE /quickbooks/employee/{key}
 
     DELETE /quickbooks/employee/{key}
 
+### Create QuickBooks Service from SherpaDesk Task Type
+POST /quickbooks/service
+
+    {
+        "task_type_id": 123
+    }
+
+### Unlink QuickBooks Service
+DELETE /quickbooks/service/{key}
+
+    {
+        "is_unlink": true
+    }
+
+### Delete QuickBooks Service
+
+    DELETE /quickbooks/service/{key}
+
 
 ## Links
 
