@@ -1545,6 +1545,20 @@ DELETE /quickbooks/category/{key}
 
     DELETE /quickbooks/category/{key}
 
+### Link QuickBooks Stuff
+POST /quickbooks
+
+    {
+        "user_id": 123,
+        "qb_employee_id": 321,
+        "account_id": 25,
+        "qb_customer_id": 12,
+        "task_type_id": 2,
+        "qb_service_id": 4,
+        "category_id": "17206C73-DC07-46BE-8FA9-42A0E4CDC11A",
+        "qb_category_id": 2
+    }
+
 ## Links
 
 RESTful API Server – Doing it the right way (Part 1) (http://blog.mugunthkumar.com/articles/restful-api-server-doing-it-the-right-way-part-1/)
