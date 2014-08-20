@@ -1388,6 +1388,25 @@ DELETE /quickbooks/customer/{key}
 
     DELETE /quickbooks/customer/{key}
 
+### Create QuickBooks Employee from SherpaDesk User
+POST /quickbooks/employee
+
+    {
+        "user_id": 123
+    }
+
+### Unlink QuickBooks Employee
+DELETE /quickbooks/employee/{key}
+
+    {
+        "is_unlink": true
+    }
+
+### Delete QuickBooks Employee
+
+    DELETE /quickbooks/employee/{key}
+
+
 ## Links
 
 RESTful API Server – Doing it the right way (Part 1) (http://blog.mugunthkumar.com/articles/restful-api-server-doing-it-the-right-way-part-1/)
