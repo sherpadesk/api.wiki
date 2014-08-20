@@ -1527,6 +1527,24 @@ DELETE /quickbooks/expense/del/{key}
 
     DELETE /quickbooks/expense/del/{key}
 
+### Input QuickBooks Category
+POST /quickbooks/category
+
+    {
+        "category_id ": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B"
+    }
+
+### Unlink QuickBooks Category
+DELETE /quickbooks/category/{key}
+
+    {
+        "is_unlink": true
+    }
+
+### Delete QuickBooks Category
+
+    DELETE /quickbooks/category/{key}
+
 ## Links
 
 RESTful API Server – Doing it the right way (Part 1) (http://blog.mugunthkumar.com/articles/restful-api-server-doing-it-the-right-way-part-1/)
