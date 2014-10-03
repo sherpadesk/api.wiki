@@ -808,17 +808,18 @@ SAMPLE PAGE
     
     parameters:
     
-*     lastname
+* lastname
 
-*     firstname
+* firstname
 
-*     email
+* email
 
-*     account (int) - usually current ticket account
+* account (int) - usually current ticket account
 
-*     location (int) - default location, mandatory if location tracking enabled
-*     
-*     all parameters mandatory.  
+* location (int) - default location, mandatory if location tracking enabled     
+
+
+all parameters mandatory.  
 
 ## Projects
 
