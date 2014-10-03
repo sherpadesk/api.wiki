@@ -405,6 +405,52 @@ e.g. user_userkey, tech_userkey, created_userkey
     /assets    (future)
     /travel_logs
 
+## Config
+
+### Get a organization Config
+
+    /config  
+    
+
+`is_onhold_status =false`
+`is_time_tracking=true`
+`is_freshbooks=false`
+`freshbooks_url`=https://micajah3.freshbooks.com`
+`is_parts_tracking=false`
+`is_project_tracking=true`
+`is_unassigned_queue=true`
+`is_location_tracking=true`
+`is_waiting_on_response=true`
+`is_invoice=true`
+`is_payments=true`
+`is_expenses=true`
+`is_class_tracking=true`
+`is_travel_costs=true`
+`is_priorities_general=true`
+`is_confirmation_tracking=true`
+`is_ticket_levels=true`
+`is_account_manager=true`
+`is_require_ticket_initial_post=false`
+`is_ticket_require_closure_note=true`
+`is_asset_tracking=true`
+`timezone_offset=-5`
+`timezone_name=Eastern Standard Time`
+`currency=$`
+`businessday_length=540`
+
+`assets {`
+`unique 1_caption, unique 2_caption, unique 3_caption, unique 4_caption, unique 5_caption, unique 6_caption, unique 7_caption`
+`}`
+
+`user {`
+`login_id = 4f843b46db68g6879ja9a9841bd2c316`
+`user_id=3`
+`email=jon@me.com`
+`firstname=Jon`
+`lastname=Key`
+`is_techoradmin=true`
+`is_useworkdaystimer=true`
+`}`
     
 ## Tickets
 
