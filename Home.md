@@ -730,7 +730,21 @@ POST /tickets/{key}
 
 ### Get an Account
 
-    GET /accounts/{account_id}  {return account info, including contact info, logo, list of files, locations, users, projects, assets, ticket counts, custom fields) 
+    GET /accounts/{account_id}  {return account info, including contact info, logo, list of files, locations, users, projects, assets, statistic (ticket counts, expenses, etc), custom fields)
+
+Example of account statistics info:
+
+`account_statistics : {`
+`"ticket_counts":{"open":124,"closed":39,"scheduled":2,"followups":4},`
+
+`"timelogs":44,`
+
+`"invoices":9,`
+
+`"hours":23.5392,`
+
+`"expenses":39380.7100`
+`} `
 
 ## Todos
 
