@@ -1076,7 +1076,7 @@ DELETE /time/{key}
 
 ## Travel Logs
 
-### Add Travel Log
+### Add Travel Log to ticket
 
 POST /travel_logs
 
@@ -1089,6 +1089,21 @@ POST /travel_logs
         "date": "2014-03-31",
         "note": "my travel"
     }
+
+### Add Travel Log to Account
+
+POST /travel_logs
+
+    {
+        "account": "111",
+        "start_location": "New York",
+        "end_location": "Moscow",
+        "distance": 2000,
+        "rate": "2.5",
+        "date": "2014-03-31",
+        "note": "my travel"
+    }
+
 
 ### Delete Travel Log
 
