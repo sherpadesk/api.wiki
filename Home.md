@@ -597,11 +597,13 @@ PUT /tickets/h8s2f2/
         "status" : "closed",
         "note_text" : "some note"
         "level_id" : 3,
+        "project_id": 66,
         "class_id" : 3
         "priority_id" : 3
         "account_id" : 3,
         "account_location_id" : 0,
-        "is_transfer_user_to_account": "false"
+        "is_transfer_user_to_account": "false",
+        "is_waiting_on_response" : "true"
     }
 
 ### Post Response to a Ticket
