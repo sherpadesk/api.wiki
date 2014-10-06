@@ -897,14 +897,14 @@ You allowed to add or exclude timelogs, and other expenses from invoice.
 
 #### Add recipients
 
-    POST /invoices?status=unbilled&project=0&account=6&recipients=19,21 
+    POST /invoices?status=unbilled&project=0&account=6&recipients=tom@me.com,larry@tt.net 
 
 #### Review and exclude timelogs and other from invoice
 
-    GET /invoices/unbilled?project=0&account=-1&time_logs=1081,1053&expences=94bf0d06-547c-4024-bffb-5ec49051c925
+    GET /invoices/unbilled?project=0&account=-1&time_logs=1081,1053&expenses=94bf0d06-547c-4024-bffb-5ec49051c925
 
 Available parameters to exclude:
-* expences 
+* expenses 
 * time_logs 
 * adjustments_note
 * adjustments
@@ -913,11 +913,15 @@ Available parameters to exclude:
 
 #### Commit excluded timelogs and other to invoice 
 
-    POST/invoices/unbilled?project=0&account=-1&time_logs=1081,1053&expences=94bf0d06-547c-4024-bffb-5ec49051c925
+    POST/invoices/unbilled?project=0&account=-1&time_logs=1081,1053&expenses=94bf0d06-547c-4024-bffb-5ec49051c925
 
 #### Send an Invoice to a customer.
 
-    PUT /invoices/h263f2   { "action" : "sendEmail" }
+    PUT /invoices/h263f2   
+    { 
+       "action" : "sendEmail"
+       "recipients" : "tom@me.com,larry@tt.net" 
+    }
 
 ## Task Types
 
