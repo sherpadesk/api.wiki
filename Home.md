@@ -1019,6 +1019,9 @@ POST /time
         "start_date": "2014-03-31T11:14:20:0000000",
         "stop_date": "2014-03-31T13:14:20:0000000",
         "tech_id": 27,
+        "is_billable": true,
+        "complete" : "20", //percent
+        "remain_hours": 3
     }
 
 ### Input Time to Project or Account
@@ -1035,15 +1038,16 @@ POST /time
         "is_billable": true,
         "date": "2014-03-31",
         "start_date": "2014-03-31T11:14:20:0000000",
-        "stop_date": "2014-03-31T13:14:20:0000000"
+        "stop_date": "2014-03-31T13:14:20:0000000",
+        "is_billable": true,
+        "complete" : "20", //percent
+        "remain_hours": 3
     }
 
 ### Update Time a Ticket
-POST /time
-
-    {
-        "ticket_time_id": 1597,
-        "ticket_key": "h8s2f2",
+PUT /time/{key}
+    
+{
         "note_text": "example",
         "task_type_id": 2,
         "hours": 2,
@@ -1051,15 +1055,17 @@ POST /time
         "date": "2014-03-31",
         "start_date": "2014-03-31T11:14:20:0000000",
         "stop_date": "2014-03-31T13:14:20:0000000",
-        "tech_id": 27
+        "tech_id": 27,
+        "is_billable": true,
+        "complete" : "20", //percent
+        "remain_hours": 3
     }
 
 ### Update Time to Project or Account
 
-POST /time
+PUT /time/{key}
 
     {
-        "project_time_id": 1597,
         "tech_id" : 543,
         "project_id": "3421",
         "account_id" :"-1",
