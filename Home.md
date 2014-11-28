@@ -350,15 +350,15 @@ Format is YYYY-MM-DD
 Date fields are in past tense and have the suffix “_date”.  e.g. created_date, updated_date, sent_date.
 
 ###Time
-Format is YYYY-MM-DDThh:mm:ss.sTZD  (refer to  W3C ISO 8601)
+Format is YYYY-MM-DD hh:mm:ss.sTZD  (refer to  W3C ISO 8601)
 
 Time fields are in the past tense and have the suffix “_time”.  e.g created_time, updated_time, sent_time
 
 Examples below are the same date and time.
 
-1994-11-05T08:15:30-05:00
+1994-11-05 08:15:30-05:00
 
-1994-11-05T13:15:30Z
+1994-11-05 13:15:30Z
 
 ## Local Time
 Important to know, that api return dates in UTC
@@ -1016,8 +1016,8 @@ POST /time
         "hours": 2,
         "is_billable": true,
         "date": "2014-03-31",
-        "start_date": "2014-03-31T11:14:20:0000000",
-        "stop_date": "2014-03-31T13:14:20:0000000",
+        "start_date": "2014-03-31 11:14:20:00",
+        "stop_date": "2014-03-31 13:14:20:00",
         "tech_id": 27,
         "is_billable": true,
         "complete" : "20", //percent
@@ -1037,8 +1037,8 @@ POST /time
         "hours": 2.5,
         "is_billable": true,
         "date": "2014-03-31",
-        "start_date": "2014-03-31T11:14:20:0000000",
-        "stop_date": "2014-03-31T13:14:20:0000000",
+        "start_date": "2014-03-31 11:14:20:00",
+        "stop_date": "2014-03-31 13:14:20:00",
         "is_billable": true,
         "complete" : "20", //percent
         "remain_hours": 3
@@ -1054,8 +1054,8 @@ PUT /time/{key}
         "hours": 2,
         "is_billable": true,
         "date": "2014-03-31",
-        "start_date": "2014-03-31T11:14:20:0000000",
-        "stop_date": "2014-03-31T13:14:20:0000000",
+        "start_date": "2014-03-31 11:14:20:00",
+        "stop_date": "2014-03-31 13:14:20:00",
         "tech_id": 27,
         "is_billable": true,
         "complete" : "20", //percent
@@ -1075,8 +1075,8 @@ PUT /time/{key}
         "hours": 2.5,
         "is_billable": true,
         "date": "2014-03-31",
-        "start_date": "2014-03-31T11:14:20:0000000",
-        "stop_date": "2014-03-31T13:14:20:0000000"
+        "start_date": "2014-03-31 11:14:20:00",
+        "stop_date": "2014-03-31 13:14:20:00"
     }
 
 ~~POST /project_time~~ (removed)
