@@ -1067,6 +1067,7 @@ PUT /time/{key}
 PUT /time/{key}
 
     {
+        "is_project_log": true,
         "tech_id" : 543,
         "project_id": "3421",
         "account_id" :"-1",
