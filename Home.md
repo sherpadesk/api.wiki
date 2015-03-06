@@ -81,6 +81,36 @@ Response
          }
      ]
 
+
+### Create Organization
+Request
+
+    POST /organizations/
+    
+    e.g. https://api.sherpadesk.com/organizations/
+
+Parameters:
+
+    name - should be 3 or more chars
+
+    email
+
+    url - should be between 3 and 20 chars
+
+    firstname
+
+    lastname
+
+    password - Password must be alphanumeric with at least 5 characters
+
+    password_confirm
+
+    how - how did you hear about us, Goggle etc.
+
+    is_force_registration -  if is_force_registration = false, then if email already exists in system, you'll get message "email already registered" so you need to give a choice for user, if he wants to login or create new org, like we have on https://app.sherpadesk.com/mc/signuporg.aspx page. If is_force_registration = true, even if email already exists in system, you'll register new organization.
+
+    is_force_redirect - automatically redirects after signup (used in widget - http://m.sherpadesk.com/widget.html)
+
 ## GET PUT POST DELETE Operations
 
 ###GET 1 Object
