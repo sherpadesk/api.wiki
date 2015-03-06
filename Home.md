@@ -111,6 +111,13 @@ Parameters:
 
     is_force_redirect - automatically redirects after signup (used in widget - http://m.sherpadesk.com/widget.html)
 
+#### Errors on Org Creation
+
+403 - "Url already exists." if url is reserved
+
+409 - "User already have one registered organization. Please login OR set is_force_registration=true to continue." - if organization already exists
+
+
 ## GET PUT POST DELETE Operations
 
 ###GET 1 Object
