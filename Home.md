@@ -814,6 +814,10 @@ PUT /todos/{id}
         "is_completed": true
     }
 
+### Delete Todo List
+
+  DELETE /todos/list/{id}  {delete todo}
+
 ## Files
 
 ### Get a List of Files
