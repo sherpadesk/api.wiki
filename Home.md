@@ -803,6 +803,32 @@ GET /todos?ticket=456 {get ticket todos}
 
 GET /todos?project=555 {get project todos}
 
+### Input Todo 
+POST /todos
+
+    {
+        "title": "example",
+        "text": "example",
+        "list_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "assigned_id": 458,
+        "estimated_remain": 4.8,
+        "due_date": "2015-03-31",
+        "notify": true
+    }
+
+### Update Todo 
+POST /todos
+
+    {
+        "task_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "title": "example",
+        "text": "example",
+        "assigned_id": 458,
+        "estimated_remain": 4.8,
+        "due_date": "2015-03-31",
+        "notify": true
+    }
+
 ### Delete Todo
 
   DELETE /todos/{id}  {delete todo}
