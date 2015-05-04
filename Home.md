@@ -816,7 +816,7 @@ PUT /todos/{id}
 
 ### Delete Todo List
 
-  DELETE /todos/list/{id}  {delete todo}
+  DELETE /todos/list/{id}  {delete todo list}
 
 ## Files
 
