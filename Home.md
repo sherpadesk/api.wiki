@@ -814,6 +814,32 @@ PUT /todos/{id}
         "is_completed": true
     }
 
+### Input Todo List a Ticket
+POST /todos/list
+
+    {
+        "ticket_key": "h8s2f2",
+        "name": "example",
+        "template_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B"
+    }
+
+### Input Todo List to Project
+POST /todos/list
+
+    {
+        "project_id": 458,
+        "name": "example",
+        "template_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B"
+    }
+
+### Update Todo List
+POST /todos/list
+
+    {
+        "list_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "name": "example"
+    }
+
 ### Delete Todo List
 
   DELETE /todos/list/{id}  {delete todo list}
