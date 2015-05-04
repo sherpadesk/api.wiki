@@ -807,7 +807,7 @@ GET /todos?project=555 {get project todos}
 
   DELETE /todos/{id}  {delete todo}
 
-### Complete Todo
+### Complete / UnComplete Todo
 PUT /todos/{id}
 
     {
