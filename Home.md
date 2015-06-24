@@ -1355,6 +1355,12 @@ POST /expenses
 
     DELETE /expenses/{key}
 
+## Payments
+
+
+### Get an Payment
+
+    GET /payments/{id} where {id} can be a number(3)
 
 ## FreshBooks
 
