@@ -756,6 +756,8 @@ POST /tickets/{key}
 
     GET /classes?user=1123 - returns all classes for user with id 1123
 
+    GET /classes?class_id=123 - returns child classes for class with id 123
+
 ### Get parent classes of class
 
     GET /classes/parent/123 - return parent classes of class with id=123
