@@ -1124,7 +1124,8 @@ POST /time
         "tech_id": 27,
         "is_billable": true,
         "complete" : "20", //percent
-        "remain_hours": 3
+        "remain_hours": 3,
+        "contract_id": 4
     }
 
 ### Input Time to Project or Account
@@ -1144,7 +1145,8 @@ POST /time
         "stop_date": "2014-03-31 13:14:20:00",
         "is_billable": true,
         "complete" : "20", //percent
-        "remain_hours": 3
+        "remain_hours": 3,
+        "contract_id": 4
     }
 
 ### Update Time a Ticket
@@ -1162,7 +1164,8 @@ PUT /time/{key}
         "tech_id": 27,
         "is_billable": true,
         "complete" : "20", //percent
-        "remain_hours": 3
+        "remain_hours": 3,
+        "contract_id": 4
     }
 
 ### Update Time to Project or Account
@@ -1180,7 +1183,8 @@ PUT /time/{key}
         "is_billable": true,
         "date": "2014-03-31",
         "start_date": "2014-03-31 11:14:20:00",
-        "stop_date": "2014-03-31 13:14:20:00"
+        "stop_date": "2014-03-31 13:14:20:00",
+        "contract_id": 4
     }
 
 ~~POST /project_time~~ (removed)
