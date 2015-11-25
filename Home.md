@@ -1368,6 +1368,13 @@ POST /expenses
 
     GET /payments/{id} where {id} can be a number(3)
 
+## Contracts
+
+
+### Get an Contract
+
+    GET /contracts/{id} where {id} can be a number(3)
+
 ## FreshBooks
 
 ### Get FreshBooks Clients
