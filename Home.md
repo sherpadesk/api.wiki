@@ -917,7 +917,7 @@ SAMPLE PAGE
 
     GET /users?firstname=Jon&lastname=Vickers&email=jon.vickers@micajah.com  {returns user with Firstname=Jon and Lastname=Vickers and Email=jon.vickers@micajah.com }
 
-    GET /users?query=Jon  {returns user with any Firstname=*Jon* or Lastname=*Jon* or Email=*jon* }
+    GET /users?search=Jon  {returns user with any Firstname=*Jon* or Lastname=*Jon* or Email=*jon* }
     
     GET /users?id=1225  {return user with ID=1225}
 
