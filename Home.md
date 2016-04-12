@@ -1265,6 +1265,7 @@ DELETE /travel_logs/123
     * unlinked_qb - {returns all recent unlinked QuickBooks expenses}
     * unlinked_qb_billable - {returns all recent unlinked QuickBooks and Billable expenses}
     * linked_qb - {returns all recent linked QuickBooks expenses}
+    * hidden_from_invoice - {returns all recent hidden from invoice expenses}
 
     project - {project id}
 
