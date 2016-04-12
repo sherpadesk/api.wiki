@@ -1288,6 +1288,14 @@ PUT /expenses/{key}
     "is_billable" : true
     }
 
+### Hide / Unhide Expense from Invoice
+
+PUT /expenses/{key}
+
+    {
+    "hidden_from_invoice" : true
+    }
+
 ### Get single Expense Category
 
     GET /expenses/categories/{key} 
