@@ -1090,6 +1090,7 @@ end_date - filters time logs end from end_date
     * unlinked_qb - {returns all recent unlinked QuickBooks time logs}
     * unlinked_qb_billable - {returns all recent unlinked QuickBooks and Billable time logs}
     * linked_qb - {returns all recent linked QuickBooks time logs}
+    * hidden_from_invoice - {returns all recent hidden from invoice time logs}
 
     project - {project id}
 
@@ -1204,6 +1205,14 @@ PUT /time/{key}
 
     {
         "is_project_log": true
+    }
+### Hide / Unhide Time Entry from Invoice 
+
+PUT /time/{key}
+
+    {
+    "hidden_from_invoice" : true,
+    "is_project_log": true
     }
 
 ### Delete Time
