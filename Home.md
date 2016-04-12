@@ -1253,6 +1253,13 @@ POST /travel_logs
         "note": "my travel"
     }
 
+### Hide / Unhide Travel Log from Invoice
+
+PUT /travel_logs/{key}
+
+    {
+    "hidden_from_invoice" : true
+    }
 
 ### Delete Travel Log
 
