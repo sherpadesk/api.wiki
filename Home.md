@@ -1393,12 +1393,12 @@ POST /expenses
 
     GET /payments/{id} where {id} can be a number(3)
 
-## Contracts
+## PrePaid Packs
 
 
-### Get an Contract
+### Get an PrePaid Packs
 
-    GET /contracts/{id} where {id} can be a number(3)
+    GET /prepaid_packs/{id} where {id} can be a number(3)
 
 ## FreshBooks
 
