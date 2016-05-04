@@ -1126,7 +1126,7 @@ POST /time
         "is_billable": true,
         "complete" : "20", //percent
         "remain_hours": 3,
-        "contract_id": 4
+        "prepaid_pack_id": 4
     }
 
 ### Input Time to Project or Account
@@ -1147,7 +1147,7 @@ POST /time
         "is_billable": true,
         "complete" : "20", //percent
         "remain_hours": 3,
-        "contract_id": 4
+        "prepaid_pack_id": 4
     }
 
 ### Update Time a Ticket
@@ -1166,7 +1166,7 @@ PUT /time/{key}
         "is_billable": true,
         "complete" : "20", //percent
         "remain_hours": 3,
-        "contract_id": 4
+        "prepaid_pack_id": 4
     }
 
 ### Update Time to Project or Account
@@ -1185,7 +1185,7 @@ PUT /time/{key}
         "date": "2014-03-31",
         "start_date": "2014-03-31 11:14:20:00",
         "stop_date": "2014-03-31 13:14:20:00",
-        "contract_id": 4
+        "prepaid_pack_id": 4
     }
 
 ~~POST /project_time~~ (removed)
