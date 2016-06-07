@@ -1328,7 +1328,10 @@ POST /expenses
         "is_billable": true,
         "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
         "vendor": "vendor name",
-        "markup": 10
+        "markup": 10,
+        "qb_account_id": 15,
+        "date": "2014-03-31",
+        "is_technician_payment": true
     }
 
 ### Input Expense to Project or Account
@@ -1345,7 +1348,10 @@ POST /expenses
         "is_billable": true,
         "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
         "vendor": "vendor name",
-        "markup": 10
+        "markup": 10,
+        "qb_account_id": 15,
+        "date": "2014-03-31",
+        "is_technician_payment": true
     }
 
 ### Update Expense a Ticket
@@ -1361,7 +1367,10 @@ POST /expenses
         "is_billable": true,
         "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
         "vendor": "vendor name",
-        "markup": 10
+        "markup": 10,
+        "qb_account_id": 15,
+        "date": "2014-03-31",
+        "is_technician_payment": true
     }
 
 ### Update Expense to Project or Account
@@ -1379,7 +1388,10 @@ POST /expenses
         "is_billable": true,
         "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
         "vendor": "vendor name",
-        "markup": 10
+        "markup": 10,
+        "qb_account_id": 15,
+        "date": "2014-03-31",
+        "is_technician_payment": true
     }
 
 ### Delete Expense
