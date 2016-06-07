@@ -1236,7 +1236,9 @@ POST /travel_logs
         "distance": 2000,
         "rate": "2.5",
         "date": "2014-03-31",
-        "note": "my travel"
+        "note": "my travel",
+        "qb_account_id": 15,
+        "is_technician_payment": true
     }
 
 ### Add Travel Log to Account
@@ -1250,7 +1252,9 @@ POST /travel_logs
         "distance": 2000,
         "rate": "2.5",
         "date": "2014-03-31",
-        "note": "my travel"
+        "note": "my travel",
+        "qb_account_id": 15,
+        "is_technician_payment": true
     }
 
 ### Hide / Unhide Travel Log from Invoice
