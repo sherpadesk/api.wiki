@@ -619,6 +619,7 @@ POST /tickets
         "initial_post" : "user long message here", 
         "class_id" : 3,
         "account_id" : 654321,
+        "location_id" : 0,
         "user_id" : 67890,
         "tech_id" : 12345
     }
