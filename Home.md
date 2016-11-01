@@ -830,7 +830,10 @@ POST /todos
         "assigned_id": 458,
         "estimated_remain": 4.8,
         "due_date": "2015-03-31",
-        "notify": true
+        "notify": true,
+        "time_hours": 4.5,
+        "time_is_billable": true,
+        "time_task_type_id": 4,
     }
 
 ### Delete Todo
