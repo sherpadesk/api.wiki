@@ -833,7 +833,7 @@ POST /todos
         "notify": true,
         "time_hours": 4.5,
         "time_is_billable": true,
-        "time_task_type_id": 4,
+        "time_task_type_id": 4
     }
 
 ### Delete Todo
