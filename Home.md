@@ -502,6 +502,8 @@ e.g. user_userkey, tech_userkey, created_userkey
 
     /tickets?start_date=2013-12-23&end_date=2013-12-24
 
+    /tickets?search=test* {search by word **test** asterix (*) is needed to search parts of words (testing, etc)}
+
 ### Get Multiple Tickets
 
     /tickets/{key},{key},{key}   {returns full ticket details for chosen ticket keys}
