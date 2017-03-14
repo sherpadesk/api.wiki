@@ -167,6 +167,25 @@ Example Request
 
     https://2f2h32-2fhwe3:237fh2ifh2i37fh2i3hi2i3rhi273h@api.sherpadesk.com/tickets?status=closed
 
+
+C# Example Request
+
+    string xApiToken = Variables.ApiToken;`
+
+    string xOrgKey = Variables.OrgKey;`
+
+    string xInstanceKey = Variables.InstanceKey;`
+    
+    string credentials = Convert.ToBase64String(Encoding.UTF8.GetBytes(xOrgKey + "-" + xInstanceKey + ":" + xApiToken));`
+
+    HttpWebRequest httpWReq = (HttpWebRequest)WebRequest.Create(“http://api.sherpadesk.com/tickets?format=json&page=0”);`
+
+    httpWReq.Headers[HttpRequestHeader.Authorization] = string.Format("Basic {0}", credentials);`
+    
+    HttpWebResponse httpWResp = (HttpWebResponse)httpWReq.GetResponse();`
+
+
+
 ### JQUERY Examples
 
 We use real test user data. So those scripts really work on production. 
