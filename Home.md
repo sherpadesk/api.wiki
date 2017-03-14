@@ -1301,15 +1301,6 @@ DELETE /travel_logs/123
 
 GET /assets
 
-public string search { get; set; }
-        public string filter { get; set; }
-        public int user_id { get; set; }
-        public int owner_id { get; set; }
-        public int account_id { get; set; }
-        public int location_id { get; set; }
-        public int? asset_id { get; set; }
-        public bool? is_active { get; set; }
-
     {
         "search": "", // search assets by any field
         "filter": "my", // use "my" to show only my owned assets
