@@ -462,9 +462,9 @@ e.g. user_userkey, tech_userkey, created_userkey
     /locations
     /users  (search by email or name)
     /payments    (aka staff payments or bills)
-    /assets    (future)
     /travel_logs
     /payments
+    /assets
 
 ## Config
 
@@ -1295,6 +1295,30 @@ PUT /travel_logs/{key}
 ### Delete Travel Log
 
 DELETE /travel_logs/123
+
+## Assets
+### Get Assets
+
+GET /assets
+
+public string search { get; set; }
+        public string filter { get; set; }
+        public int user_id { get; set; }
+        public int owner_id { get; set; }
+        public int account_id { get; set; }
+        public int location_id { get; set; }
+        public int? asset_id { get; set; }
+        public bool? is_active { get; set; }
+
+    {
+        "search": "", // search assets by any field
+        "filter": "my", // use "my" to show only my owned assets
+        "user_id": 11, //show assets checked out by user with id=11 
+        "owner_id": 12, //show assets owned by user with id=12
+        "account_id": 1, //show assets in account with id=1
+        "location_id": 2, //show assets in location with id=2 and all child locations
+        "is_active": true //show only active (true) or inactive (false) or all (undefined) assets
+    }
 
 ## Expenses
 
