@@ -268,19 +268,19 @@ We use real test user data. So those scripts really work on production.
 
 #### GET
 
-    string xApiToken = Variables.ApiToken;`
+    string xApiToken = Variables.ApiToken;
 
-    string xOrgKey = Variables.OrgKey;`
+    string xOrgKey = Variables.OrgKey;
 
-    string xInstanceKey = Variables.InstanceKey;`
+    string xInstanceKey = Variables.InstanceKey;
     
-    string credentials = Convert.ToBase64String(Encoding.UTF8.GetBytes(xOrgKey + "-" + xInstanceKey + ":" + xApiToken));`
+    string credentials = Convert.ToBase64String(Encoding.UTF8.GetBytes(xOrgKey + "-" + xInstanceKey + ":" + xApiToken));
 
-    HttpWebRequest httpWReq = (HttpWebRequest)WebRequest.Create(“http://api.sherpadesk.com/tickets?format=json&page=0”);`
+    HttpWebRequest httpWReq = (HttpWebRequest)WebRequest.Create(“http://api.sherpadesk.com/tickets?format=json&page=0”);
 
-    httpWReq.Headers[HttpRequestHeader.Authorization] = string.Format("Basic {0}", credentials);`
+    httpWReq.Headers[HttpRequestHeader.Authorization] = string.Format("Basic {0}", credentials);
     
-    HttpWebResponse httpWResp = (HttpWebResponse)httpWReq.GetResponse();`
+    HttpWebResponse httpWResp = (HttpWebResponse)httpWReq.GetResponse();
 
 
 
