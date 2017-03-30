@@ -1311,6 +1311,32 @@ GET /assets
         "is_active": true //show only active (true) or inactive (false) or all (undefined) assets
     }
 
+### Add Asset 
+
+POST /assets
+
+    {
+        "is_bulk: false,
+        "is_force_dublicate: false,
+        "serial_number: "11",
+        "category_id: "111",
+        "type_id: "112",
+        "make_id: "113",
+        "model_id: "114",
+        "unique1_value: "u111",
+        "unique2_value: "u112",
+        "unique3_value: "u113",
+        "unique4_value: "u114",
+        "unique5_value: "u115",
+        "unique6_value: "u116",
+        "unique7_value: "u117",
+        "unique_motherboard: "m11",
+        "unique_bios: "b11",
+        "name: "name11",
+        "description: "d11",
+        "location_id: "0"
+    }
+
 ## Expenses
 
 ### Get Recent Expenses
