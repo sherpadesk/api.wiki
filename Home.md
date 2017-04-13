@@ -1302,13 +1302,13 @@ DELETE /travel_logs/123
 GET /assets
 
     {
-        "search": "", // search assets by any field
-        "filter": "my", // use "my" to show only my owned assets
-        "user_id": 11, //show assets checked out by user with id=11 
-        "owner_id": 12, //show assets owned by user with id=12
-        "account_id": 1, //show assets in account with id=1
-        "location_id": 2, //show assets in location with id=2 and all child locations
-        "is_active": true //show only active (true) or inactive (false) or all (undefined) assets
+        "search": "", // string (max 255 chars), search assets by any field
+        "filter": "my", // string (max 255 chars), use "my" to show only my owned assets
+        "user_id": 11, // integer, show assets checked out by user with id=11 
+        "owner_id": 12, // integer, show assets owned by user with id=12
+        "account_id": 1, // integer, show assets in account with id=1
+        "location_id": 2, // integer, show assets in location with id=2 and all child locations
+        "is_active": true // boolean, show only active (true) or inactive (false) or all (undefined) assets
     }
 
 ### Add Asset 
@@ -1316,25 +1316,25 @@ GET /assets
 POST /assets
 
     {
-        "is_bulk: false,
-        "is_force_dublicate: false,
-        "serial_number: "11",
-        "category_id: "111",
-        "type_id: "112",
-        "make_id: "113",
-        "model_id: "114",
-        "unique1_value: "u111",
-        "unique2_value: "u112",
-        "unique3_value: "u113",
-        "unique4_value: "u114",
-        "unique5_value: "u115",
-        "unique6_value: "u116",
-        "unique7_value: "u117",
-        "unique_motherboard: "m11",
-        "unique_bios: "b11",
-        "name: "name11",
-        "description: "d11",
-        "location_id: "0"
+        "is_bulk: false, // boolean
+        "is_force_dublicate: false, // boolean
+        "serial_number: "11", // string (max 50 chars),
+        "category_id: 111, // integer 
+        "type_id: 112, // integer
+        "make_id: 113, // integer
+        "model_id: 114, // integer
+        "unique1_value: "u111", // string (max 100 chars),
+        "unique2_value: "u112", // string (max 100 chars),
+        "unique3_value: "u113", // string (max 100 chars),
+        "unique4_value: "u114", // string (max 100 chars),
+        "unique5_value: "u115", // string (max 100 chars),
+        "unique6_value: "u116", // string (max 100 chars),
+        "unique7_value: "u117", // string (max 100 chars),
+        "unique_motherboard: "m11", // string (max 100 chars),
+        "unique_bios: "b11", // string (max 100 chars),
+        "name: "name11", // string (max 50 chars),
+        "description: "d11", // string (max 250 chars),
+        "location_id: 0 // integer
     }
 
 ## Expenses
