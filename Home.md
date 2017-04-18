@@ -1317,7 +1317,39 @@ POST /assets
 
     {
         "is_bulk: false, // boolean
+        "is_active: true, // boolean
         "is_force_dublicate: false, // boolean
+        "serial_number: "11", // string (max 50 chars),
+        "category_id: 111, // integer 
+        "type_id: 112, // integer
+        "make_id: 113, // integer
+        "model_id: 114, // integer
+        "unique1_value: "u111", // string (max 100 chars),
+        "unique2_value: "u112", // string (max 100 chars),
+        "unique3_value: "u113", // string (max 100 chars),
+        "unique4_value: "u114", // string (max 100 chars),
+        "unique5_value: "u115", // string (max 100 chars),
+        "unique6_value: "u116", // string (max 100 chars),
+        "unique7_value: "u117", // string (max 100 chars),
+        "unique_motherboard: "m11", // string (max 100 chars),
+        "unique_bios: "b11", // string (max 100 chars),
+        "name: "name11", // string (max 50 chars),
+        "description: "d11", // string (max 250 chars),
+        "location_id: 0 // integer
+    }
+
+
+### Update Asset 
+
+PUT /assets/{id}        // id integer, is asset id to change
+
+    {
+        "is_bulk: false, // boolean
+        "is_active: true, // boolean
+        "is_force_dublicate: true, // boolean
+        "user_id: 1, // integer
+        "owner_id: 12, // integer
+        "account_id: 13, // integer
         "serial_number: "11", // string (max 50 chars),
         "category_id: 111, // integer 
         "type_id: 112, // integer
