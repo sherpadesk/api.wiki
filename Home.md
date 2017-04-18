@@ -1369,6 +1369,9 @@ PUT /assets/{id}        // id integer, is asset id to change
         "location_id: 0 // integer
     }
 
+
+More info [Doc](https://drive.google.com/file/d/0B_ICBPdIBub0MEVHR3NFZ2QzV1k/view?usp=sharing )
+
 ## Expenses
 
 ### Get Recent Expenses
