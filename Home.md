@@ -1309,7 +1309,17 @@ GET /assets
         "account_id": 1, // integer, show assets in account with id=1
         "location_id": 2, // integer, show assets in location with id=2 and all child locations
         "is_active": true // boolean, show only active (true) or inactive (false) or all (undefined) assets
+        "status": 6 // integer, show only assets with status id=6
     }
+
+### Get Asset Statuses
+
+GET /asset_statuses
+
+    {
+      "is_active": true // boolean, show only active (true) or inactive (false) or all (undefined) statuses
+    }
+
 
 ### Add Asset 
 
@@ -1366,7 +1376,8 @@ PUT /assets/{id}        // id integer, is asset id to change
         "unique_bios: "b11", // string (max 100 chars),
         "name: "name11", // string (max 50 chars),
         "description: "d11", // string (max 250 chars),
-        "location_id: 0 // integer
+        "location_id: 0 // integer,
+        "status": 6 // integer, show only assets with status id=6
     }
 
 
