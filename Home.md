@@ -992,11 +992,49 @@ all parameters mandatory.
     GET /locations?name=Atlanta - get Locations with name Atlanta
     
     GET /locations?is_active=false - get inactive Locations
+
+    GET /locations?search=Office - search Locations by name
+
+    GET /locations?is_tree=true - get Locations with all Sub-Locations tree
     
 ### Get a Location
 
     GET /locations/{location_id}
+
+
+### Add new Location
+
+    POST /locations
+
+    {
+        "name": "Office", // string (max 255 chars), set name
+        "description": "my desc", // string (max 255 chars), set desc
+        "type_id": 11, // integer, set Location type with id=11 
+        "is_active": true, // boolean, set as active(true) or inactive(false)
+        "parent_location_id": 12, // integer, set root Location with id=12
+        "auditor_id": 2, // integer, set auditor user with id=2 
+        "audit_days": 6 // integer, set audit days
+    }
+
+### Update existing Location
+
+    PUT /locations/{location_id}
+
+    {
+        "location_id": 111, // integer, update Location with id=111 
+        "name": "Office", // string (max 255 chars), set name
+        "description": "my desc", // string (max 255 chars), set desc
+        "type_id": 11, // integer, set Location type with id=11 
+        "is_active": true, // boolean, set as active(true) or inactive(false)
+        "parent_location_id": 12, // integer, set root Location with id=12
+        "auditor_id": 2, // integer, set auditor user with id=2 
+        "audit_days": 6 // integer, set audit days
+    }
     
+### Get a Location Types
+
+    GET /location_types
+
 ## Invoices
 
 ### Get Invoices
