@@ -686,6 +686,23 @@ POST /posts
         "ticket": "h8s2f2"
         "note_text": "example"
     }
+
+### Post Tech Note to a Ticket
+POST /tickets/h8s2f2
+
+    {
+        "note": "my note",
+        "action": "note"
+    }
+
+
+### Post Workpad to a Ticket
+POST /tickets/h8s2f2
+
+    {
+        "note": "my content <h1>test</h1>",
+        "action": "workpad"
+    }
 	  
 ### Place a Ticket OnHold
 PUT /tickets/h8s2f2/
