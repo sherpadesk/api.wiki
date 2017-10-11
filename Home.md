@@ -1417,6 +1417,7 @@ GET /asset_statuses
 POST /assets
 
     {
+        "checkout_id" : 2 //integer see get Users section to get Id
         "is_bulk: false, // boolean
         "is_active: true, // boolean
         "is_force_dublicate: false, // boolean
@@ -1469,6 +1470,7 @@ PUT /assets/{id}        // id integer, is asset id to change
         "description: "d11", // string (max 250 chars),
         "location_id: 0 // integer,
         "status": 6 // integer, show only assets with status id=6
+        "entered_date": "2017-06-20T13:12:01.3600000" //string, Represent date in iso format 
     }
 
 
