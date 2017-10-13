@@ -1449,7 +1449,7 @@ PUT /assets/{id}        // id integer, is asset id to change
         "is_bulk: false, // boolean
         "is_active: true, // boolean
         "is_force_dublicate: true, // boolean
-        "user_id: 1, // integer
+        "checkout_id: 1, // integer
         "owner_id: 12, // integer
         "account_id: 13, // integer
         "serial_number: "11", // string (max 50 chars),
