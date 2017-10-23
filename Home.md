@@ -1472,7 +1472,7 @@ PUT /assets/{id}        // id integer, is asset id to change
         "name: "name11", // string (max 50 chars),
         "description: "d11", // string (max 250 chars),
         "location_id: 0 // integer,
-        "status": 6 // integer, show only assets with status id=6
+        "status_id": 6 // integer, show only assets with status id=6
         "entered_date": "2017-06-20T13:12:01.3600000" //string, Represent date in iso format 
     }
 
