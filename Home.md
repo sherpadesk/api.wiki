@@ -1711,7 +1711,8 @@ POST /freshbooks/time
         "notes": "example",
         "date": "2014-03-31",
         "time_id": 123,
-        "is_project_log": true
+        "is_project_log": true,
+        "non_working_hours": 2
     }
 
 ### Update FreshBooks Time Entry
@@ -1723,7 +1724,8 @@ PUT /freshbooks/time/{key}
         "fb_task_type_id": 2,
         "hours": 2,
         "notes": "example",
-        "date": "2014-03-31"
+        "date": "2014-03-31",
+        "non_working_hours": 2
     }
 
 ### Unlink FreshBooks Time Entry
