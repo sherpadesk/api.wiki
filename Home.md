@@ -1166,16 +1166,13 @@ end_date - filters time logs end from end_date
     type:
     * recent - {returns all recent time logs}
     * unlinked_fb - {returns all recent unlinked FreshBooks time logs}
-    * unlinked_fb_billable - {returns all recent unlinked FreshBooks and Billable time logs}
     * linked_fb - {returns all recent linked FreshBooks time logs}
     * invoiced - {returns all recent invoiced time Logs}
     * not_invoiced - {returns all recent not invoiced time Logs}
-    * not_invoiced_billable - {returns all recent not invoiced and Billable time Logs}
-    * not_invoiced_nonbillable - {returns all recent not invoiced and Non Billable time Logs}
     * unlinked_qb - {returns all recent unlinked QuickBooks time logs}
-    * unlinked_qb_billable - {returns all recent unlinked QuickBooks and Billable time logs}
     * linked_qb - {returns all recent linked QuickBooks time logs}
     * hidden_from_invoice - {returns all recent hidden from invoice time logs}
+    * do_no_invoice - {returns all recent marked as "No Invoice" time logs}
 
     project - {project id}
 
