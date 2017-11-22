@@ -875,7 +875,8 @@ POST /todos
         "notify": true,
         "time_hours": 4.5,
         "time_no_invoice": false,
-        "time_task_type_id": 4
+        "time_task_type_id": 4,
+        "time_non_working_hours": 2
     }
 
 ### Delete Todo
@@ -1224,14 +1225,14 @@ POST /time
         "note_text": "example",
         "task_type_id": 2,
         "hours": 2.5,
-        "is_billable": true,
         "date": "2014-03-31",
         "start_date": "2014-03-31 11:14:20:00",
         "stop_date": "2014-03-31 13:14:20:00",
-        "is_billable": true,
         "complete" : "20", //percent
         "remain_hours": 3,
-        "prepaid_pack_id": 4
+        "prepaid_pack_id": 4,
+        "no_invoice": false,
+        "non_working_hours": 2
     }
 
 ### Update Time a Ticket
@@ -1242,15 +1243,15 @@ PUT /time/{key}
         "note_text": "example",
         "task_type_id": 2,
         "hours": 2,
-        "is_billable": true,
         "date": "2014-03-31",
         "start_date": "2014-03-31 11:14:20:00",
         "stop_date": "2014-03-31 13:14:20:00",
         "tech_id": 27,
-        "is_billable": true,
         "complete" : "20", //percent
         "remain_hours": 3,
-        "prepaid_pack_id": 4
+        "prepaid_pack_id": 4,
+        "no_invoice": false,
+        "non_working_hours": 2
     }
 
 ### Update Time to Project or Account
@@ -1265,31 +1266,25 @@ PUT /time/{key}
         "note_text": "example",
         "task_type_id": 2,
         "hours": 2.5,
-        "is_billable": true,
         "date": "2014-03-31",
         "start_date": "2014-03-31 11:14:20:00",
         "stop_date": "2014-03-31 13:14:20:00",
-        "prepaid_pack_id": 4
+        "prepaid_pack_id": 4,
+        "no_invoice": false,
+        "non_working_hours": 2
     }
 
 ~~POST /project_time~~ (removed)
 
-### Time Entry as Billable / Non Billable
+### Time Entry as No Invoice
 
 PUT /time/{key}
 
     {
-    "is_billable" : true,
+    "no_invoice" : true,
     "is_project_log": true
     }
 
-~~PUT /time/billable/{key}~~ (deprecated, but still supported, will be removed next update)
-
-~~PUT /time/nonbillable/{key}~~ (deprecated, but still supported, will be removed next update)
-
-    {
-        "is_project_log": true
-    }
 ### Hide / Unhide Time Entry from Invoice 
 
 PUT /time/{key}
