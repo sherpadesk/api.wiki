@@ -874,7 +874,7 @@ POST /todos
         "due_date": "2015-03-31",
         "notify": true,
         "time_hours": 4.5,
-        "time_is_billable": true,
+        "time_no_invoice": false,
         "time_task_type_id": 4
     }
 
@@ -1202,15 +1202,15 @@ POST /time
         "note_text": "example",
         "task_type_id": 2,
         "hours": 2,
-        "is_billable": true,
         "date": "2014-03-31",
         "start_date": "2014-03-31 11:14:20:00",
         "stop_date": "2014-03-31 13:14:20:00",
         "tech_id": 27,
-        "is_billable": true,
+        "no_invoice": false,
         "complete" : "20", //percent
         "remain_hours": 3,
-        "prepaid_pack_id": 4
+        "prepaid_pack_id": 4,
+        "non_working_hours": 2
     }
 
 ### Input Time to Project or Account
