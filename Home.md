@@ -1048,7 +1048,18 @@ all parameters mandatory.
         "auditor_id": 2, // integer, set auditor user with id=2 
         "audit_days": 6 // integer, set audit days
     }
-    
+
+### Add new Location Audit
+
+    POST /location/audit
+
+    {
+        "is_completed": true, // boolean, set as completed(true) or not completed(false)
+        "location_id": 12, // integer, set for Location with id=12
+        "user_id": 2, // integer, set user with id=2 
+        "audit_id": 6 // integer, set audit id to set completed
+    }
+
 ### Get a Location Types
 
     GET /location_types
