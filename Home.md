@@ -537,7 +537,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     
     /tickets/1   {returns full ticket details for chosen ticket keys}
 
-   {
+    {
       "keys":{key},{key},{key} 
       "search":"Jon"
     }
