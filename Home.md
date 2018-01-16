@@ -529,8 +529,19 @@ e.g. user_userkey, tech_userkey, created_userkey
 
 ### Get Multiple Tickets
 
+#### GET:
+
     /tickets/{key},{key},{key}   {returns full ticket details for chosen ticket keys}
+
+#### POST:
     
+    /tickets/1   {returns full ticket details for chosen ticket keys}
+
+   {
+      "keys":{key},{key},{key} 
+      "search":"Jon"
+    }
+
     NOTE:
 
     Save both of the number of calls you are making to API as well as the time it takes to build the report you need to compile.
