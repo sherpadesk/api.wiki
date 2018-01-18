@@ -535,7 +535,7 @@ e.g. user_userkey, tech_userkey, created_userkey
 
 #### POST:
     
-    /tickets/1   {returns full ticket details for chosen ticket keys}
+    /tickets/keys   {returns full ticket details for chosen ticket keys}
 
     {
       "keys":"{key},{key},{key}"
