@@ -711,7 +711,7 @@ POST /tickets/h8s2f2
 POST /tickets/h8s2f2
 
     {
-        "note": "my content <h1>test</h1>",
+        "workpad": "my content <h1>test</h1>",
         "action": "workpad"
     }
 	  
