@@ -1558,7 +1558,8 @@ POST /expenses
         "vendor": "vendor name",
         "markup": 10,
         "date": "2014-03-31",
-        "is_technician_payment": true
+        "is_technician_payment": true,
+        "units": 2
     }
 
 ### Input Expense to Project or Account
@@ -1577,7 +1578,8 @@ POST /expenses
         "vendor": "vendor name",
         "markup": 10,
         "date": "2014-03-31",
-        "is_technician_payment": true
+        "is_technician_payment": true,
+        "units": 2
     }
 
 ### Update Expense a Ticket
@@ -1595,7 +1597,8 @@ POST /expenses
         "vendor": "vendor name",
         "markup": 10,
         "date": "2014-03-31",
-        "is_technician_payment": true
+        "is_technician_payment": true,
+        "units": 2
     }
 
 ### Update Expense to Project or Account
@@ -1615,7 +1618,8 @@ POST /expenses
         "vendor": "vendor name",
         "markup": 10,
         "date": "2014-03-31",
-        "is_technician_payment": true
+        "is_technician_payment": true,
+        "units": 2
     }
 
 ### Delete Expense
