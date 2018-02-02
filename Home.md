@@ -937,6 +937,8 @@ POST /todos/list
 
   GET /files/ticket=5fg67g  {return ticket files list}
 
+  GET /files/asset=1001 {return asset files list}
+
 ~~GET /files/{ticket_key}~~  (deprecated, but still supported, will be removed next update)
 
 ### Get a File
@@ -949,9 +951,11 @@ POST /todos/list
 
     POST /files
 
-    {"ticket" : ticket_key, 
-
-    "post_id" : "123" }    - (arbitrary) post id (from ticket post list) where files will be added (can be any post including initial post)
+    {
+        "asset" : 123, -- (arbitrary) asset id where files will be added
+        "ticket" : "ddg3jk", -- (arbitrary) ticket id where files will be added
+        "post_id" : "123" -- (arbitrary) post id (from ticket post list) where files will be added (can be any post including initial post)
+    }    
 
 NOTE: 
 
@@ -966,6 +970,15 @@ SAMPLE PAGE
     <div><input type="file" name="img" id="img" /> <button type="submit">Upload</button></div>
     </form>
     </html>
+
+### Delete File
+
+    DELETE /files/{file_id}  {delete file}
+
+    {
+        "asset" : 123, -- (arbitrary) asset id where files will be deleted
+        "ticket" : "ddg3jk", -- (arbitrary) ticket id where files will be deleted
+    }
 
 ## Users
 
