@@ -947,7 +947,7 @@ POST /todos/list
    
     parameter: is_link_only - return only info about file
 
-### Post file to ticket
+### Post file
 
     POST /files
 
