@@ -1441,6 +1441,8 @@ GET /asset_statuses
 
 ### Add Asset 
 
+NOTE: please use checkout_id to update as ANOTHER user - this user will be stored in log
+
 POST /assets
 
     {
@@ -1472,6 +1474,8 @@ POST /assets
 
 
 ### Update Asset 
+
+NOTE: please use checkout_id to update as ANOTHER user - this user will be stored in log
 
 PUT /assets/{id}        // id integer, is asset id to change
 
