@@ -690,13 +690,16 @@ POST /tickets/h8s2f2
         "note_text": "example",
         "action": "response"
     }
-  
-POST /posts
+
+### Post Log to a Ticket
+POST /tickets/h8s2f2
 
     {
-        "ticket": "h8s2f2"
-        "note_text": "example"
+        "note_text": "example", ( Log text )
+        "action": "log",
+        "note":  "Log Entry"  (optional log type, default is "Log Entry")
     }
+  
 
 ### Post Tech Note to a Ticket
 POST /tickets/h8s2f2
