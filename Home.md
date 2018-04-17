@@ -440,7 +440,8 @@ e.g. user_userkey, tech_userkey, created_userkey
 
     /accounts
     /classes    
-    /config  (need to retrieve current instance time_zone_offset, is_location_tracking etc)        
+    /config  (need to retrieve current instance time_zone_offset, is_location_tracking etc)    
+    /profile    
     /articles    (kb articles)
     /activity (last 25 activities in department)
     /projects
@@ -512,6 +513,12 @@ e.g. user_userkey, tech_userkey, created_userkey
 `is_techoradmin=true`
 `is_useworkdaystimer=true`
 `}`
+
+## Profile
+
+### Get Profile
+
+    GET /profile/12345   {returns a profile for user id = 12345}
     
 ## Tickets
 
