@@ -516,7 +516,11 @@ e.g. user_userkey, tech_userkey, created_userkey
 
 ## Profile
 
-### Get Profile
+### Get Your Profile
+
+    GET /profile  {returns a profile for user id = 12345}
+    
+### Get Profile of Other User (only for admins)
 
     GET /profile/12345   {returns a profile for user id = 12345}
     
