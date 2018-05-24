@@ -1405,7 +1405,11 @@ GET /assets
         "account_id": 1, // integer, show assets in account with id=1
         "location_id": 2, // integer, show assets in location with id=2 and all child locations
         "is_active": true // boolean, show only active (true) or inactive (false) or all (undefined) assets
-        "status": 6 // integer, show only assets with status id=6
+        "status": 6 // integer, show only assets with status id=6,
+        "category_id": 111, // integer, show assets with category_id=111 
+        "type_id": 112, // integer
+        "make_id": 113, // integer
+        "model_id": 114, // integer
     }
 
 ### Get Asset Categories
