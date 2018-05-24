@@ -1416,26 +1416,20 @@ GET /assets
 
 GET /asset_categories
 
-    {
-       "category_id: 111, // integer 
-    }
-
-
 ### Get Asset Types
 
 GET /asset_types
 
     {
-        "type_id: 112, // integer      
+       "category_id: 111, // integer 
     }
-
 
 ### Get Asset Makes
 
 GET /asset_makes
 
     {
-        "make_id: 113, // integer      
+        "type_id: 112, // integer      
     }
 
 
@@ -1444,7 +1438,7 @@ GET /asset_makes
 GET /asset_models
 
     {
-        "model_id: 114, // integer      
+        "make_id: 113, // integer      
     }
 
 
