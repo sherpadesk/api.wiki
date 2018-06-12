@@ -176,18 +176,20 @@ Example Request
 
 We use real test user data. So those scripts really work on production. 
 
+See more examples here:  https://documenter.getpostman.com/view/4454237/apisherpadeskcom-playground/RW8AooQg#7e0d598b-9b35-8b66-c850-81ae325bb5fd
+
 #### GET
 
      // Get ticket info in browser to check
-     //  http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
+     //  https://ncg1in-8d1rag:5nuauzj5pkfftlz3fmyksmyhat6j35kf@api.sherpadesk.com/tickets/111?format=json       
 
      $.ajax({
         type: 'GET',
         beforeSend: function (xhr) {
             xhr.setRequestHeader('Authorization', 
-                                 'Basic ' + btoa('441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu'));
+                                 'Basic ' + btoa('ncg1in-8d1rag:5nuauzj5pkfftlz3fmyksmyhat6j35kf'));
             },
-        url: 'http://api.sherpadesk.com' + '/tickets/bjna5t',
+        url: 'http://api.sherpadesk.com' + '/tickets/111',
         data: {}, 
         dataType: 'json',
         success: function (d) {
@@ -201,15 +203,15 @@ We use real test user data. So those scripts really work on production.
 #### POST
 
      // Get ticket info in browser to check
-     // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
+     // https://ncg1in-8d1rag:5nuauzj5pkfftlz3fmyksmyhat6j35kf@api.sherpadesk.com/tickets/111?format=json        
 
      $.ajax({
         type: 'POST',
         beforeSend: function (xhr) {
             xhr.setRequestHeader('Authorization', 
-                                 'Basic ' + btoa('441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu'));
+                                 'Basic ' + btoa('ncg1in-8d1rag:5nuauzj5pkfftlz3fmyksmyhat6j35kf'));
             },
-        url: 'http://api.sherpadesk.com' + '/tickets/bjna5t',
+        url: 'http://api.sherpadesk.com' + '/tickets/111',
         data: {"note_text" : "test post at " + new Date().toString() }, 
         dataType: 'json',
         success: function (d) {
@@ -223,15 +225,15 @@ We use real test user data. So those scripts really work on production.
 #### PUT
 
      // Get ticket info in browser to check
-     // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t        
+     // https://ncg1in-8d1rag:5nuauzj5pkfftlz3fmyksmyhat6j35kf@api.sherpadesk.com/tickets/111?format=json       
 
      $.ajax({
         type: 'PUT',
         beforeSend: function (xhr) {
             xhr.setRequestHeader('Authorization', 
-                                 'Basic ' + btoa('441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu'));
+                                 'Basic ' + btoa('ncg1in-8d1rag:5nuauzj5pkfftlz3fmyksmyhat6j35kf'));
             },
-        url: 'http://api.sherpadesk.com' + '/tickets/bjna5t',
+        url: 'http://api.sherpadesk.com' + '/tickets/111',
         data: {"note_text" : "status changed to CLOSED at " + new Date().toString(),
 				        "status" : "closed" }, 
         dataType: 'json',
@@ -246,13 +248,13 @@ We use real test user data. So those scripts really work on production.
 #### DELETE
 
      // First - Get List of Todos
-     // http://441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu@api.sherpadesk.com/tickets/bjna5t/todos
+     // https://ncg1in-8d1rag:5nuauzj5pkfftlz3fmyksmyhat6j35kf@api.sherpadesk.com/tickets/111/todos
 
      $.ajax({
         type: 'DELETE',
         beforeSend: function (xhr) {
             xhr.setRequestHeader('Authorization', 
-                                 'Basic ' + btoa('441n5v-xa006j:zse3bjck6cmsfiwb3x5abz7b6dnoojmu'));
+                                 'Basic ' + btoa('ncg1in-8d1rag:5nuauzj5pkfftlz3fmyksmyhat6j35kf'));
             },
         url: 'http://api.sherpadesk.com' + '/todos/baae8841c60f4b3dbffa33053c90aced',
         data: {}, 
@@ -265,6 +267,22 @@ We use real test user data. So those scripts really work on production.
         }
      });  
 
+### VB script GET Examples
+
+We use real test user data. So those scripts really work on production. 
+
+    Public Function httpGET() As String
+    Dim oHttp As Object
+    Set oHttp = CreateObject("Microsoft.XMLHTTP")
+    Call oHttp.Open("GET", "https://api.sherpadesk.com/time?limit=25&format=json", False)
+        oHttp.SetRequestHeader "Content-Type", "application/json"
+        oHttp.SetRequestHeader "Accept", "application/json"
+        ' need to base64 encode your auth data "ncg1in-8d1rag:5nuauzj5pkfftlz3fmyksmyhat6j35kf" you can use this site https://www.base64encode.org
+        oHttp.SetRequestHeader "Authorization", "Basic bmNnMWluLThkMXJhZzo1bnVhdXpqNXBrZmZ0bHozZm15a3NteWhhdDZqMzVrZg=="
+    Call oHttp.Send("")
+    httpGET = oHttp.ResponseText
+    Set oHttp = Nothing
+    End Function
 
 ### C# Examples
 
