@@ -2,6 +2,10 @@
 
 https://groups.google.com/forum/#!forum/sherpadesk-api
 
+**API Playground**
+
+https://documenter.getpostman.com/view/4454237/apisherpadeskcom-playground/RW8AooQg#7e0d598b-9b35-8b66-c850-81ae325bb5fd
+
 **Service URL Endpoint**
 
     https://api.sherpadesk.com/
@@ -165,7 +169,7 @@ Example Request
 
     https://{org_key}-{instance_key}:{api_token}@api.sherpadesk.com/tickets?status=closed&priority=3
 
-    https://2f2h32-2fhwe3:237fh2ifh2i37fh2i3hi2i3rhi273h@api.sherpadesk.com/tickets?status=closed
+    see examples here:  https://documenter.getpostman.com/view/4454237/apisherpadeskcom-playground/RW8AooQg#7e0d598b-9b35-8b66-c850-81ae325bb5fd
 
 
 ### JQUERY Examples
