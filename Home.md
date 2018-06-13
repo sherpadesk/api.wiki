@@ -284,6 +284,26 @@ We use real test user data. So those scripts really work on production.
     Set oHttp = Nothing
     End Function
 
+###  PowerShell Examples
+
+I found some info: https://pallabpain.wordpress.com/2016/09/14/rest-api-call-with-basic-authentication-in-powershell/
+
+you need to encode your creds to base64 first
+
+example:
+
+    Invoke-WebRequest -Uri https://api.sherpadesk.com/tickets  -Method Get -Header @{Authorization = "cHhvcTUteWljNHNlOmtuZHNma2pzZGhma2pzaGRrZmhrc2hkZnM="} -UseBasicParsing
+
+where cHhvcTUteWljNHNlOmtuZHNma2pzZGhma2pzaGRrZmhrc2hkZnM= 
+is encoded string of "pxoq5-yic4se:kndsfkjsdhfkjshdkfhkshdfs" 
+
+you need your string with correct token.
+
+I personally use this site to encode
+
+https://www.base64encode.org/
+
+
 ### C# Examples
 
 We use real test user data. So those scripts really work on production. 
