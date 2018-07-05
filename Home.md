@@ -1451,7 +1451,8 @@ GET /assets
         "category_id": 111, // integer, show assets with category_id=111 
         "type_id": 112, // integer
         "make_id": 113, // integer
-        "model_id": 114, // integer
+        "model_id": 114, // integer,
+        "is_with_custom_fields": false// boolean, show custom_fields (true) or no (false) or all assets 
     }
 
 ### Get Asset Categories
@@ -1492,6 +1493,15 @@ GET /asset_statuses
       "is_active": true // boolean, show only active (true) or inactive (false) or all (undefined) statuses
     }
 
+
+### Get Asset Custom Fields
+
+GET /customfields
+
+    {
+      "asset_type_id": 3, // integer, show Custom Fields for this type
+      "asset_id": 345, // integer, optional, show Custom field Values for Asset
+    }
 
 ### Add Asset 
 
