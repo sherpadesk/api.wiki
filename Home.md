@@ -508,6 +508,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /travel_logs
     /payments
     /assets
+    /customfields
 
 ## Config
 
@@ -1932,6 +1933,41 @@ POST /freshbooks
         "fb_task_type_id": 4,
         "category_id": "17206C73-DC07-46BE-8FA9-42A0E4CDC11A",
         "fb_category_id": 2
+    }
+
+## Custom Fields
+
+### Get Ticket Custom Fields
+
+GET /customfields
+
+    {
+      "class_id": 3 // integer, show Custom Fields for this class
+    }
+
+### Get one Custom Field
+
+GET /customfields
+
+    {
+      "custom_id": 345, // integer, show Custom field
+    }
+
+### Get Asset Custom Fields
+
+GET /customfields
+
+    {
+      "asset_type_id": 3, // integer, show Custom Fields for this type
+      "asset_id": 345, // integer, optional, show Custom field Values for Asset
+    }
+
+### Update Ticket Custom Fields
+POST /customfields
+
+    {
+        "ticket_key": "ert34f",
+        "custom_xml": "<root><field id="1"><caption>Have You Rebooted?</caption><value>Yes</value></field></root>",
     }
 
 ## Links
