@@ -1646,8 +1646,7 @@ POST /expenses
         "markup": 10,
         "date": "2014-03-31",
         "is_technician_payment": true,
-        "units": 2,
-        "contract_id": 23
+        "units": 2
     }
 
 ### Input Expense to Project or Account
@@ -1667,8 +1666,7 @@ POST /expenses
         "markup": 10,
         "date": "2014-03-31",
         "is_technician_payment": true,
-        "units": 2,
-        "contract_id": 23
+        "units": 2
     }
 
 ### Update Expense a Ticket
