@@ -509,6 +509,8 @@ e.g. user_userkey, tech_userkey, created_userkey
     /payments
     /assets
     /customfields
+    /prepaid_packs
+    /contracts
 
 ## Config
 
@@ -1722,10 +1724,31 @@ POST /expenses
 
 ## PrePaid Packs
 
+### Get PrePaid Packs
 
-### Get an PrePaid Packs
+    GET /prepaid_packs
+    {
+        "contract_id": 123, // optional get for contract with id=123 (default is local account)
+        "date": "2014-03-31"
+    }
 
-    GET /prepaid_packs/{id} where {id} can be a number(3)
+### Get an PrePaid Pack
+
+    GET /prepaid_packs/{prepaid_pack_id}
+
+## Contracts
+
+### Get Contracts
+
+    GET /contracts
+    {
+        "account_id": 123, // optional get for account with id=123 (default is local account)
+        "date": "2014-03-31"
+    }
+
+### Get an Contract
+
+    GET /contracts/{contract_id}
 
 ## FreshBooks
 
