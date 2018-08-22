@@ -1648,7 +1648,8 @@ POST /expenses
         "markup": 10,
         "date": "2014-03-31",
         "is_technician_payment": true,
-        "units": 2
+        "units": 2,
+        "contract_id": 24
     }
 
 ### Input Expense to Project or Account
