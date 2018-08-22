@@ -1155,7 +1155,7 @@ all parameters mandatory.
 
     GET /invoices?account=123 - get invoices of account_id =  123 
     
-    GET /invoices?project=123 - get invoices of project_id =  123
+    GET /invoices?contract_id=123 - get invoices of contract_id =  123
 
     GET /invoices?start_date=2013-10-07&end_date=2013-11-07 - get invoices with date range from 2013-10-07 to 2013-11-07 (by default 30 days ago)
 
