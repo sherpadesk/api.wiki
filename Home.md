@@ -1219,6 +1219,8 @@ Available parameters to exclude:
 
     GET /task_types?tech=456  - get technician task types
 
+    GET /task_types?contract=123 - get contract 123 task types
+
 ### Get single Task Type
 
     GET /task_types/{key}  
