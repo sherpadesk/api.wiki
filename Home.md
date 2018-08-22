@@ -1169,7 +1169,7 @@ all parameters mandatory.
 
 ### Create new invoice
 
-    POST /invoices?status=unbilled&project=0&account=6&start_date=2013-10-07&end_date=2013-11-07
+    POST /invoices?status=unbilled&contract_id=123&account=6&start_date=2013-10-07&end_date=2013-11-07
 
 **!Important: start_date and end_date can be correctly seen from list of call GET /invoices?status=unbilled**
 
