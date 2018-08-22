@@ -1413,7 +1413,8 @@ POST /travel_logs
         "rate": "2.5",
         "date": "2014-03-31",
         "note": "my travel",
-        "is_technician_payment": true
+        "is_technician_payment": true,
+        "contract_id": 4
     }
 
 ### Add Travel Log to Account
@@ -1428,7 +1429,8 @@ POST /travel_logs
         "rate": "2.5",
         "date": "2014-03-31",
         "note": "my travel",
-        "is_technician_payment": true
+        "is_technician_payment": true,
+        "contract_id": 4
     }
 
 ### Hide / Unhide Travel Log from Invoice
