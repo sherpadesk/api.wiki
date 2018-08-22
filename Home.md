@@ -1304,7 +1304,8 @@ POST /time
         "complete" : "20", //percent
         "remain_hours": 3,
         "prepaid_pack_id": 4,
-        "non_working_hours": 2
+        "non_working_hours": 2,
+        "contract_id": 4
     }
 
 ### Input Time to Project or Account
@@ -1325,7 +1326,8 @@ POST /time
         "remain_hours": 3,
         "prepaid_pack_id": 4,
         "no_invoice": false,
-        "non_working_hours": 2
+        "non_working_hours": 2,
+        "contract_id": 4
     }
 
 ### Update Time a Ticket
@@ -1344,7 +1346,8 @@ PUT /time/{key}
         "remain_hours": 3,
         "prepaid_pack_id": 4,
         "no_invoice": false,
-        "non_working_hours": 2
+        "non_working_hours": 2,
+        "contract_id": 4
     }
 
 ### Update Time to Project or Account
@@ -1364,7 +1367,8 @@ PUT /time/{key}
         "stop_date": "2014-03-31 13:14:20:00",
         "prepaid_pack_id": 4,
         "no_invoice": false,
-        "non_working_hours": 2
+        "non_working_hours": 2,
+        "contract_id": 4
     }
 
 ~~POST /project_time~~ (removed)
