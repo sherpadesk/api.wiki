@@ -650,7 +650,7 @@ You allowed to filter by:
     /tickets?status=waiting         {shows all waiting tickets}
 
 
-post waiting ticket:
+#### Post waiting ticket:
 
 POST /tickets/h8s2f2
 
@@ -745,6 +745,15 @@ POST /tickets/h8s2f2
     {
         "note_text": "example",
         "action": "response"
+    }
+
+### Change Subject and Next step on Ticket
+POST /tickets/{key}
+
+    {
+        "action": "subject",
+        "subject": "New subject",
+        "next_step": "next step",
     }
 
 ### Post Log to a Ticket
