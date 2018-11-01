@@ -511,6 +511,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /customfields
     /prepaid_packs
     /contracts
+    /tax_rates
 
 ## Config
 
