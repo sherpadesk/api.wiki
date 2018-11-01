@@ -2022,6 +2022,13 @@ POST /customfields
         "custom_xml": "<root><field id="1"><caption>Have You Rebooted?</caption><value>Yes</value></field></root>",
     }
 
+## Tax Rates
+
+### Get an Tax Rate
+
+    GET /tax_rates/{tax_rate_id}
+
+
 ## Links
 
 RESTful API Server – Doing it the right way (Part 1) (http://blog.mugunthkumar.com/articles/restful-api-server-doing-it-the-right-way-part-1/)
