@@ -35,7 +35,7 @@ https://documenter.getpostman.com/view/4454237/apisherpadeskcom-playground/RW8Ao
 Pass your email address and password to retrieve your api token.  This is the same api token you can view in the web app by navigating to "Your Profile."
 
     GET https://api.sherpadesk.com/login 
-    Base64Encode: email:password
+    Base64Encode: username:password
     
     headers :
     Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
