@@ -958,7 +958,8 @@ POST /todos
         "time_hours": 4.5,
         "time_no_invoice": false,
         "time_task_type_id": 4,
-        "time_non_working_hours": 2
+        "time_non_working_hours": 2,
+        "time_is_taxable": true
     }
 
 ### Delete Todo
