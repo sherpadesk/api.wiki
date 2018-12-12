@@ -1674,7 +1674,8 @@ POST /expenses
         "date": "2014-03-31",
         "is_technician_payment": true,
         "units": 2,
-        "contract_id": 24
+        "contract_id": 24,
+        "is_taxable": true
     }
 
 ### Input Expense to Project or Account
@@ -1695,7 +1696,8 @@ POST /expenses
         "markup_value": 5.2, // money
         "date": "2014-03-31",
         "is_technician_payment": true,
-        "units": 2
+        "units": 2,
+        "is_taxable": true
     }
 
 ### Update Expense a Ticket
@@ -1715,7 +1717,8 @@ POST /expenses
         "markup_value": 5.2, // money
         "date": "2014-03-31",
         "is_technician_payment": true,
-        "units": 2
+        "units": 2,
+        "is_taxable": true
     }
 
 ### Update Expense to Project or Account
@@ -1737,7 +1740,8 @@ POST /expenses
         "markup_value": 5.2, // money
         "date": "2014-03-31",
         "is_technician_payment": true,
-        "units": 2
+        "units": 2,
+        "is_taxable": true
     }
 
 ### Delete Expense
