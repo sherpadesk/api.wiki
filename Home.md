@@ -1318,6 +1318,7 @@ POST /time
         "prepaid_pack_id": 4,
         "non_working_hours": 2,
         "contract_id": 4,
+        "is_taxable": true,
         "is_local_time" true // handle start_date and stop_date as local time
     }
 
@@ -1341,6 +1342,7 @@ POST /time
         "no_invoice": false,
         "non_working_hours": 2,
         "contract_id": 4,
+        "is_taxable": true,
         "is_local_time" true // handle start_date and stop_date as local time
     }
 
@@ -1362,6 +1364,7 @@ PUT /time/{key}
         "no_invoice": false,
         "non_working_hours": 2,
         "contract_id": 4,
+        "is_taxable": true,
         "is_local_time" true // handle start_date and stop_date as local time
     }
 
@@ -1384,6 +1387,7 @@ PUT /time/{key}
         "no_invoice": false,
         "non_working_hours": 2,
         "contract_id": 4,
+        "is_taxable": true,
         "is_local_time" true // handle start_date and stop_date as local time
     }
 
