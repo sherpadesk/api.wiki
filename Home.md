@@ -1066,7 +1066,7 @@ SAMPLE PAGE
     
     GET /users?id=1225  {return user with ID=1225}
 
-    filter parameters:
+filter parameters:
 
 * role - user role ("admin", "contractor", "tech",  "user","superuser", "queue", "notuser", "notuserorcontractor")
 
@@ -1088,7 +1088,7 @@ SAMPLE PAGE
 
     POST /users   
     
-    parameters:
+parameters:
     
 * lastname
 
