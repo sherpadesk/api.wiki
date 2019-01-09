@@ -18,7 +18,7 @@ https://documenter.getpostman.com/view/4454237/apisherpadeskcom-playground/RW8Ao
     Single Object
     GET https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}/{ID}?filter=Param=x
 
-    **Important** Filters applied only on current data page. Please use search parameters to get correct results.
+    **Important** Filters or Magic query applied only on current data page. Please use search parameters to get correct results.
 
 **API Calls Meta Data**
 
