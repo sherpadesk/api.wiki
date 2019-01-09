@@ -1085,6 +1085,18 @@ SAMPLE PAGE
 
 all parameters mandatory.  
 
+### Get a List of Technicians
+
+    GET /technicians  {return technicians list}
+
+    GET /technicians?firstname=Jon&lastname=Vickers&email=jon.vickers@micajah.com  {returns technician with Firstname=Jon and Lastname=Vickers and Email=jon.vickers@micajah.com }
+
+    GET /technicians?search=Jon  {returns technicians with any Firstname=*Jon* or Lastname=*Jon* or Email=*jon* }
+    
+    GET /technicians?id=1225  {return technicians with ID=1225}
+
+    GET /technicians?is_with_statistics {return technicians with statistics of open/closed/onhold tickets}
+
 ## Projects
 
 ### Get Projects
