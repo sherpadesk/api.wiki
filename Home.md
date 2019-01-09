@@ -1066,6 +1066,24 @@ SAMPLE PAGE
     
     GET /users?id=1225  {return user with ID=1225}
 
+    filter parameters:
+
+* role - user role ("admin", "contractor", "tech",  "user","superuser", "queue", "notuser", "notuserorcontractor")
+
+* search - returns user with any Firstname=*Jon* or Lastname=*Jon* or Email=*jon* 
+    
+* lastname
+
+* firstname
+
+* email
+
+* account (int) - user account
+
+* location (int) - user location   
+
+* is_active (bool)  - active(true) or inactive (false) 
+
 ### Add new (invite) User
 
     POST /users   
