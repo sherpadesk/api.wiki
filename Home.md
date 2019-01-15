@@ -288,6 +288,8 @@ We use real test user data. So those scripts really work on production.
 
 ###  PowerShell Examples
 
+#### PowerShell implementation https://github.com/ThePoShWolf/PSSherpaDesk (creadits to Anthony Howell | Howell IT (anthony@howell-it.com))
+
 I found some info: https://pallabpain.wordpress.com/2016/09/14/rest-api-call-with-basic-authentication-in-powershell/
 
 you need to encode your creds to base64 first
