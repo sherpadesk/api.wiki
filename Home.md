@@ -1866,7 +1866,8 @@ POST /freshbooks/projects
         "project_id": 123,
         "fb_client_id": 12,
         "fb_staff_id": 2,
-        "account_id": 123
+        "account_id": 123,
+        "fb_identity_id": 3
     }
 
 ### Unlink FreshBooks Project
