@@ -1857,7 +1857,7 @@ DELETE /freshbooks/clients/{key}
 
 ### Get FreshBooks Projects
 
-    GET /freshbooks/projects/?client=123&staff=321
+    GET /freshbooks/projects/?client=123&staff=321&identity=213
 
 ### Create FreshBooks Project from SherpaDesk Project
 POST /freshbooks/projects
