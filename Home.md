@@ -749,7 +749,8 @@ POST /tickets/h8s2f2
 
     {
         "note_text": "example",
-        "action": "response"
+        "action": "response",
+        "user_id": "111"
     }
 
 ### Change Subject and Next step on Ticket
@@ -875,7 +876,26 @@ PUT /tickets/{key}
 
     {
         "tech_id": "111, 112, 113" //attach techs with ids "111, 112, 113" as Alt_Tech
-    }    
+    }   
+
+## Posts
+
+### Get Posts
+
+    GET /posts
+
+### Post Response to a Ticket
+
+POST /posts
+
+    {
+        "ticket": "h8s2f2",
+        "note_text": "example",
+        "is_waiting_on_response": "true",
+        "files":  multipart/form-data,
+        "user_id": "111"
+    }
+
 
 ## Classes
 
