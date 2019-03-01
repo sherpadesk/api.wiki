@@ -882,7 +882,7 @@ PUT /tickets/{key}
 
 ### Get Posts
 
-    GET /posts
+    GET /posts?ticket=h8s2f2
 
 ### Post Response to a Ticket
 
