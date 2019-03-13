@@ -706,7 +706,7 @@ deprecated, but still supported statuses:
 
 ~~"total"~~
 
-### Create a Ticket
+### Create Ticket
 
 POST /tickets
 
@@ -718,7 +718,8 @@ POST /tickets
         "account_id" : 654321,
         "location_id" : 0,
         "user_id" : 67890,
-        "tech_id" : 12345
+        "tech_id" : 12345,
+        "attach_assets" : "123, 345" // attach existing Assets ids during ticket creation
     }
 
 ### Get a Ticket
@@ -1592,6 +1593,8 @@ GET /customfields
 ### Add Asset 
 
 NOTE: please use checkout_id to update as ANOTHER user - this user will be stored in log
+
+NOTE 2: You can attach existing Assets during ticket creation, see Create Ticket section
 
 POST /assets
 
