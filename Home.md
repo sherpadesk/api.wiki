@@ -1126,6 +1126,16 @@ parameters:
 
 all parameters mandatory.  
 
+### Update existing User (**only for ADMINS!**)
+
+    PUT /users   
+    
+    {
+        "account": 111, // integer, move user to Account with id=111 
+        "location": 11, // integer, set Primary Location with id=11, set 0 to clear Primary location
+    }
+     
+
 ### Get a List of Technicians
 
     GET /technicians  {return technicians list}
