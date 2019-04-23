@@ -1385,7 +1385,8 @@ POST /time
         "non_working_hours": 2,
         "contract_id": 4,
         "is_taxable": true,
-        "is_local_time" true // handle start_date and stop_date as local time
+        "is_local_time" true, // handle start_date and stop_date as local time
+        "note_internal": "example"
     }
 
 ### Input Time to Project or Account
@@ -1409,7 +1410,8 @@ POST /time
         "non_working_hours": 2,
         "contract_id": 4,
         "is_taxable": true,
-        "is_local_time" true // handle start_date and stop_date as local time
+        "is_local_time" true, // handle start_date and stop_date as local time
+        "note_internal": "example"
     }
 
 ### Update Time a Ticket
@@ -1431,7 +1433,8 @@ PUT /time/{key}
         "non_working_hours": 2,
         "contract_id": 4,
         "is_taxable": true,
-        "is_local_time" true // handle start_date and stop_date as local time
+        "is_local_time" true, // handle start_date and stop_date as local time
+        "note_internal": "example"
     }
 
 ### Update Time to Project or Account
@@ -1454,7 +1457,8 @@ PUT /time/{key}
         "non_working_hours": 2,
         "contract_id": 4,
         "is_taxable": true,
-        "is_local_time" true // handle start_date and stop_date as local time
+        "is_local_time" true, // handle start_date and stop_date as local time
+        "note_internal": "example"
     }
 
 ~~POST /project_time~~ (removed)
