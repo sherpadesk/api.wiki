@@ -1136,7 +1136,7 @@ all parameters mandatory.
     }
      
 
-### Get a List of Technicians
+### Get a List of Technicians (with CheckIn/Out status)
 
     GET /technicians  {return technicians list}
 
