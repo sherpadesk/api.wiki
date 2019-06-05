@@ -1859,6 +1859,10 @@ POST /expenses
 
     GET /contracts/{contract_id}
 
+### Get an Contract Expense
+
+    GET /contracts/expenses/{contract_expense_id}
+
 ## FreshBooks
 
 ### Get FreshBooks Clients
