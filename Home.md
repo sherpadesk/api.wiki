@@ -382,8 +382,16 @@ Use the query string “page=1″.
     
     /tickets/?page=1&limit=50
 
-We introduce Content-Range header which shows current array of items returned and total count. 
-You can use it for navigation:
+We introduce **Content-Range** header which shows current array of items returned and total count. 
+You can use it for navigation. It contains {start_index(start at 0)} - {end_index} / { total_count}
+
+Examples:
+
+    items 1-1/0 { means returned no records, cause  total_count = 0 }
+
+    items 0-9/100 { means returned 10 records (from 0 to 9) with total_count = 100 }
+
+    items 10-99/100 { means returned all last records, cause total_count = 100 and end_index is 99 }
 
 ![Content-Range Header](https://static.md/005df56cac5847354671ba924c52af36.png) 
 
