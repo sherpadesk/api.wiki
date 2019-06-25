@@ -357,9 +357,6 @@ a JSONP Response with CallBack
 
     HelloWorld({"symbol" : "IBM", "price" : 91.42})
    
-## Request Limits
-API requests are limited to 600 requests per hour.   Currently this limit is not being enforced.  Be aware in the future it could be enforced.
-
 ## Pseudo Unique Values | Key
 Pseudo Unique Keys are used on some objects and resources in place of integer or guid values.  Pseudo Unique values are 6 character strings consisting of random alpha numeric values 0-9 and lower case letters a-z (excluding “o”).  e.g. **jkl2dz** , **23jrea** or ticket number There are 35 character combinations.
 
@@ -370,7 +367,7 @@ Pseudo Unique Keys are used on some objects and resources in place of integer or
 
 ## Limits and Pages
 
-**Recently we had some api clients requesting large numbers of records frequently and it was effecting the entire system performance.**
+**Recently we had some api clients requesting large numbers of records frequently and it was effecting the entire system performance. So API requests are limited to 600 requests per hour.**
 
 API requests which return multiple objects are limited to 25 records per page 
 (**maximum limit is 250 records per page**).  
