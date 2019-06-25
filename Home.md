@@ -368,12 +368,24 @@ Pseudo Unique Keys are used on some objects and resources in place of integer or
     }
 
 
-## Pages
-API requests which return multiple objects are limited to 25 records per page (**maximum limit is 100 records per page**).  Page numbers start at 0.   If your results contain 25 objects you should inspect the next page for additional objects.  Use the query string “page=1″.
+## Limits and Pages
+
+**Recently we had some api clients requesting large numbers of records frequently and it was effecting the entire system performance.**
+
+API requests which return multiple objects are limited to 25 records per page 
+(**maximum limit is 250 records per page**).  
+Page numbers start at 0.   
+If your results contain 25 objects you should inspect the next page for additional objects.  
+Use the query string “page=1″.
 
     /tickets/?page=1     {default returns up to 25 records}
     
     /tickets/?page=1&limit=50
+
+We introduce Content-Range header which shows current array of items returned and total count. 
+You can use it for navigation:
+
+![Content-Range Header](https://static.md/005df56cac5847354671ba924c52af36.png) 
 
 ## Sorting
 API requests usually return objects sorted by Date in Descending order. You can choose other options. Use the query string parameters “sort_by=key″ and "sort_order=asc" or "sort_order=desc".
