@@ -385,6 +385,8 @@ Use the query string “page=1″.
 We introduce **Content-Range** header which shows current array of items returned and total count. 
 You can use it for navigation. It contains {start_index(start at 0)} - {end_index} / { total_count}
 
+**Important: If end_index is reached total_count-1 items, it means you got all records and paging finished.**
+
 Examples:
 
     items 1-1/0 { means returned no records, cause  total_count = 0 }
