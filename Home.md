@@ -394,6 +394,14 @@ Examples:
 
 ![Content-Range Header](https://static.md/005df56cac5847354671ba924c52af36.png) 
 
+## Bulk data operations and Database backups
+
+We introduce new Beta feature to get any amount of data from API.
+You can export any number of records in CSV format.
+Just add **?format=CSV** and you can use any limits  (even &limit=**100000**)
+
+This feature is open for testing now.
+
 ## Sorting
 API requests usually return objects sorted by Date in Descending order. You can choose other options. Use the query string parameters “sort_by=key″ and "sort_order=asc" or "sort_order=desc".
 You can use any existing parameter name, like "name", "date", "number". 
