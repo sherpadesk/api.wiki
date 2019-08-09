@@ -167,7 +167,9 @@ Special Actions like Merging a Ticket or Sending an Invoice to a customer.
 ### All Other Follow-Up Requests
 Use HTTP Basic Authentication in the format = org_key-instance_key:api_token
 
-Authorization header should be encoded in Base64Encode: Authorization: Basic QWxhZGRpsjkgdkfjghdkjfdkfsdjbjpvcGVuIHNlc2FtZQ==
+Authorization header should be encoded in Base64Encode: 
+
+    Authorization: Basic QWxhZGRpsjkgdkfjghdkjfdkfsdjbjpvcGVuIHNlc2FtZQ==
 
 In browser Request
 
