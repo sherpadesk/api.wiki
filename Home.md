@@ -1111,9 +1111,14 @@ SAMPLE PAGE
 
     <html>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <form action="https://api.sherpadesk.com/files/m4hqne" method="POST" enctype="multipart/form-data">
+    <form action="https://api.sherpadesk.com/files" method="POST" enctype="multipart/form-data">
     <label><b>Upload Image</b></label>
-    <div><input type="file" name="img" id="img" /> <button type="submit">Upload</button></div>
+    <div><input type="file" name="img" id="img" /> 
+    <input name="ticket" value="m4hqne" />
+    <input name="account"/>
+    <input name="post_id"/>
+    <input name="is_tech_only"/>
+    <button type="submit">Upload</button></div>
     </form>
     </html>
 
