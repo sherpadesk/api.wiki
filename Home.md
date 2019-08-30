@@ -1185,6 +1185,8 @@ all parameters mandatory.
     PUT /users   
     
     {
+        "id": "20", // id of user to update
+        "email" : "mymail@com", // email of user to update
         "account": 111, // integer, move user to Account with id=111 
         "location": 11, // integer, set Primary Location with id=11, set 0 to clear Primary location
     }
