@@ -2011,7 +2011,6 @@ POST /freshbooks/time
         "notes": "example",
         "date": "2014-03-31",
         "time_id": 123,
-        "is_project_log": true,
         "non_working_hours": 2,
         "fb_client_id": 321
     }
@@ -2034,16 +2033,11 @@ PUT /freshbooks/time/{key}
 DELETE /freshbooks/time{key}
 
     {
-        "is_unlink": true,
-        "is_project_log": true
+        "is_unlink": true
     }
 
 ### Delete FreshBooks Time Entry
 DELETE /freshbooks/time/{key}
-
-    {
-        "is_project_log": true
-    }
 
 ### Input FreshBooks Expense
 POST /freshbooks/expense
