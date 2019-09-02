@@ -1538,10 +1538,6 @@ PUT /time/{key}
 ### Delete Time
 DELETE /time/{key}
 
-    {
-        "is_project_log": true
-    }
-
 
 ## Travel Logs
 
