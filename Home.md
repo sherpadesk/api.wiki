@@ -1524,8 +1524,7 @@ PUT /time/{key}
 PUT /time/{key}
 
     {
-    "no_invoice" : true,
-    "is_project_log": true
+    "no_invoice" : true
     }
 
 ### Hide / Unhide Time Entry from Invoice 
@@ -1533,8 +1532,7 @@ PUT /time/{key}
 PUT /time/{key}
 
     {
-    "hidden_from_invoice" : true,
-    "is_project_log": true
+    "hidden_from_invoice" : true
     }
 
 ### Delete Time
