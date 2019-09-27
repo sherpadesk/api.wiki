@@ -406,6 +406,12 @@ Just add **?format=csv** and you can use any limits  (even &limit=**100000**)
 
 This feature is open for testing now.
 
+To follow 302 redirect please use:
+
+    $ curl -L [url]
+
+Running this command will automatically handle any 3XX redirects and will retrieve whatever data is returned by the resulting URL. ([https://stackabuse.com/follow-redirects-in-curl/](https://stackabuse.com/follow-redirects-in-curl/))
+
 ## Sorting
 API requests usually return objects sorted by Date in Descending order. You can choose other options. Use the query string parameters “sort_by=key″ and "sort_order=asc" or "sort_order=desc".
 You can use any existing parameter name, like "name", "date", "number". 
