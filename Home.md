@@ -971,11 +971,32 @@ POST /posts
 
 ### Get a List of Accounts
 
-    GET /accounts  {return list of accounts}
+GET /accounts  {return list of accounts}
+
+    {
+        "user" : 1,
+        "is_with_statistics" : false,
+        "is_open_tickets" : false,
+        "is_locations_info" : false,
+        "is_watch_info" : false,
+        "is_active" : false,
+    }
 
 ### Get an Account
 
-    GET /accounts/{account_id}  {return account info, including contact info, logo, list of files, locations, users, projects, assets, statistic (ticket counts, expenses, etc), custom fields)
+GET /accounts/{account_id}  {return account info, including contact info, logo, list of files, locations, users, projects, assets, statistic (ticket counts, expenses, etc), custom fields)
+
+    {
+        "account_id" : 1,
+        "is_with_statistics" : false,
+        "note" : "Note",
+        "is_assets_info" : false,
+        "is_locations_info" : false,
+        "is_files_info" : false,
+        "is_projects_info" : false,
+        "is_users_info" : false,
+    }
+
 
 Example of account statistics info:
 
@@ -1191,10 +1212,10 @@ all parameters mandatory.
     PUT /users   
     
     {
-        "id": "20", // id of user to update
+        "id" : "20", // id of user to update
         "email" : "mymail@com", // email of user to update
-        "account": 111, // integer, move user to Account with id=111 
-        "location": 11, // integer, set Primary Location with id=11, set 0 to clear Primary location
+        "account" : 111, // integer, move user to Account with id=111 
+        "location" : 11, // integer, set Primary Location with id=11, set 0 to clear Primary location
     }
      
 
