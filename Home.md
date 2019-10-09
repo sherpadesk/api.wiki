@@ -1258,7 +1258,13 @@ all parameters mandatory.
     GET /locations?search=Office - search Locations by name
 
     GET /locations?is_tree=true - get Locations with all Sub-Locations tree
-    
+
+### Get Bulk Locations
+
+    GET /locations?is_plain=true - get Locations for Account with all Sub-Locations
+
+Note: Please use paging (page and limit)
+
 ### Get a Location
 
     GET /locations/{location_id}
