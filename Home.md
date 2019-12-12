@@ -412,6 +412,16 @@ To follow 302 redirect please use:
 
 Running this command will automatically handle any 3XX redirects and will retrieve whatever data is returned by the resulting URL. ([https://stackabuse.com/follow-redirects-in-curl/](https://stackabuse.com/follow-redirects-in-curl/))
 
+## Cache Response
+
+We cache large responses to protect our system and supply results for same repeated requests.
+
+Large requests (>100 items) cached for longer time (1-2 hours), small requests (less than 100 items) cached for small time (1-10 minutes).
+
+In case you need to get fresh copy of data, you can add clear cache parameter (c=1):
+
+    /tickets?c=1
+
 ## Sorting
 API requests usually return objects sorted by Date in Descending order. You can choose other options. Use the query string parameters “sort_by=key″ and "sort_order=asc" or "sort_order=desc".
 You can use any existing parameter name, like "name", "date", "number". 
