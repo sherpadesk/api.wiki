@@ -563,6 +563,8 @@ e.g. user_userkey, tech_userkey, created_userkey
     /prepaid_packs
     /contracts
     /tax_rates
+    /folders
+    /categories
 
 ## Config
 
@@ -1054,6 +1056,38 @@ PUT /classes/{class_id}
 ### Delete an Class
 
 DELETE /classes/{class_id}
+    
+## Folders
+
+### Get Folders
+
+    GET /folders
+
+### Get child folders of folder
+
+    GET /folders?folder_id=123 - return child classes of class with id=123
+
+### Create a Folder
+
+POST /folders
+
+    {
+        "name": "Folder name",
+        "parent_id": 0, //add child folder to folder = 0
+    }
+
+### Update an Folder name
+
+PUT /folders/{folder_id}
+
+    {
+        "folder_id": 234, 
+        "name": "New Folder name"
+    }
+
+### Delete an Folder
+
+DELETE /folders/{folder_id}
     
 ## Accounts
 
