@@ -760,7 +760,7 @@ deprecated, but still supported statuses:
 POST /tickets
 
     {
-        "status" : "open",
+        "status" : "open", //only open allowed
         "subject" : "My Printer is Not Working",
         "initial_post" : "user long message here", 
         "class_id" : 3,
@@ -769,6 +769,28 @@ POST /tickets
         "user_id" : 67890,
         "tech_id" : 12345,
         "attach_assets" : "123, 345" // attach existing Assets ids during ticket creation
+    }
+
+
+### Import New Ticket with Full Data (only for Org Administrators)
+
+POST /tickets/import
+
+    {
+        "number": 2345 // if number exist you got error, if number = 0, ticket will be with next allowed number
+        "status" : "open", // "closed", "onhold" allowed
+        "created_time" : ""2014-03-31 11:14:20:00",
+        "closed_time" : ""2014-03-31 11:14:20:00",
+        "updated_time" : ""2014-03-31 11:14:20:00",
+        "subject" : "My Printer is Not Working",
+        "initial_post" : "user long message here", 
+        "class_id" : 3,
+        "account_id" : 654321,
+        "location_id" : 0,
+        "user_id" : 67890,
+        "tech_id" : 12345,
+        "attach_assets" : "123, 345", // attach existing Assets ids during ticket creation
+        "customfields_xml" : "<root><field id="4724"><caption>www.sherpadesk.com</caption><value>Yes</value></field></root>"
     }
 
 ### Get a Ticket
@@ -816,7 +838,10 @@ POST /tickets/h8s2f2
     {
         "note_text": "example",
         "action": "response",
-        "user_id": "111"
+        "user_id": "111",
+        "is_waiting_on_response": "true",
+        "is_tech_only": "true",
+        "created_date": "2014-03-31 11:14:20:00",
     }
 
 ### Change Subject and Next step on Ticket
@@ -958,10 +983,38 @@ POST /posts
         "ticket": "h8s2f2",
         "note_text": "example",
         "is_waiting_on_response": "true",
+        "is_tech_only": "true",
         "files":  multipart/form-data,
-        "user_id": "111"
+        "user_id": "111",
+        "created_date": "2014-03-31 11:14:20:00",
     }
 
+## Categories
+
+### Get Categories
+
+    GET /categories  - returns only active categories.
+
+    GET /classes?is_active=false - returns all categories
+
+### Create a Category
+
+POST /categories
+
+    {
+        "name": "Category name",
+        "is_active": true, //set active
+    }
+
+### Set an Category active/inactive
+
+PUT /categories/{cat_id}
+
+    {
+        "cat_id": 234, 
+        "name": "New Category name", //if name is empty name remains same
+        "is_active": true, //true - set active, false - inactivate
+    }
 
 ## Classes
 
@@ -977,6 +1030,31 @@ POST /posts
 
     GET /classes/parent/123 - return parent classes of class with id=123
 
+
+### Create a Class
+
+POST /classes
+
+    {
+        "name": "Class name",
+        "parent_id": 0, //add child class to parent class = 0
+        "is_active": true, //set active
+        "is_default" : false //set default
+    }
+
+### Set an Class active/inactive
+
+PUT /classes/{class_id}
+
+    {
+        "class_id": 234, 
+        "is_active": true, //true - set active, false - inactivate
+    }
+
+### Delete an Class
+
+DELETE /classes/{class_id}
+    
 ## Accounts
 
 ### Get a List of Accounts
@@ -1021,6 +1099,16 @@ Example of account statistics info:
 
 `"expenses":39380.7100`
 `} `
+
+### Create an Account
+
+POST /accounts
+
+    {
+        "name": "Account Name",
+        "email_suffixes": "", //Email Suffixes must like: @acme.com; @microsoft.com
+    }
+
 
 ## Todos
 
