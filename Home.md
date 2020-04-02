@@ -1351,6 +1351,15 @@ all parameters mandatory.
     }
      
 
+### Activate/Inactivate existing User (**only for ADMINS! You cannot inactivate Techs, only users**)
+
+    PUT /users   
+    
+    {
+        "id" : "20", // id of user to update
+        "is_active" : true, // true to Activate / false - Inactivate user
+    }
+
 ### Get a List of Technicians (with CheckIn/Out status)
 
     GET /technicians  {return technicians list}
