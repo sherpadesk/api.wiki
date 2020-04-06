@@ -997,7 +997,7 @@ POST /posts
 
     GET /categories  - returns only active categories.
 
-    GET /classes?is_active=false - returns all categories
+    GET /categories?is_active=false - returns all categories
 
 ### Create a Category
 
@@ -1022,11 +1022,15 @@ PUT /categories/{cat_id}
 
 ### Get classes
 
-    GET /classes  - returns all classes.
+    GET /classes  - returns all active classes.
 
     GET /classes?user=1123 - returns all classes for user with id 1123
 
     GET /classes?class_id=123 - returns child classes for class with id 123
+
+    GET /classes?is_active=all - returns all classes 
+
+    GET /classes?is_active=false - returns all Inactive classes
 
 ### Get parent classes of class
 
