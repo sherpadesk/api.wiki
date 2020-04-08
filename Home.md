@@ -412,6 +412,35 @@ To follow 302 redirect please use:
 
 Running this command will automatically handle any 3XX redirects and will retrieve whatever data is returned by the resulting URL. ([https://stackabuse.com/follow-redirects-in-curl/](https://stackabuse.com/follow-redirects-in-curl/))
 
+## High DTU limit and server protection from DDOS attack
+
+We allow only 600 requests per hour.
+If servers has normal load (DTU < 30%.), we dont limit requests. 
+
+But there are time periods, when users do a lot of heavy requests. So we need to protect our servers from DDOS attack. 
+When we detect high load on Database, we add High DTU limit and add additional limit for frequent requests.
+You can see it on presence of X-Highdtu-Mode: header. More value is, servers are more overloaded.:
+
+    Response Headers: X-Highdtu-Mode: 5
+
+
+We rate by Org key.
+We DO apply it only to:
+
+    "GET", "POST", "PUT", "DELETE" requests
+
+We DON't apply request rate :
+
+    HEAD or OPTIONS requests and ANY actions "ping", "config", "login", "organizations"
+
+We add WAIT seconds to each request with this formula: 
+
+    * single item: dtu*1 = 1 - 5 Seconds
+    * group of items:  dtu * 5 = 5 – 50 seconds
+
+
+If servers are in High DTU mode (overloaded), we delay group of items requests for 25 seconds and item request for 5 sec.
+
 ## Cache Response
 
 We cache large responses to protect our system and supply results for same repeated requests.
