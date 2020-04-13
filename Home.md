@@ -2109,7 +2109,8 @@ POST /expenses
     GET /contracts
     {
         "account_id": 123, // optional get for account with id=123 (default is local account)
-        "date": "2014-03-31"
+        "date": "2014-03-31",
+        "for_time_logs": true // optional. If true, then get contracts allowed for Time Logs, otherwise get all contracts (default value: true) 
     }
 
 ### Get an Contract
