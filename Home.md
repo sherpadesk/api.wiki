@@ -594,6 +594,8 @@ e.g. user_userkey, tech_userkey, created_userkey
     /tax_rates
     /folders
     /categories
+    /kb_categories
+    /kb_levels
 
 ## Config
 
@@ -1018,6 +1020,129 @@ POST /posts
         "files":  multipart/form-data,
         "user_id": "111",
         "created_date": "2014-03-31 11:14:20:00",
+    }
+
+## Articles
+
+### Get a List of Articles
+
+    /articles   {returns a default list of articles}
+
+    /articles?search=test* {search by word **test** asterix (*) is needed to search parts of words (testing, etc)}
+
+
+#### List of Levels
+
+    /kb_levels
+
+    1 - "Public Portal"
+    2 - "Account Specific Portal"
+    3 - "Private"
+    4 - "Private - Account Specific"
+
+    /articles?status=open     {returns all open articles related to user -> from api_key}
+    /articles?status=open,closed    {returns all open OR closed articles}
+
+### Create Article
+
+POST /articles
+
+    {
+        "date" : "2014-03-31 11:14:20:00", //date created. Default = today date
+        "subject" : "My Printer is Not Working",
+        "body" : "user long message here", 
+        "kb_category_id" : 55, //see /kb_categories
+        "account" : 0,
+        "kb_alternate_id" : "printer", //Alternate ID
+        "kb_search_desc" : "SEO Meta Tag", //SEO Meta Tag
+        "tech_id" : 12345,
+        "publsh_level_id" : 1 //   see /kb_levels
+    }
+
+
+### Get a Article
+
+    GET /articles/h8s2f2   {returns a single article}
+        
+### Update a Article
+
+PUT /tickets/h8s2f2/
+
+    {
+        "status" : "closed",
+        "note_text" : "some note"
+        "level_id" : 3,
+        "project_id": 66,
+        "class_id" : 3
+        "priority_id" : 3
+        "account_id" : 3,
+        "account_location_id" : 0,
+        "is_transfer_user_to_account": "false",
+        "is_waiting_on_response" : "true",
+        "creation_category_id" : 0,
+        "creation_category_name" : ""
+        "customfields_xml" : "<root><field id="4724"><caption>www.sherpadesk.com</caption><value>Yes</value></field></root>"
+        "default_contract_id" : 0
+        "default_contract_name: "( Not Set )"
+        "location_id" : 0
+        "submission_category" : "( Not Set )"
+        "tech_id" : 496558
+        "user_id" : 496558
+    }
+
+
+### Post Response to a Article
+
+POST /tickets/h8s2f2
+
+    {
+        "note_text": "example",
+        "action": "response",
+        "user_id": "111",
+        "is_waiting_on_response": "true",
+        "is_tech_only": "true",
+        "created_date": "2014-03-31 11:14:20:00",
+    }
+
+### Change Subject and Next step on Article
+POST /tickets/{key}
+
+    {
+        "action": "subject",
+        "subject": "New subject"
+    }
+
+
+## KB categories
+
+### Get KB categories
+
+    GET /kb_categories //get all active
+
+    GET /kb_categories?is_active=false //get all 
+
+### Get one kb_category
+
+    GET /kb_categories/4
+
+### Create a KB category
+
+POST /kb_categories
+
+    {
+        "name": "KB category name",
+        "parent_id": 0, //add child KB category to KB category = 0
+        "is_active": true
+    }
+
+### Update an KB category name
+
+PUT /kb_categories/{cat_id}
+
+    {
+        "cat_id": 234, 
+        "name": "New Category name",
+        "is_active": true
     }
 
 ## Categories
