@@ -1040,9 +1040,6 @@ POST /posts
     3 - "Private"
     4 - "Private - Account Specific"
 
-    /articles?status=open     {returns all open articles related to user -> from api_key}
-    /articles?status=open,closed    {returns all open OR closed articles}
-
 ### Create Article
 
 POST /articles
