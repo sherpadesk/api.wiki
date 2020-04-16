@@ -804,6 +804,11 @@ POST /tickets
         "attach_assets" : "123, 345" // attach existing Assets ids during ticket creation
     }
 
+### Disable notifications on POST/PUT actions:
+
+Please use n=1 to disable notification on specific action:
+
+    POST /users?n=1 //where n=1 - disable  notifications 
 
 ### Import New Ticket with Full Data (only for Org Administrators)
 
