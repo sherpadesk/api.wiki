@@ -1188,6 +1188,10 @@ PUT /categories/{cat_id}
 
     GET /classes?is_active=false - returns all Inactive classes
 
+### Get a classe
+
+    GET /classes/1
+
 ### Get parent classes of class
 
     GET /classes/parent/123 - return parent classes of class with id=123
@@ -1216,7 +1220,32 @@ PUT /classes/{class_id}
 ### Delete an Class
 
 DELETE /classes/{class_id}
+
+
+## Priorities
     
+### Get Priorities
+
+    GET /priorities - returns all priorities.
+
+### Get a Priority
+
+    GET /priorities/123 - returns a priority with id=123.
+
+### Create a Priority **(Only for Admins)**
+
+POST /priorities
+
+    {
+        "name": "Priority name",
+        "desc": "my priority"
+        "is_tech_only": false, //true - Only allow technicians and administrators to choose this priority.
+    }
+
+### Delete an Priority **(Only for Admins)**
+
+DELETE /priorities/{id}
+  
 ## Folders
 
 ### Get Folders
