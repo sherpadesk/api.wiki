@@ -1496,6 +1496,13 @@ parameters:
 
 * location (int) - default location, mandatory if location tracking enabled     
 
+* password (string)
+
+* password_confirm (string) 
+
+* role (string) - "user" or "tech"
+
+* is_active (bool) - "true" - for active users, "false" - to inactivate user
 
 all parameters mandatory.  
 
