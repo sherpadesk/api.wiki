@@ -655,13 +655,12 @@ e.g. user_userkey, tech_userkey, created_userkey
     "businessday_length": 540,
 
     "user": {
-        "account_name": "Demo Account Testing",
-        "login_id": "a6707bcac6854974b163d78a336244f9",
-        "user_id": 1156038,
+        "account_name": "Account",
+        "user_id": 456,
         "unique_id": "",
-        "email": "qa@help-desk-migration.com",
-        "firstname": "HelpDesk",
-        "lastname": "Migration Admin",
+        "email": "my@example.com",
+        "firstname": "SherpaDesk",
+        "lastname": "Admin",
         "is_techoradmin": true,
         "is_admin": true,
         "is_limit_assigned_tkts": false,
