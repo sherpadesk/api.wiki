@@ -601,48 +601,121 @@ e.g. user_userkey, tech_userkey, created_userkey
 
 ### Get a organization Config
 
-    /config  
+    GET /config   
+
+    {
+    "is_onhold_status": true,
+    "is_time_tracking": true,
+    "is_freshbooks": false,
+    "freshbooks_url": "",
+    "is_parts_tracking": false,
+    "is_budget_time": true,
+    "is_financial_info_for_tech": true,
+    "is_project_tracking": true,
+    "is_tech_checkin": true,
+    "is_restrict_transfer_to_in": true,
+    "is_todos": true,
+    "is_unassigned_queue": true,
+    "is_location_tracking": true,
+    "is_waiting_on_response": true,
+    "is_invoice": true,
+    "is_payments": true,
+    "is_expenses": true,
+    "is_show_start_time_on_invoice": true,
+    "is_add_time_other_techs": true,
+    "is_class_tracking": true,
+    "is_travel_costs": true,
+    "is_creation_categories": false,
+    "is_creation_categories_required_on_creation": false,
+    "is_submission_category": false,
+    "is_show_time_on_ticketlog": false,
+    "is_priorities_general": true,
+    "is_confirmation_tracking": false,
+    "is_custom_fields": true,
+    "is_resolution_tracking": false,
+    "is_ticket_levels": true,
+    "is_ticket_levels_for_users": true,
+    "is_tech_choose_levels": false,
+    "is_restrict_tech_escalate": false,
+    "is_account_manager": true,
+    "is_require_ticket_initial_post": true,
+    "is_ticket_require_closure_note": false,
+    "is_asset_tracking": true,
+    "is_force_time_on_closing_tickets": false,
+    "is_allows_tech_to_reopen": true,
+    "days_allowed_to_reopen": 14,
+    "days_allowed_to_reopen_user": 14,
+    "is_transfer_ticket_to_another_user": true,
+    "is_add_new_user_link": true,
+    "time_hour_increment": 0,
+    "time_minimum_time": 0,
+    "timezone_offset": -4,
+    "timezone_name": "Eastern Standard Time",
+    "currency": "$",
+    "businessday_length": 540,
+
+    "user": {
+        "account_name": "Demo Account Testing",
+        "login_id": "a6707bcac6854974b163d78a336244f9",
+        "user_id": 1156038,
+        "unique_id": "",
+        "email": "qa@help-desk-migration.com",
+        "firstname": "HelpDesk",
+        "lastname": "Migration Admin",
+        "is_techoradmin": true,
+        "is_admin": true,
+        "is_limit_assigned_tkts": false,
+        "is_useworkdaystimer": true,
+        "account_id": 0,
+        "time_format": 0,
+        "date_format": 0
+    },
+
+    "names": {
+        "account": {
+            "ap": "Accts",
+            "a": "Acct",
+            "p": "Accounts",
+            "s": "Account"
+        },
+        "user": {
+            "ap": "Users",
+            "a": "User",
+            "p": "End Users",
+            "s": "End User"
+        },
+        "location": {
+            "ap": "Locs",
+            "a": "Loc",
+            "p": "Locations",
+            "s": "Location"
+        },
+        "tech": {
+            "ap": "Techs",
+            "a": "Tech",
+            "p": "Technicians",
+            "s": "Technician"
+        },
+        "ticket": {
+            "ap": "Tkts",
+            "a": "Tkt",
+            "p": "Tickets",
+            "s": "Ticket"
+        }
+    },
+
+    "is_customnames": true,
     
+    "assets": {
+        "unique1_caption": "Bar Code",
+        "unique2_caption": "Computer Name",
+        "unique3_caption": "",
+        "unique4_caption": "",
+        "unique5_caption": "",
+        "unique6_caption": "",
+        "unique7_caption": ""
+    }
 
-`is_onhold_status =false`
-`is_time_tracking=true`
-`is_freshbooks=false`
-`freshbooks_url`=https://micajah3.freshbooks.com`
-`is_parts_tracking=false`
-`is_project_tracking=true`
-`is_unassigned_queue=true`
-`is_location_tracking=true`
-`is_waiting_on_response=true`
-`is_invoice=true`
-`is_payments=true`
-`is_expenses=true`
-`is_class_tracking=true`
-`is_travel_costs=true`
-`is_priorities_general=true`
-`is_confirmation_tracking=true`
-`is_ticket_levels=true`
-`is_account_manager=true`
-`is_require_ticket_initial_post=false`
-`is_ticket_require_closure_note=true`
-`is_asset_tracking=true`
-`timezone_offset=-5`
-`timezone_name=Eastern Standard Time`
-`currency=$`
-`businessday_length=540`
-
-`assets {`
-`unique 1_caption, unique 2_caption, unique 3_caption, unique 4_caption, unique 5_caption, unique 6_caption, unique 7_caption`
-`}`
-
-`user {`
-`login_id = 4f843b46db68g6879ja9a9841bd2c316`
-`user_id=3`
-`email=jon@me.com`
-`firstname=Jon`
-`lastname=Key`
-`is_techoradmin=true`
-`is_useworkdaystimer=true`
-`}`
 
 ## Profile
 
