@@ -2171,8 +2171,34 @@ PUT /assets/{id}        // id integer, is asset id to change
         "funding_source: "test", // string 
     }
 
-
 More info [Doc](https://drive.google.com/file/d/0B_ICBPdIBub0MEVHR3NFZ2QzV1k/view?usp=sharing )
+
+### Bulk operations on Update Assets 
+
+Note: Max Limit for one Bul operation is 100 commands
+
+Now available only updating assets (PUT), adding new assets (POST) will be available soon.
+
+Bulk list contains list of update requests as list of URLs.
+
+PUT /assets/bulk?format=json
+
+    {
+        "bulk"	: [
+		"assests/826717?note=My new note",
+		"assests/826717?owner_id=909666",
+        "assests/826717?checkout_id=1032264", 
+		"assests/826717?status_id=1&location_id=171897&unique1_value=10028",
+		"assests/826717?checkout_id=0"
+        ]
+	
+    }
+
+Examples:
+
+"assests/826717?note=My new note" - Will update asset with id 826717 with new NOTE "My new note"
+
+"assests/826717?status_id=1&location_id=171897&unique1_value=10028" - Will update asset with id 826717 with new Status_id = 1, new Location_id = 171897, and new Unique1_value = 10028
 
 ## Expenses
 
