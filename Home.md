@@ -403,6 +403,7 @@ Examples:
 We introduce new Beta feature to get any amount of data from API.
 You can export any number of records in CSV format.
 Just add **?format=csv** and you can use any limits  (even &limit=**100000**)
+Ready for Assets, Users, Tickets and Accounts
 
 This feature is open for testing now.
 
@@ -727,6 +728,23 @@ e.g. user_userkey, tech_userkey, created_userkey
     GET /profile/12345   {returns a profile for user id = 12345}
 
     GET /profile/MyUniqueId   {returns a profile for user id = MyUniqueId }
+
+### Bulk operations on Update Profiles 
+
+Note: Max Limit for one Bulk operation is 100 commands
+
+Bulk list contains list of update requests as list of URLs.
+
+PUT /profile/bulk?format=json
+
+    {
+        "bulk"	: [
+		"profile/123?title=My new title",
+		"profile/333?unique_id=909666"
+        ]
+	
+    }
+
     
 ## Tickets
 
@@ -2173,13 +2191,27 @@ PUT /assets/{id}        // id integer, is asset id to change
 
 More info [Doc](https://drive.google.com/file/d/0B_ICBPdIBub0MEVHR3NFZ2QzV1k/view?usp=sharing )
 
-### Bulk operations on Update Assets 
+### Bulk operations on Add and Update Assets 
 
-Note: Max Limit for one Bul operation is 100 commands
+Note: Max Limit for one Bulk operation is 100 commands
 
-Now available only updating assets (PUT), adding new assets (POST) will be available soon.
+Now available adding new assets (POST) and updating assets (PUT).
 
 Bulk list contains list of update requests as list of URLs.
+
+POST /assets/bulk?format=json
+
+    {
+        "bulk"	: [
+		"assests?note=My new note",
+		"assests?owner_id=909666",
+        "assests?checkout_id=1032264", 
+		"assests?status_id=1&location_id=171897&unique1_value=10028",
+		"assests?checkout_id=0"
+        ]
+	
+    }
+
 
 PUT /assets/bulk?format=json
 
