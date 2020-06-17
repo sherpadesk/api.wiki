@@ -2115,6 +2115,31 @@ GET /customfields
       "asset_id": 345, // integer, optional, show Custom field Values for Asset
     }
 
+### Add new Custom Field
+
+POST /customfields
+
+    {
+      "caption": "My field", 
+      "type": 1, //integer, create Custom Fields for this type
+    }
+
+Note: Type is one of following:
+        1        single line
+        2        multi line
+        3        single answer
+        6        multi answer
+        4        multi answers
+        5        Date Time
+
+### Edit Custom Field
+
+PUT /customfields/123
+
+    {
+      "caption": "new caption",
+    }
+
 ### Add Asset 
 
 NOTE: please use checkout_id to update as ANOTHER user - this user will be stored in log
