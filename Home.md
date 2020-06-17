@@ -2125,11 +2125,17 @@ POST /customfields
     }
 
 Note: Type is one of following:
+
         1        single line
+
         2        multi line
+
         3        single answer
+
         6        multi answer
+
         4        multi answers
+
         5        Date Time
 
 ### Edit Custom Field
