@@ -730,6 +730,23 @@ e.g. user_userkey, tech_userkey, created_userkey
 
     GET /profile/MyUniqueId   {returns a profile for user id = MyUniqueId }
 
+### Update Profile of any User (only for admins)
+
+    PUT /profile/12345   
+ 
+    {
+        "account" : 111, // integer, move user to Account with id=111 
+        "skype" : "skypelogin",
+        "phone" : "12-23-123",
+        "mobile_phone" : "123-123-12",
+        "account" : -1,
+        "unique_id" : "new tag",
+        "lastname" : "new lastname",
+        "firstname" : "new firstname",
+        "title" : "new title",
+        "organization_name" : "new organization name",
+    }
+
 ### Bulk operations on Update Profiles 
 
 Note: Max Limit for one Bulk operation is 100 commands
