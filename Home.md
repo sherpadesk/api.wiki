@@ -735,11 +735,9 @@ e.g. user_userkey, tech_userkey, created_userkey
     PUT /profile/12345   
  
     {
-        "account" : 111, // integer, move user to Account with id=111 
         "skype" : "skypelogin",
         "phone" : "12-23-123",
         "mobile_phone" : "123-123-12",
-        "account" : -1,
         "unique_id" : "new tag",
         "lastname" : "new lastname",
         "firstname" : "new firstname",
