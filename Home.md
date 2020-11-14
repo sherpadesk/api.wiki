@@ -914,7 +914,7 @@ POST /tickets
 
 Please use n=1 to disable notification on specific action:
 
-    POST /users?n=1 //where n=1 - disable  notifications 
+    PUTT /users/456?n=1 //where n=1 - disable  notifications 
 
 ### Import New Ticket with Full Data (only for Org Administrators)
 
