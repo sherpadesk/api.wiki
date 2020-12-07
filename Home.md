@@ -117,6 +117,17 @@ Parameters:
 
     is_force_redirect - automatically redirects after signup (used in widget - http://m.sherpadesk.com/widget.html)
 
+    provider - Google, Salesforce
+
+    iiid  - invite Instance Guid 
+
+    note - Note
+
+    industry - IT, other
+
+    techs_number  - Number of techs in Organization
+
+
 #### Errors on Org Creation
 
 403 - "Url already exists." if url is reserved
