@@ -2261,11 +2261,11 @@ POST /assets/bulk?format=json
 
     {
         "bulk"	: [
-		"assests?note=My new note",
-		"assests?owner_id=909666",
-        "assests?checkout_id=1032264", 
-		"assests?status_id=1&location_id=171897&unique1_value=10028",
-		"assests?checkout_id=0"
+		"assets?note=My new note",
+		"assets?owner_id=909666",
+        "assets?checkout_id=1032264", 
+		"assets?status_id=1&location_id=171897&unique1_value=10028",
+		"assets?checkout_id=0"
         ]
 	
     }
@@ -2275,20 +2275,20 @@ PUT /assets/bulk?format=json
 
     {
         "bulk"	: [
-		"assests/826717?note=My new note",
-		"assests/826717?owner_id=909666",
-        "assests/826717?checkout_id=1032264", 
-		"assests/826717?status_id=1&location_id=171897&unique1_value=10028",
-		"assests/826717?checkout_id=0"
+		"assets/826717?note=My new note",
+		"assets/826717?owner_id=909666",
+        "assets/826717?checkout_id=1032264", 
+		"assets/826717?status_id=1&location_id=171897&unique1_value=10028",
+		"assets/826717?checkout_id=0"
         ]
 	
     }
 
 Examples:
 
-"assests/826717?note=My new note" - Will update asset with id 826717 with new NOTE "My new note"
+"assets/826717?note=My new note" - Will update asset with id 826717 with new NOTE "My new note"
 
-"assests/826717?status_id=1&location_id=171897&unique1_value=10028" - Will update asset with id 826717 with new Status_id = 1, new Location_id = 171897, and new Unique1_value = 10028
+"assets/826717?status_id=1&location_id=171897&unique1_value=10028" - Will update asset with id 826717 with new Status_id = 1, new Location_id = 171897, and new Unique1_value = 10028
 
 ## Expenses
 
