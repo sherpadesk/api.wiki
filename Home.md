@@ -1542,6 +1542,32 @@ POST /todos/list
 
   DELETE /todos/list/{id}  {delete todo list}
 
+### Input Todo Template Task
+POST /todos/templates/task
+
+    {
+        "title": "example",
+        "text": "example",
+        "list_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "assigned_id": 458,
+        "estimated_remain": 4.8
+    }
+
+### Update Todo Template Task
+POST /todos/templates/task
+
+    {
+        "task_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "title": "example",
+        "text": "example",
+        "assigned_id": 458,
+        "estimated_remain": 4.8
+    }
+
+### Delete Todo Template Task
+
+  DELETE /todos/templates/task/{id}  {delete todo template task}
+
 ## Files
 
 ### Get a List of Files
