@@ -13,10 +13,10 @@ https://documenter.getpostman.com/view/4454237/apisherpadeskcom-playground/RW8Ao
 **API URL Structure**
 
     Many Objects
-    GET https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{objects}?filter=Param=x
+    GET https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{objects}?query=Param=x
 
     Single Object
-    GET https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}/{ID}?filter=Param=x
+    GET https://{orgKey}-{instanceKey}:{APIToken}@api.sherpadesk.com/{object}/{ID}?query=Param=x
 
     **Important** Filters or Magic query applied only on current data page. Please use search parameters to get correct results.
 
