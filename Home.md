@@ -2763,23 +2763,6 @@ POST /customfields
 
     GET /tax_rates/{tax_rate_id}
 
-## Events
-
-### Get Events
-
-    GET /events
-    {
-        "account": 123, // optional. account id
-        "project": 123, // optional. project id
-        "ticket_key": "h8s2f2",
-        "tech": 123, // optional. technician id
-        "date": "2014-03-31"
-    }
-
-### Get an Event
-
-    GET /events/{event_id}
-
 
 ## Links
 
