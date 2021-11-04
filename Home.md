@@ -1740,6 +1740,10 @@ all parameters mandatory.
     
     GET /projects?tech=123 - get tech 123 projects
 
+    GET /projects?is_with_statistics=true - get projects with working hours
+
+    GET /projects?active_status=-1 - get projects with status (1 - active, 0 - deleted, -1 - archived)
+
 ## Locations
 
 ### Get Locations
