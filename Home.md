@@ -415,7 +415,7 @@ We introduce new Beta feature to get any amount of data from API.
 You can export any number of records in CSV format.
 Just add **?format=csv** and you can use any limits  (even &limit=**100000**)
 
-Ready for **Assets, Users, Tickets, Locations and Accounts**
+Ready for **Assets, Users, Tickets, Timelogs, Locations and Accounts**
 
 This feature is open for testing now.
 
