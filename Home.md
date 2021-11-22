@@ -609,6 +609,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /categories
     /kb_categories
     /kb_levels
+    /events
 
 ## Config
 
@@ -1161,6 +1162,19 @@ POST /posts
     2 - "Account Specific Portal"
     3 - "Private"
     4 - "Private - Account Specific"
+
+## Events
+
+### Get an Event details
+
+    /events/{event_id}  {returns an Event with event_id}
+
+
+#### List of Events
+
+    /events
+
+   /events?account=1&tech=2&date=2014-03-31 11:14:20:00 //events with account id, tech id and start_date
 
 ### Create Article
 
