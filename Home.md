@@ -1167,14 +1167,18 @@ POST /posts
 
 ### Get an Event details
 
-    /events/{event_id}  {returns an Event with event_id}
+    /events/{event_id}  {returns an Event with event_id=c8801133-a6aa-4419-a2ba-1c2fe2c9ce71}
 
 
 #### List of Events
 
     /events
 
-   /events?account=1&tech=2&date=2014-03-31 11:14:20:00 //events with account id, tech id and start_date
+    /events?account=1&tech=2&date=2014-03-31 11:14:20:00 //events with account id, tech id and start_date
+
+#### Add Events to Timelog
+
+    POST /time?event_id=c8801133-a6aa-4419-a2ba-1c2fe2c9ce71
 
 ### Create Article
 
@@ -1992,7 +1996,8 @@ POST /time
         "contract_id": 4,
         "is_taxable": true,
         "is_local_time" true, // handle start_date and stop_date as local time
-        "note_internal": "example"
+        "note_internal": "example",
+        "event_id": "c8801133-a6aa-4419-a2ba-1c2fe2c9ce71"
     }
 
 ### Input Time to Project or Account
