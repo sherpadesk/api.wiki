@@ -1174,7 +1174,24 @@ POST /posts
 
     /events
 
-    /events?account=1&tech=2&date=2014-03-31 11:14:20:00 //events with account id, tech id and start_date
+    /events?account=1&tech=2&date=2014-03-31 11:14:20:00&&end_date=2014-03-31 11:14:20:00 //events with account id, tech id, start_date and end_date
+
+#### List Ticket of Events
+
+    /events?ticket={key}  //all events of ticket
+    
+    /events?ticket={key}&event_type_id={id}  //filter events of ticket by event type
+
+    EventTypes
+    None = 0,
+    ToDo = 1,
+    Event = 2, //(default - all events)
+    TicketFollowUp = 3,
+    TicketDue = 4,
+    TicketClosed = 5,
+    TicketCreation = 6,
+    TicketSLACompletion = 7
+    
 
 #### Add Events to Timelog
 
