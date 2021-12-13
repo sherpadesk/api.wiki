@@ -1177,7 +1177,7 @@ POST /posts
 
 ### List of Calendar Events
 
-    /events?is_calendar=true  //from today to the end of the month
+    GET /events?is_calendar=true  //from today to the end of the month
 
     /events?is_calendar=true&start_date=2021-12-1&end_date=2021-12-31 //from start date to the end date
 
