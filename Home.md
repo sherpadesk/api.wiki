@@ -1175,59 +1175,55 @@ POST /posts
     TicketCreation = 6,
     TicketSLACompletion = 7
 
-#### List of Calendar Events
+### List of Calendar Events
 
-GET /events?is_calendar=true  //from today to the end of the month
+    /events?is_calendar=true  //from today to the end of the month
 
-GET /events?is_calendar=true&start_date=2021-12-1&end_date=2021-12-31 //from start date to the end date
+    /events?is_calendar=true&start_date=2021-12-1&end_date=2021-12-31 //from start date to the end date
 
-GET /events?is_calendar=true&account=1&tech=2&date=2014-03-31 11:14:20:00&&end_date=2014-03-31 11:14:20:00 //events with account id, tech id, start_date and end_date
-
-
-##### Filter List of Calendar Events
-
-public bool? is_shared { get; set; }
-        public string tech_ids { get; set; }
-        public string account_ids { get; set; }
-        public string project_ids  { get; set; }
-        public string event_type_ids { get; set; }
-        public string shared_calendar_ids { get; set; }
-
-GET /events?is_calendar=true&is_shared=true  //only shared events
-
-GET /events?is_calendar=true&is_personal =true  //only personal events
-
-GET /events?is_calendar=true&tech_ids=1,2,3 //only techs with id=1 or id=2 or id=3
-
-GET /events?is_calendar=true&account_ids=11,22,33 //only accounts with id=11 or id=22 or id=33
-
-GET /events?is_calendar=true&project_ids=111,221,331 //only projects with id=111 or id=221 or id=331
-
-GET /events?is_calendar=true&event_type_ids=0,1,2 //only events with type id=0 or id=1 or id=2
-
-GET /events?is_calendar=true&shared_calendar_ids=11,22,33 //only shared calendar with id=11 or id=22 or id=33
+    /events?is_calendar=true&account=1&tech=2&date=2014-03-31 11:14:20:00&&end_date=2014-03-31 11:14:20:00 //events with account id, tech id, start_date and end_date
 
 
-#### List of Events
+#### Filter List of Calendar Events
 
-GET /events
+    GET /events?is_calendar=true&is_shared=true  //only shared events
 
-GET /events?account=1&tech=2&date=2014-03-31 11:14:20:00&&end_date=2014-03-31 11:14:20:00 //events with account id, tech id, start_date and end_date
+    /events?is_calendar=true&is_personal =true  //only personal events
+
+    /events?is_calendar=true&tech_ids=1,2,3 //only techs with id=1 or id=2 or id=3
+
+    /events?is_calendar=true&account_ids=11,22,33 //only accounts with id=11 or id=22 or id=33
+
+    /events?is_calendar=true&project_ids=111,221,331 //only projects with id=111 or id=221 or id=331
+
+    /events?is_calendar=true&event_type_ids=0,1,2 //only events with type id=0 or id=1 or id=2
+
+    /events?is_calendar=true&shared_calendar_ids=11,22,33 //only shared calendar with id=11 or id=22 or id=33
+
+
+### List of Events
+
+    GET /events
+
+    /events?account=1&tech=2&date=2014-03-31 11:14:20:00&&end_date=2014-03-31 11:14:20:00 //events with account id, tech id, start_date and end_date
 
 #### List Ticket of Events
 
-GET /events?ticket={key}  //all events of ticket
+    GET /events?ticket={key}  //all events of ticket
     
-GET /events?ticket={key}&event_type_id={id}  //filter events of ticket by event type
+    /events?ticket={key}&event_type_id={id}  //filter events of ticket by event type
     
 ### Get Event details
 
-    /events/{event_id}  {returns an Event with event_id=c8801133-a6aa-4419-a2ba-1c2fe2c9ce71}
+    GET /events/{event_id}  {returns an Event with event_id=c8801133-a6aa-4419-a2ba-1c2fe2c9ce71}
 
 
-#### Add Events to Timelog
+### Add Events to Timelog
 
     POST /time?event_id=c8801133-a6aa-4419-a2ba-1c2fe2c9ce71
+
+
+## Articles
 
 ### Create Article
 
