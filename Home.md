@@ -1218,6 +1218,33 @@ POST /posts
     GET /events/{event_id}  {returns an Event with event_id=c8801133-a6aa-4419-a2ba-1c2fe2c9ce71}
 
 
+### Get User Event Types
+
+    GET /events/types  {returns User defined Types of Event}
+
+    Example:
+
+    [
+       {
+          "id":488,
+          "name":"Canceled Webinars",
+          "color":"#FF0066",
+          "is_active":true,
+          "is_default":false
+       }
+   ]
+
+
+### Create new Event
+
+    POST /events
+
+
+### Delete an Event
+
+    DELETE /events/{event_id}
+
+
 ### Add Events to Timelog
 
     POST /time?event_id=c8801133-a6aa-4419-a2ba-1c2fe2c9ce71
