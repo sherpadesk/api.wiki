@@ -1255,6 +1255,28 @@ POST /events
          "timezone":"FLE Standard Time",
       }
 
+### Update an Event
+
+**Note: null values mean that we leave the previous value. so if you need to change only dates, please pass only start_date, end_date  values**
+
+PUT /events/{event_id}
+
+      {
+         "account":-1,
+         "project":15202,
+         "ticket":13500217
+         "subject":"test local api",
+         "description":"api local desc",
+         "tech_id":270,
+         "event_type":2,  //default is 2
+         "start_date":"2021-12-21T09:26:16.0000000",
+         "end_date":"2021-12-22T10:26:16.0000000",
+         "user_id":270,
+         "shared_event_id":"",
+         "event_type_id":17,  //see section Get User Event Types
+         "timezone":"FLE Standard Time",
+      }
+
 
 ### Delete an Event
 
