@@ -1207,7 +1207,7 @@ POST /posts
 
     /events?account=1&tech=2&date=2014-03-31 11:14:20:00&&end_date=2014-03-31 11:14:20:00 //events with account id, tech id, start_date and end_date
 
-#### List Ticket of Events
+#### List of Ticket Events
 
     GET /events?ticket={key}  //all events of ticket
     
