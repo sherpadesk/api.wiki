@@ -2472,6 +2472,8 @@ Examples:
 
 ### Get Recent Expenses
 
+    GET /expenses?type=recent&project=123&account=354&tech=465
+
     type:
     * recent - {returns all recent expenses}
     * unlinked_fb - {returns all recent unlinked FreshBooks expenses}
