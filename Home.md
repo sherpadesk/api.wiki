@@ -610,6 +610,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /kb_categories
     /kb_levels
     /events
+    /board/lists
 
 ## Config
 
@@ -1293,6 +1294,48 @@ PUT /events/{event_id}
 ### Add Events to Timelog
 
     POST /time?event_id=c8801133-a6aa-4419-a2ba-1c2fe2c9ce71
+
+## Board Lists
+
+### Get Board Lists
+
+    GET /board/lists
+    
+### Create new Board List
+
+POST /board/lists
+
+      {
+         "name":"test local api",
+         "description":"api local desc",
+      }
+    
+### Update a Board List
+
+POST /board/lists
+
+      {
+         "board_list_id" : "66070aecf1f748c5a147aced896e4f9b",
+         "name":"test local api",
+         "description":"api local desc",
+      }
+
+### Delete a Board List
+
+DELETE /board/lists
+
+      {
+         "board_list_id" : "66070aecf1f748c5a147aced896e4f9b",
+      }
+
+### Archive/Unarchive a Board List
+
+POST /board/lists/archive
+
+      {
+         "board_list_id" : "66070aecf1f748c5a147aced896e4f9b",
+         "is_archive" : true // true - to archive, false to unarchive
+      }
 
 
 ## Articles
