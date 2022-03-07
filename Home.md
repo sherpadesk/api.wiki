@@ -1337,6 +1337,19 @@ POST /board/lists/archive
          "is_archive" : true // true - to archive, false to unarchive
       }
 
+### Add/Remove Ticket, ToDo and Ticket to a Board List
+
+Note: **Please use either** ticket_id or project_id or todo_item_id to assign(remove) to (from) a Board List
+
+PUT /board/lists
+
+      {
+         "board_list_id" : "66070aecf1f748c5a147aced896e4f9b", //_allow empty value and 0_, if you want to delete item from a Board List
+         "ticket_id": 10, //integer for ADD or 0(empty) to REMOVE 
+         "project_id": 0, //integer for ADD or 0(empty) to REMOVE 
+         "todo_item_id": "0", //todo guid id for ADD or 0(empty) to REMOVE 
+      }
+
 
 ## Articles
 
