@@ -1145,6 +1145,13 @@ POST /posts
         "created_date": "2014-03-31 11:14:20:00",
     }
 
+
+## Levels
+
+### Get a List of Levels
+
+    /levels
+
 ## Articles
 
 ### Get a List of Articles
