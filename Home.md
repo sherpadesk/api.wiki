@@ -668,6 +668,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     "timezone_name": "Eastern Standard Time",
     "currency": "$",
     "businessday_length": 540,
+    "is_board_enabled": true,
 
     "user": {
         "account_name": "Account",
