@@ -920,7 +920,8 @@ POST /tickets
         "location_id" : 0,
         "user_id" : 67890,
         "tech_id" : 12345,
-        "attach_assets" : "123, 345" // attach existing Assets ids during ticket creation
+        "attach_assets" : "123, 345", // attach existing Assets ids during ticket creation
+        "board_list_id" : "77b764099b854452bf2e470825442677" //add to board list
     }
 
 ### Disable notifications on POST/PUT actions:
