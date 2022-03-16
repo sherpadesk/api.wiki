@@ -972,14 +972,15 @@ PUT /tickets/h8s2f2/
         "is_transfer_user_to_account": "false",
         "is_waiting_on_response" : "true",
         "creation_category_id" : 0,
-        "creation_category_name" : ""
-        "customfields_xml" : "<root><field id="4724"><caption>www.sherpadesk.com</caption><value>Yes</value></field></root>"
-        "default_contract_id" : 0
-        "default_contract_name: "( Not Set )"
-        "location_id" : 0
-        "submission_category" : "( Not Set )"
-        "tech_id" : 496558
-        "user_id" : 496558
+        "creation_category_name" : "",
+        "customfields_xml" : "<root><field id="4724"><caption>www.sherpadesk.com</caption><value>Yes</value></field></root>",
+        "default_contract_id" : 0,
+        "default_contract_name: "( Not Set )",
+        "location_id" : 0,
+        "submission_category" : "( Not Set )",
+        "tech_id" : 496558,
+        "user_id" : 496558,
+        "board_list_id" : "77b764099b854452bf2e470825442677" // leave empty to not update, or "0" to reset
     }
 
 ### Update Ticket Custom Fields
