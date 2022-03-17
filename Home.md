@@ -2583,7 +2583,7 @@ PUT /expenses/{key}
     "hidden_from_invoice" : true
     }
 
-### Get single Expense Category
+### Get single Product Item
 
     GET /expenses/categories/{key} 
 
