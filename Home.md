@@ -2069,23 +2069,23 @@ Available parameters to exclude:
        "recipients" : "tom@me.com,larry@tt.net" 
     }
 
-## Task Types
+## Services
 
-### Get Task Types
+### Get Services
 
-    GET /task_types - get all task types
+    GET /task_types - get all services
 
-    GET /task_types?project=123 - get project 123 task types
+    GET /task_types?project=123 - get project 123 services
 
-    GET /task_types?ticket=456  - get ticket task types
+    GET /task_types?ticket=456  - get ticket services
 
-    GET /task_types?account=123  - get account task types
+    GET /task_types?account=123  - get account services
 
-    GET /task_types?tech=456  - get technician task types
+    GET /task_types?tech=456  - get technician services
 
-    GET /task_types?contract=123 - get contract 123 task types
+    GET /task_types?contract=123 - get contract 123 services
 
-### Get single Task Type
+### Get single Service
 
     GET /task_types/{key}  
 
@@ -2782,7 +2782,7 @@ DELETE /freshbooks/projects/{key}
 
     GET /freshbooks/tasks/?project=123
 
-### Create FreshBooks Task from SherpaDesk Task Type
+### Create FreshBooks Task from SherpaDesk Service
 POST /freshbooks/tasks
 
     {
