@@ -589,7 +589,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /ping  - a simple method you can call that will return a "All OK!" as long as everything is good. 
     /priorities
     /queues
-    /task_types - all available tasktypes 
+    /services - all available services
     /tickets
     /ticket_actions
     /technicians
@@ -2073,21 +2073,21 @@ Available parameters to exclude:
 
 ### Get Services
 
-    GET /task_types - get all services
+    GET /services - get all services
 
-    GET /task_types?project=123 - get project 123 services
+    GET /services?project=123 - get project 123 services
 
-    GET /task_types?ticket=456  - get ticket services
+    GET /services?ticket=456  - get ticket services
 
-    GET /task_types?account=123  - get account services
+    GET /services?account=123  - get account services
 
-    GET /task_types?tech=456  - get technician services
+    GET /services?tech=456  - get technician services
 
-    GET /task_types?contract=123 - get contract 123 services
+    GET /services?contract=123 - get contract 123 services
 
 ### Get single Service
 
-    GET /task_types/{key}  
+    GET /services/{key}  
 
 ## Activity
 
