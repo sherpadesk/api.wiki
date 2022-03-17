@@ -1690,7 +1690,7 @@ POST /todos
         "notify": true,
         "time_hours": 4.5,
         "time_no_invoice": false,
-        "time_task_type_id": 4,
+        "time_service_id": 4,
         "time_non_working_hours": 2,
         "time_is_taxable": true
     }
@@ -2158,7 +2158,7 @@ POST /time
     {
         "ticket_key": "h8s2f2",
         "note_text": "example",
-        "task_type_id": 2,
+        "service_id": 2,
         "hours": 2,
         "date": "2014-03-31",
         "start_date": "2014-03-31 11:14:20:00",
@@ -2185,7 +2185,7 @@ POST /time
         "project_id": "3421",
         "account_id" :"-1",
         "note_text": "example",
-        "task_type_id": 2,
+        "service_id": 2,
         "hours": 2.5,
         "date": "2014-03-31",
         "start_date": "2014-03-31 11:14:20:00",
@@ -2207,7 +2207,7 @@ PUT /time/{key}
     
     {
         "note_text": "example",
-        "task_type_id": 2,
+        "service_id": 2,
         "hours": 2,
         "date": "2014-03-31",
         "start_date": "2014-03-31 11:14:20:00",
@@ -2234,7 +2234,7 @@ PUT /time/{key}
         "project_id": "3421",
         "account_id" :"-1",
         "note_text": "example",
-        "task_type_id": 2,
+        "service_id": 2,
         "hours": 2.5,
         "date": "2014-03-31",
         "start_date": "2014-03-31 11:14:20:00",
@@ -2786,7 +2786,7 @@ DELETE /freshbooks/projects/{key}
 POST /freshbooks/tasks
 
     {
-        "task_type_id": 123,
+        "service_id": 123,
         "fb_project_id": 12
     }
 
@@ -2917,10 +2917,13 @@ POST /freshbooks
         "fb_client_id": 12,
         "project_id": 123,
         "fb_project_id": 3,
-        "task_type_id": 2,
+        "service_id": 2,
         "fb_task_type_id": 4,
-        "category_id": "17206C73-DC07-46BE-8FA9-42A0E4CDC11A",
-        "fb_category_id": 2
+        "product_item_id": "17206C73-DC07-46BE-8FA9-42A0E4CDC11A",
+        "fb_category_id": 2,
+        "tax_rate_id": 3,
+        "fb_tax_id": 4,
+        "fb_identity_id": 5
     }
 
 ## Custom Fields
