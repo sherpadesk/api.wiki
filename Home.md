@@ -2534,7 +2534,7 @@ Examples:
 
 "assets/826717?status_id=1&location_id=171897&unique1_value=10028" - Will update asset with id 826717 with new Status_id = 1, new Location_id = 171897, and new Unique1_value = 10028
 
-## Expenses
+## Products
 
 ### Get Recent Products
 
@@ -2714,9 +2714,9 @@ POST /products
 
     GET /contracts/{contract_id}
 
-### Get an Contract Expense
+### Get an Contract Product
 
-    GET /contracts/expenses/{contract_expense_id}
+    GET /contracts/products/{contract_product_id}
 
 ## FreshBooks
 
