@@ -2597,7 +2597,7 @@ POST /products
         "note_internal": "example",
         "amount": 2,
         "is_billable": true,
-        "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "product_item_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
         "vendor": "vendor name",
         "markup": 10, // %
         "markup_value": 5.2, // money
@@ -2620,7 +2620,7 @@ POST /products
         "note_internal": "example",
         "amount": 2,
         "is_billable": true,
-        "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "product_item_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
         "vendor": "vendor name",
         "markup": 10, // %
         "markup_value": 5.2, // money
@@ -2641,7 +2641,7 @@ POST /products
         "note_internal": "example",
         "amount": 2,
         "is_billable": true,
-        "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "product_item_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
         "vendor": "vendor name",
         "markup": 10, // %
         "markup_value": 5.2, // money
@@ -2664,7 +2664,7 @@ POST /products
         "note_internal": "example",
         "amount": 2,
         "is_billable": true,
-        "category_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "product_item_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
         "vendor": "vendor name",
         "markup": 10, // %
         "markup_value": 5.2, // money
