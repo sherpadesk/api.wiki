@@ -2856,7 +2856,7 @@ POST /freshbooks/expense
         "vendor": "vendor name",
         "notes": "example",
         "date": "2014-03-31",
-        "expense_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B"
+        "product_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B"
     }
 
 
