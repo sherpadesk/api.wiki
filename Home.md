@@ -2050,7 +2050,7 @@ You allowed to add or exclude timelogs, and other expenses from invoice.
     GET /invoices/unbilled?project=0&account=-1&time_logs=1081,1053&products=94bf0d06-547c-4024-bffb-5ec49051c925
 
 Available parameters to exclude:
-* expenses 
+* products 
 * time_logs 
 * adjustments_note
 * adjustments
