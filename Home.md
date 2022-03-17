@@ -2536,23 +2536,23 @@ Examples:
 
 ## Expenses
 
-### Get Recent Expenses
+### Get Recent Products
 
-    GET /expenses?type=recent&project=123&account=354&tech=465
+    GET /products?type=recent&project=123&account=354&tech=465
 
     type:
-    * recent - {returns all recent expenses}
-    * unlinked_fb - {returns all recent unlinked FreshBooks expenses}
-    * unlinked_fb_billable - {returns all recent unlinked FreshBooks and Billable expenses}
-    * linked_fb - {returns all recent linked FreshBooks expenses}
-    * invoiced - {returns all recent invoiced expenses}
-    * not_invoiced - {returns all recent not invoiced expenses}
-    * not_invoiced_billable - {returns all recent not invoiced and Billable expenses}
-    * not_invoiced_nonbillable - {returns all recent not invoiced and Non Billable expenses}
-    * unlinked_qb - {returns all recent unlinked QuickBooks expenses}
-    * unlinked_qb_billable - {returns all recent unlinked QuickBooks and Billable expenses}
-    * linked_qb - {returns all recent linked QuickBooks expenses}
-    * hidden_from_invoice - {returns all recent hidden from invoice expenses}
+    * recent - {returns all recent products}
+    * unlinked_fb - {returns all recent unlinked FreshBooks products}
+    * unlinked_fb_billable - {returns all recent unlinked FreshBooks and Billable products}
+    * linked_fb - {returns all recent linked FreshBooks products}
+    * invoiced - {returns all recent invoiced products}
+    * not_invoiced - {returns all recent not invoiced products}
+    * not_invoiced_billable - {returns all recent not invoiced and Billable products}
+    * not_invoiced_nonbillable - {returns all recent not invoiced and Non Billable products}
+    * unlinked_qb - {returns all recent unlinked QuickBooks products}
+    * unlinked_qb_billable - {returns all recent unlinked QuickBooks and Billable products}
+    * linked_qb - {returns all recent linked QuickBooks products}
+    * hidden_from_invoice - {returns all recent hidden from invoice products}
 
     project - {project id}
 
@@ -2561,23 +2561,23 @@ Examples:
     tech - {technician id}
 
     i.e.
-    GET /expenses?type=recent&project=123&account=354&tech=465
+    GET /products?type=recent&project=123&account=354&tech=465
 
-### Get single Expense
+### Get single Product
 
-    GET /expenses/{key}  
+    GET /products/{key}  
 
-### Expense as Billable / Non Billable
+### Product as Billable / Non Billable
 
-PUT /expenses/{key}
+PUT /products/{key}
 
     {
     "is_billable" : true
     }
 
-### Hide / Unhide Expense from Invoice
+### Hide / Unhide Product from Invoice
 
-PUT /expenses/{key}
+PUT /products/{key}
 
     {
     "hidden_from_invoice" : true
@@ -2585,10 +2585,10 @@ PUT /expenses/{key}
 
 ### Get single Product Item
 
-    GET /expenses/categories/{key} 
+    GET /products/product_items/{key} 
 
-### Input Expense a Ticket
-POST /expenses
+### Input Product a Ticket
+POST /products
 
     {
         "ticket_key": "h8s2f2",
@@ -2608,9 +2608,9 @@ POST /expenses
         "is_taxable": true
     }
 
-### Input Expense to Project or Account
+### Input Product to Project or Account
 
-POST /expenses
+POST /products
 
     {
         "account_id": 125,
@@ -2630,11 +2630,11 @@ POST /expenses
         "is_taxable": true
     }
 
-### Update Expense a Ticket
-POST /expenses
+### Update Product a Ticket
+POST /products
 
     {
-        "expense_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "product_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
         "ticket_key": "h8s2f2",
         "tech_id": 27,
         "note": "example",
@@ -2651,12 +2651,12 @@ POST /expenses
         "is_taxable": true
     }
 
-### Update Expense to Project or Account
+### Update Product to Project or Account
 
-POST /expenses
+POST /products
 
     {
-        "expense_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
+        "product_id": "0AC642DE-468A-4B7A-8DB8-0FF3E4353E1B",
         "account_id": 125,
         "project_id": 458,
         "tech_id": 27,
@@ -2674,9 +2674,9 @@ POST /expenses
         "is_taxable": true
     }
 
-### Delete Expense
+### Delete Product
 
-    DELETE /expenses/{key}
+    DELETE /products/{key}
 
 ## Payments
 
