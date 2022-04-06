@@ -744,7 +744,7 @@ e.g. user_userkey, tech_userkey, created_userkey
 
     GET /profile/MyUniqueId   {returns a profile for user id = MyUniqueId }
 
-### Update Profile of any User (only for admins)
+### Update Your Profile (only admin can update any User Profile)
 
     PUT /profile/12345   
  
