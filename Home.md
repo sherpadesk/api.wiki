@@ -757,7 +757,6 @@ e.g. user_userkey, tech_userkey, created_userkey
         "firstname" : "new firstname",
         "title" : "new title",
         "organization_name" : "new organization name",
-        "account" : 1, 
         "alternative_email" : "google@gmail.com, apple@apple.com"
     }
 
