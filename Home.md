@@ -756,8 +756,7 @@ e.g. user_userkey, tech_userkey, created_userkey
         "lastname" : "new lastname",
         "firstname" : "new firstname",
         "title" : "new title",
-        "organization_name" : "new organization name",
-        "alternative_email" : "google@gmail.com, apple@apple.com"
+        "organization_name" : "new organization name"
     }
 
 ### Bulk operations on Update Profiles 
