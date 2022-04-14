@@ -759,6 +759,23 @@ e.g. user_userkey, tech_userkey, created_userkey
         "organization_name" : "new organization name"
     }
 
+### Add Alternative Email to Your Profile
+
+    POST /profile/altemails   
+ 
+    {
+        "emails" : "google@gmail.com, apple@apple.com"
+    }
+
+### Delete Alternative Email from Your Profile
+
+    DELETE /profile/altemails   
+ 
+    {
+        "emails" : "google@gmail.com"
+    }
+
+
 ### Bulk operations on Update Profiles 
 
 Note: Max Limit for one Bulk operation is 100 commands
