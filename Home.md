@@ -2354,6 +2354,14 @@ GET /assets
         "is_with_custom_fields": false// boolean, show custom_fields (true) or no (false) or all assets 
     }
 
+### Search Assets by Tag or Unique field
+GET /assets/search
+
+    {
+        "test": "102345", // string (max 255 chars), search assets by any Unique field
+        "account_id": "0", // integer, show assets in account with id=0
+    }
+
 ### Get Asset Categories
 
 GET /asset_categories
