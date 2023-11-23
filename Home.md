@@ -2649,6 +2649,10 @@ PUT /products/{key}
 
     GET /products/product_items/{key} 
 
+### Delete single Product Item
+
+    DELETE /products/product_items/{key} 
+
 ### Input Product a Ticket
 POST /products
 
