@@ -2585,7 +2585,7 @@ Examples:
 
     tech - {technician id}
 
-    with_travel - optioanl (true or false)
+    with_travel - optional (true or false)
 
     i.e.
     GET /products?type=recent&project=123&account=354&tech=465&with_travel=true
