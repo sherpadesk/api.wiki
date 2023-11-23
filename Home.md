@@ -1691,7 +1691,8 @@ POST /todos
         "assigned_id": 458,
         "estimated_remain": 4.8,
         "due_date": "2015-03-31",
-        "notify": true
+        "notify": true,
+        "add_alt_tech": true
     }
 
 ### Update Todo 
@@ -1709,7 +1710,9 @@ POST /todos
         "time_no_invoice": false,
         "time_service_id": 4,
         "time_non_working_hours": 2,
-        "time_is_taxable": true
+        "time_is_taxable": true,
+        "time_contract_id": 4,
+        "add_alt_tech": true
     }
 
 ### Delete Todo
