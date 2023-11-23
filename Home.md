@@ -2653,6 +2653,14 @@ PUT /products/{key}
 
     DELETE /products/product_items/{key} 
 
+### Activate/Deactivate single Product Item
+
+PUT /products/product_items/{key}
+
+    {
+    "is_active" : true
+    }
+
 ### Input Product a Ticket
 POST /products
 
