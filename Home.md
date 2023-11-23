@@ -2086,6 +2086,10 @@ Available parameters to exclude:
        "recipients" : "tom@me.com,larry@tt.net" 
     }
 
+#### Delete Time
+
+    DELETE /invoices/{key}
+
 ## Services
 
 ### Get Services
