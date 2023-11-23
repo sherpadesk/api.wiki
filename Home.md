@@ -2100,6 +2100,20 @@ Available parameters to exclude:
        "action" : "archive"
     }
 
+#### Mark As Paid an Invoice.
+
+    PUT /invoices/h263f2   
+    { 
+       "action" : "mark as paid"
+    }
+
+#### Mark As UnPaid an Invoice.
+
+    PUT /invoices/h263f2   
+    { 
+       "action" : "mark as unpaid"
+    }
+
 ### Delete Invoice
 
     DELETE /invoices/{key}
