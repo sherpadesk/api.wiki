@@ -2759,6 +2759,13 @@ POST /products
 
     GET /payments/{id} where {id} can be a number(3)
 
+## Payment Methods
+
+
+### Get an Payment Method
+
+    GET /payment_methods/{id} where {id} can be a number(3)
+
 ## PrePaid Packs
 
 ### Get PrePaid Packs
