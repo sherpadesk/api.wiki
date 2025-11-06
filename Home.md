@@ -591,6 +591,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /queues
     /services - all available services
     /tickets
+    /resolution_categories
     /ticket_actions
     /technicians
     /time
@@ -1474,6 +1475,12 @@ PUT /kb_categories/{cat_id}
         "name": "New Category name",
         "is_active": true
     }
+
+## Resolution Categories
+
+### Get Resolution Categories
+
+    GET /resolution_categories  - returns resolution categories.
 
 ## Categories
 
