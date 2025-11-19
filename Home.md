@@ -1974,6 +1974,42 @@ GET /scheduled_tickets/?query=all&account=10&status=0
 
 -   status=0 → enabled + disabled
 
+### **Get One **
+
+```
+GET /scheduled_tickets/{id}
+```
+
+```
+{
+    "id": 18798,
+    "subject": "test Daily - Every 1 day 11/20/2025 09:00 ",
+    "text": "(Initial post was blank.)",
+    "enabled": false,
+    "next_utc": "2025-11-20T07:00:00.0000000",
+    "recurring_on": "d",
+    "recurring_freq": 1,
+    "end_method": "Never",
+    "end_count": 0,
+    "stop_utc": null,
+    "repeat_from_completion": false,
+    "owner_id": 2374853,
+    "user_id": 2374853,
+    "technician_id": 2374853,
+    "account_id": 0,
+    "account_location_id": 0,
+    "location_id": 0,
+    "class_id": 129308,
+    "project_id": 0,
+    "folder_id": 0,
+    "default_rate_plan_contract_id": 2618,
+    "alt_techs": null,
+    "alt_users": null,
+    "custom_xml": "<root><field id=\"9745\"><caption>Does it turn on?</caption><value>Yes</value></field></root>",
+    "asset_serial": null,
+    "id_method": null
+}
+```
 
 ### **Create Scheduled Ticket**
 
