@@ -2114,7 +2114,7 @@ Content-Type: application/json
 ```
 
 ```
-{ "enabled": false }
+{ "enabled": false } // or "enabled": true
 ```
 
 **Recurrence Examples**
