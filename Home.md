@@ -1974,7 +1974,7 @@ GET /scheduled_tickets/?query=all&account=10&status=0
 
 -   status=0 → enabled + disabled
 
-### **Get One **
+### **Get One**
 
 ```
 GET /scheduled_tickets/{id}
