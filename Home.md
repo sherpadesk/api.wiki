@@ -594,6 +594,7 @@ e.g. user_userkey, tech_userkey, created_userkey
     /resolution_categories
     /ticket_actions
     /technicians
+    /scheduled_tickets
     /time
     /files
     /locations
@@ -1950,6 +1951,199 @@ all parameters mandatory.
     GET /technicians?id=1225  {return technicians with ID=1225}
 
     GET /technicians?is_with_statistics {return technicians with statistics of open/closed/onhold tickets}
+
+## Scheduled Tickets
+
+### **List -- mine (active only)**
+
+```
+GET /scheduled_tickets/?status=1
+```
+
+-   status=1 → only enabled (btEnabled=1)
+
+### **List -- all, with account filter**
+
+```
+GET /scheduled_tickets/?query=all&account=10&status=0
+```
+
+-   query=all → don't restrict to current user
+
+-   account=10 → filter by Account
+
+-   status=0 → enabled + disabled
+
+* * * * *
+
+** Create Scheduled Ticket**
+
+
+```
+POST /scheduled_tickets
+Content-Type: application/json
+```
+
+```
+{
+  "subject": "Quarterly HVAC",
+  "text": "Auto-created by API",
+  "enabled": true,
+  "next_utc": "2025-12-01T07:00:00Z",
+
+  "recurring_on": "w135",
+  "recurring_freq": 1,
+  "end_method": "Times",
+  "end_count": 12,
+  "stop_utc": null,
+  "repeat_from_completion": true,
+
+  "owner_id": 123,
+  "user_id": 456,
+  "technician_id": 789,
+
+  "account_id": 10,
+  "account_location_id": -1,
+
+  "location_id": 0,
+  "class_id": 0,
+  "project_id": 0,
+  "folder_id": 0,
+
+  "alt_techs": "789,654",
+  "alt_users": "456,321",
+
+  "default_rate_plan_contract_id": 0
+}
+```
+
+* * * * *
+
+** Update Scheduled Ticket**
+
+
+```
+PUT /scheduled_tickets/42
+Content-Type: application/json
+```
+
+```
+{
+  "subject": "Quarterly HVAC",
+  "text": "Auto-created by API",
+  "enabled": true,
+  "next_utc": "2025-12-01T07:00:00Z",
+
+  "recurring_on": "w135",
+  "recurring_freq": 1,
+  "end_method": "Times",
+  "end_count": 12,
+  "stop_utc": null,
+  "repeat_from_completion": true,
+
+  "owner_id": 123,
+  "user_id": 456,
+  "technician_id": 789,
+
+  "account_id": 10,
+  "account_location_id": -1,
+
+  "location_id": 0,
+  "class_id": 0,
+  "project_id": 0,
+  "folder_id": 0,
+
+  "alt_techs": "789,654",
+  "alt_users": "456,321",
+
+  "default_rate_plan_contract_id": 0
+}
+```
+
+> **Note:** ID is taken from the URL (/42).
+
+* * * * *
+
+** Run Scheduled Ticket Now**
+-
+
+```
+POST /scheduled_tickets/42/run
+```
+
+No body required.
+
+* * * * *
+
+** Enable / Disable Scheduled Ticket**
+----------
+
+```
+POST /scheduled_tickets/42/enable
+Content-Type: application/json
+```
+
+```
+{ "enabled": false }
+```
+
+* * * * *
+
+** Recurrence Examples**
+==========================
+
+### **One-time**
+
+```
+{
+  "subject": "One-time task",
+  "next_utc": "2025-12-01T07:00:00Z",
+  "recurring_on": "no",
+  "end_method": "Never",
+  "repeat_from_completion": false
+}
+```
+
+### **Daily --- every 3 days**
+
+```
+{
+  "subject": "Daily check",
+  "next_utc": "2025-12-01T07:00:00Z",
+  "recurring_on": "d",
+  "recurring_freq": 3,
+  "end_method": "Never",
+  "repeat_from_completion": true
+}
+```
+
+### **Weekly --- every 2 weeks on Mon/Wed/Fri --- stop after 10 runs**
+
+```
+{
+  "subject": "Bi-weekly M/W/F",
+  "next_utc": "2025-12-01T07:00:00Z",
+  "recurring_on": "w246",
+  "recurring_freq": 2,
+  "end_method": "Times",
+  "end_count": 10,
+  "repeat_from_completion": false
+}
+```
+
+### **Monthly --- stop on a date**
+
+```
+{
+  "subject": "Monthly maintenance",
+  "next_utc": "2025-12-01T07:00:00Z",
+  "recurring_on": "m",
+  "recurring_freq": 1,
+  "end_method": "Date",
+  "stop_utc": "2026-12-01T00:00:00Z",
+  "repeat_from_completion": false
+}
+```
 
 ## Projects
 
