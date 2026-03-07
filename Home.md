@@ -583,6 +583,9 @@ e.g. user_userkey, tech_userkey, created_userkey
     /todos
     /invoices
     /posts
+    /events
+    /notification_rules
+    /webhooks
     /levels
     /organizations
     /login
@@ -1316,6 +1319,222 @@ PUT /events/{event_id}
 ### Add Events to Timelog
 
     POST /time?event_id=c8801133-a6aa-4419-a2ba-1c2fe2c9ce71
+
+## Notification Rules
+
+### Get All Rules + Settings
+
+GET:
+
+    /notification_rules
+
+Optional query params:
+
+    /notification_rules?user_id=123
+    /notification_rules?include_events=true
+
+Response:
+
+    {
+      "user_id": 123,
+      "settings": {
+        "user_id": 123,
+        "receive_weekly_summary_emails": false,
+        "receive_weekly_dashboard_emails": false,
+        "receive_sms_from_ticket_response": false,
+        "receive_notifications_in_text_only_format": false
+      },
+      "rules": [
+        {
+          "id": 18,
+          "user_id": 123,
+          "name": "User - Default",
+          "active": true,
+          "built_in": false,
+          "for_tech": false,
+          "read_only": false,
+          "receive_trigger_events": true,
+          "confirmation_on_new_ticket": true,
+          "kb": false,
+          "events": [
+            { "event_type": 0, "event_name": "NewTicket", "enabled": true }
+          ]
+        }
+      ],
+      "supported_events": [
+        { "event_type": 0, "event_name": "NewTicket", "enabled": false }
+      ]
+    }
+
+### Get Notification Settings Only
+
+GET:
+
+    /notification_rules/settings
+    /notification_rules/settings?user_id=123
+
+### Update Notification Settings
+
+PUT:
+
+    /notification_rules/settings
+
+Body (send only fields you want to change):
+
+    {
+      "receive_weekly_summary_emails": true,
+      "receive_weekly_dashboard_emails": false,
+      "receive_sms_from_ticket_response": false,
+      "receive_notifications_in_text_only_format": true
+    }
+
+### Enable/Disable Rule
+
+PUT:
+
+    /notification_rules/{rule_id}
+
+Body:
+
+    {
+      "active": true
+    }
+
+### Delete Custom Rule
+
+DELETE:
+
+    /notification_rules/{rule_id}
+
+Notes:
+
+- Built-in/read-only rules cannot be deleted.
+
+### Enable/Disable Event in Rule
+
+PUT:
+
+    /notification_rules/{rule_id}/events/{event_type}
+
+Body:
+
+    {
+      "enabled": true
+    }
+
+`event_type` can be numeric or enum name, for example:
+
+    /notification_rules/18/events/0
+    /notification_rules/18/events/NewTicket
+
+### Get Supported Events List
+
+GET:
+
+    /notification_rules/events
+
+## Webhooks (Event Grid Integration)
+
+### Get Webhook Status
+
+GET:
+
+    /webhooks
+
+Alias:
+
+    /eventgrid/webhook
+
+Optional query param:
+
+    /webhooks?user_id=123
+
+Response:
+
+    {
+      "user_id": 123,
+      "enabled": true,
+      "webhook_key": "XyZ....",
+      "subscription_url": "https://your-subscribe-page?orgId=...&deptId=...&userId=123&key=XyZ....",
+      "event_grid_topic_endpoint": "https://<topic>.eventgrid.azure.net/events",
+      "event_type_prefix": "sherpadesk.notification"
+    }
+
+### Subscribe (Generate Key if Missing)
+
+POST:
+
+    /webhooks/subscribe
+
+Alias:
+
+    /eventgrid/webhook/subscribe
+
+Body (optional):
+
+    {
+      "renew_key": false
+    }
+
+`renew_key=true` forces key rotation.
+
+### Renew Key
+
+POST:
+
+    /webhooks/renew
+
+Alias:
+
+    /eventgrid/webhook/renew
+
+Body (optional):
+
+    {
+      "user_id": 123
+    }
+
+### Unsubscribe (Disable Webhook)
+
+POST:
+
+    /webhooks/unsubscribe
+
+Alias:
+
+    /eventgrid/webhook/unsubscribe
+
+Body (optional):
+
+    {
+      "user_id": 123
+    }
+
+After unsubscribe, `enabled=false` and `webhook_key=null`.
+
+## Access Rules
+
+- If `user_id` is omitted or `0`, API uses current authenticated user.
+- Managing another user (`user_id != current user`) requires Tech Admin permissions.
+
+## Quick API Test Flow
+
+1. Subscribe and get key:
+
+    POST /webhooks/subscribe
+
+2. Verify status:
+
+    GET /webhooks
+
+3. Ensure required notification events are enabled:
+
+    PUT /notification_rules/{rule_id}/events/{event_type}
+
+4. Trigger a real ticket event in SherpaDesk.
+
+5. Confirm delivery in your webhook endpoint (via dispatcher Function).
+
 
 ## Board Lists
 
