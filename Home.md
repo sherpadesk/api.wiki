@@ -1883,9 +1883,28 @@ Example of account statistics info:
 POST /accounts
 
     {
-        "name": "Account Name",
-        "email_suffixes": "", //Email Suffixes must like: @acme.com; @microsoft.com
+        "name": "Jane Doe",
+        "is_organization": false,
+        "is_organization": false,
+        "is_customer": true, 
+        "is_vendor": false,
+        "address1": "", 
+        "address2": "", 
+        "city": "",  
+        "state": "",  
+        "zipcode": "",  
+        "country": "", 
+        "phone1": "555-0100",
+        "phone2": "555-0200",
+        "email_suffix": "@example.com"
     }
+
+The create behavior is now:
+
+        no type flags: Customer (Company)
+        is_organization=false: Individual Customer
+        is_vendor=true: Service Provider/Vendor
+        is_vendor=true and is_customer=true: Customer + Vendor
 
 
 ## Todos
