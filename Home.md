@@ -2534,21 +2534,24 @@ You allowed to add or exclude timelogs, and other expenses from invoice.
 
 #### Review and exclude timelogs and other from invoice
 
-    GET /invoices/unbilled?project=0&account=-1&time_logs=1081,1053&products=94bf0d06-547c-4024-bffb-5ec49051c925
+    GET /invoices/status=unbilled&project=0&account=-1
 
 Available parameters to exclude:
-* products 
 * time_logs 
-* adjustments_note
-* adjustments
-* retainers
-* travel_logs
 
 #### Commit excluded timelogs and other to invoice 
 
-    POST/invoices/unbilled?project=0&account=-1&time_logs=1081,1053&products=94bf0d06-547c-4024-bffb-5ec49051c925
+    PUT /invoices/h263f2?action=unbilled&time_logs=1081,1053
+
+The selected time logs are removed from the invoice using the existing BLL functionality and become available for a new invoice. Billed hours and amounts are recalculated using the same BLL methods as the invoice editor.
+
+Only time logs are supported by this PUT action. Items cannot be added to an existing invoice; create a new invoice to bill them. Invoice creation is unchanged.
+
+Missing or invalid `time_logs` return HTTP 400. All specified time logs must belong to the invoice; otherwise the request returns HTTP 409 without removing any items.
 
 #### Send an Invoice to a customer.
+
+Use `action=unbilled` and a comma-separated list of time log IDs (`time_id`):
 
     PUT /invoices/h263f2   
     { 
